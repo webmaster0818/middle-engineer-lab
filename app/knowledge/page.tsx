@@ -27,6 +27,7 @@ const knowledgeCategories = [
       { name: "市場価値の調べ方", href: "/knowledge/market-value/", desc: "自分の経歴が今いくらで評価されるかを把握します。" },
       { name: "LinkedIn活用術", href: "/knowledge/linkedin/", desc: "スカウトを呼び込むプロフィールの整え方です。" },
       { name: "サイドプロジェクトの活かし方", href: "/knowledge/side-project/", desc: "個人開発を職務経歴で強みに変えます。" },
+      { name: "エンジニアの履歴書テンプレート", href: "/knowledge/rirekisho-template/", desc: "厚生労働省履歴書様式例の13欄と旧JIS様式との違いを集計し、各欄の書き方と資格の正式名称を整理します。" },
     ],
   },
   {
@@ -70,6 +71,7 @@ const knowledgeCategories = [
       { name: "直接応募という選択肢", href: "/knowledge/direct-apply/", desc: "エージェントを使わない応募の是非です。" },
       { name: "リファラル採用の活かし方", href: "/knowledge/referral/", desc: "知人経由の転職のメリットと注意点です。" },
       { name: "企業分析のやり方", href: "/knowledge/company-research/", desc: "有価証券報告書の読む場所と、EDINET・しょくばらぼなど公的データベース5つの使い分けです。" },
+      { name: "SESの見分け方", href: "/knowledge/ses-identify/", desc: "求人票で見る欄と、37号告示・疑義応答集38問の集計から、契約と実態を面接で確かめる項目を整理します。" },
     ],
   },
   {
@@ -204,6 +206,9 @@ const knowledgeCategories = [
       { name: "データベースエンジニアとは", href: "/knowledge/database-engineer/", desc: "国際標準職業分類の定義、設計から運用までの工程、DBAとの違い、ESCOのスキル照合を整理します。" },
       { name: "Webデザイナーとは", href: "/knowledge/web-designer/", desc: "職業分類での定義と仕事の工程、なるための道筋（学校・公的職業訓練・技能検定）、検定の等級別合格率を整理します。" },
       { name: "ロジカルシンキングとは", href: "/knowledge/logical-thinking/", desc: "社会人基礎力・デジタルスキル標準・試験シラバス・DS協会での扱いを横断集計し、エンジニア業務での使い方を整理します。" },
+      { name: "エンジニアの情報収集サイト", href: "/knowledge/info-sources/", desc: "公的機関・標準化団体・公式発表のRSS・APIの有無と直近30日の更新件数を当サイトで取得して比較します。" },
+      { name: "PhotoshopとWebデザイン", href: "/knowledge/photoshop-web/", desc: "工程での役割とFigmaとの違い、Adobe公式の税込料金、画像4形式のファイルサイズの実測を整理します。" },
+      { name: "SE用語集", href: "/knowledge/se-glossary/", desc: "工程・契約・文書・品質・運用・体制の48語を、共通フレーム2013・試験シラバス・民法で整理し、シラバスへの収録状況を集計します。" },
     ],
   },
 ];
