@@ -41,6 +41,7 @@ const knowledgeCategories = [
       { name: "行動面接（ビヘイビア）対策", href: "/knowledge/behavioral/", desc: "STARフレームワークでエピソードを構造化します。" },
       { name: "コーディングテスト対策", href: "/knowledge/coding-test/", desc: "出題傾向と当日までの準備計画です。" },
       { name: "システムデザイン面接", href: "/knowledge/system-design/", desc: "設計力を問う面接の進め方と頻出論点です。" },
+      { name: "Web面接の対策", href: "/knowledge/web-interview/", desc: "Zoom・Teams・Meetの公式の推奨帯域と動作環境を比較し、通信速度の目安や画面共有・トラブル時の備えを整理しました。" },
     ],
   },
   {
@@ -52,6 +53,7 @@ const knowledgeCategories = [
       { name: "40代エンジニアの年収戦略", href: "/knowledge/salary-40s/", desc: "年収維持・アップを実現する考え方です。" },
       { name: "転職で年収は上がる？", href: "/knowledge/salary-change/", desc: "年収アップの実態を公的データで確認します。" },
       { name: "金融系SEの年収", href: "/knowledge/finance-se-salary/", desc: "IT職種の賃金と、金融業・情報通信業の専門的・技術的職業従事者、銀行業・保険業・情報サービス業の賃金を賃金構造基本統計調査で集計します。" },
+      { name: "エンジニアの給料は安いのか", href: "/knowledge/engineer-low-salary/", desc: "令和7年賃金構造基本統計調査で、ソフトウェア作成者の賃金を全職種・他の技術者と年齢階級別・企業規模別に比べました（当サイト算出）。" },
       { name: "年収交渉テクニック", href: "/knowledge/salary-negotiation/", desc: "オファー後に条件を引き上げる進め方です。" },
       { name: "複数オファーの比較方法", href: "/knowledge/offer-compare/", desc: "年収だけで決めないための比較軸です。" },
       { name: "カウンターオファーへの対応", href: "/knowledge/counter-offer/", desc: "現職からの引き止めへの向き合い方です。" },
@@ -219,6 +221,8 @@ const knowledgeCategories = [
       { name: "C#の将来性", href: "/knowledge/csharp/", desc: ".NET各版のリリース日とサポート期間（当サイト集計）、C#のバージョンと標準規格、公開調査の推移を整理します。" },
       { name: "モバイル決済の仕組み", href: "/knowledge/mobile-payment/", desc: "FeliCa・EMVコンタクトレス・QRコード決済（CPM・MPM）・トークン化の違いを規格と法令で整理し、決済手段別の推移を掲載します。" },
       { name: "AI駆動開発とは", href: "/knowledge/ai-driven-development/", desc: "開発者調査とIPA調査の利用状況、工程別の使われ方、主なツールの公式料金、品質・セキュリティ・著作権の注意点を整理します。" },
+      { name: "ITプロジェクトマネジメントとは", href: "/knowledge/project-management/", desc: "PMBOK第6〜8版の構成の対応、IPAシラバス42項目、JUAS調査の規模別の品質・予算・工期の遵守状況を整理します。" },
+      { name: "SIerの分類", href: "/knowledge/sier-types/", desc: "メーカー系・ユーザー系・独立系の分類基準と、主要16社の親会社・議決権割合、2023年以降の上場廃止を有価証券報告書で整理します。" },
     ],
   },
 ];
