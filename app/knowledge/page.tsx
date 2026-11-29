@@ -124,6 +124,7 @@ const knowledgeCategories = [
       { name: "バーンアウト（燃え尽き）対策", href: "/knowledge/burnout/", desc: "消耗した状態からの立て直し方です。" },
       { name: "インポスター症候群", href: "/knowledge/imposter-syndrome/", desc: "「自分なんて」と感じる心理への対処です。" },
       { name: "転職回数は多いと不利？", href: "/knowledge/job-hopping/", desc: "回数が多くても評価されるための見せ方です。" },
+      { name: "SEのメンタルヘルス不調の実態", href: "/knowledge/se-mental-health/", desc: "メンタル不調による休業・退職がいた事業所の割合を厚労省統計で17産業と比べ、ストレスチェック制度と公的な相談窓口を整理します。" },
     ],
   },
   {
@@ -210,6 +211,8 @@ const knowledgeCategories = [
       { name: "Webエンジニアとは", href: "/knowledge/web-engineer/", desc: "職業分類での位置、IPAのロール、扱うWeb標準13件の一覧とHTTP通信の確認結果を整理します。" },
       { name: "カスタマーエンジニアとは", href: "/knowledge/customer-engineer/", desc: "職業分類での位置と例示28職業の内訳、ITSSカスタマサービスの3専門分野とスキル項目、賃金の参考値を整理します。" },
       { name: "セールスエンジニアとは", href: "/knowledge/sales-engineer/", desc: "日本と欧米の職業分類での位置、ESCO・O*NETの職務の照合、関連職種の賃金を整理します。" },
+      { name: "ITアーキテクトのキャリアパス", href: "/knowledge/it-architect/", desc: "ITスキル標準のレベル4〜7の達成度指標と対応する試験、システムアーキテクト試験の合格率の推移を公的資料で整理します。" },
+      { name: "SEのコミュニケーション能力", href: "/knowledge/se-communication/", desc: "ITスキル標準・デジタルスキル標準・試験シラバス13区分・職業能力評価基準・O*NETでの定義と記載数を対照表で整理します。" },
       { name: "組み込みエンジニアの仕事内容", href: "/knowledge/embedded-engineer/", desc: "職業分類の定義、開発工程、ESCOのスキル照合とES試験応募者の業務別内訳を整理します。" },
       { name: "プラントエンジニアとは", href: "/knowledge/plant-engineer/", desc: "職業分類での位置と仕事の段階、欧州ESCOのスキル照合、技術士の関連科目の合格者数を整理します。" },
       { name: "データベースエンジニアとは", href: "/knowledge/database-engineer/", desc: "国際標準職業分類の定義、設計から運用までの工程、DBAとの違い、ESCOのスキル照合を整理します。" },
