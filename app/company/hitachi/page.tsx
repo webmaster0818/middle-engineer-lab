@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/company/hitachi/" },
   title: "日立製作所の年収は平均961万円【2026年・有報】エンジニア転職・選考ガイド",
   description:
-    "日立製作所のエンジニア転職を実データで解説します。有価証券報告書の平均年収961万円(2025年3月期)、Lumada・GlobalLogic・ジョブ型採用、選考フロー、口コミ傾向、30代40代視点まで網羅しています。",
+    "日立製作所のエンジニア転職を実データで解説します。有価証券報告書の平均年収995万円(2026年3月期)、Lumada・GlobalLogic・ジョブ型採用、選考フロー、口コミ傾向、30代40代視点まで網羅しています。",
 };
 
 const toc = [
@@ -30,8 +30,8 @@ const basicData: [string, string][] = [
   ["業種", "総合電機・IT・社会インフラ"],
   ["セクター構成", "デジタルシステム&サービス / グリーンエナジー&モビリティ / コネクティブインダストリーズ"],
   ["従業員数", "連結 約28万人規模（公式IR・有価証券報告書ベース。年度で変動）"],
-  ["提出会社の平均年間給与", "961万円（2025年3月期 有価証券報告書・全社員平均）"],
-  ["平均年齢 / 勤続年数", "42.6歳 / 18.7年（同 有価証券報告書）"],
+  ["提出会社の平均年間給与", "9,949,714円＝約995万円（2026年3月期 有価証券報告書・全社員平均・前期比+3.5%。前期 2025年3月期は961万円）"],
+  ["平均年齢 / 勤続年数", "42.2歳 / 18.1年（同 有価証券報告書・提出会社の従業員 25,934人）"],
   ["本社所在地", "東京都千代田区"],
   ["公開されている主な技術領域", "Lumada（IoT/AI/データ）、クラウド（AWS/Azure/GCP）、生成AI、OT×IT"],
 ];
@@ -43,7 +43,7 @@ const faqs = [
   },
   {
     q: "日立製作所の平均年収はいくらですか？",
-    a: "2025年3月期の有価証券報告書によると、提出会社（株式会社日立製作所単体）の従業員の平均年間給与は961万円、平均年齢42.6歳、平均勤続年数18.7年です。これは特定職種ではなく全社員平均の数字です。エンジニア職に限定した提示年収レンジは公式には公表されていません。",
+    a: "2026年3月期（第157期）の有価証券報告書によると、提出会社（株式会社日立製作所単体）の従業員25,934人の平均年間給与は9,949,714円（約995万円・前期比+3.5%）、平均年齢42.2歳、平均勤続年数18.1年です。前期（2025年3月期）は961万円でした。これは特定職種ではなく全社員平均の数字です。エンジニア職に限定した提示年収レンジは公式には公表されていません。",
   },
   {
     q: "Lumada（ルマーダ）とは何ですか？",
@@ -84,26 +84,26 @@ export default function HitachiCompanyPage() {
 
   return (
     <>
-      <ArticleJsonLd title="日立製作所 エンジニア転職ガイド" description="日立製作所へのエンジニア転職を実データで解説します。有価証券報告書の平均年収961万円、Lumada・GlobalLogic・ジョブ型採用、選考フロー、口コミ傾向、30代40代視点まで網羅しています。" url="/company/hitachi/" />
+      <ArticleJsonLd title="日立製作所 エンジニア転職ガイド" description="日立製作所へのエンジニア転職を実データで解説します。有価証券報告書の平均年収995万円（2026年3月期）、Lumada・GlobalLogic・ジョブ型採用、選考フロー、口コミ傾向、30代40代視点まで網羅しています。" url="/company/hitachi/" />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
       <Breadcrumb items={[{ name: "AWSの転職ガイド", href: "/skill/aws/" }, { name: "GCPの転職ガイド", href: "/skill/gcp/" }, { name: "Azureの転職ガイド", href: "/skill/azure/" }, { name: "IT企業平均年収ランキング43社【有報準拠】", href: "/salary/company-ranking/" }, { name: "ホーム", href: "/" }, { name: "企業別ガイド", href: "/company/" }, { name: "日立製作所" }]} />
 
       <article className="max-w-4xl mx-auto px-4 py-10">
         <h1 className="text-2xl md:text-3xl font-bold text-slate-800 mb-4">日立製作所 エンジニア転職ガイド【2026年版】</h1>
-        <p className="text-slate-500 text-sm mb-6">最終更新: 2026年6月 ｜ Lumada・GlobalLogic・ジョブ型採用で変革する総合電機・社会インフラ企業</p>
+        <p className="text-slate-500 text-sm mb-6">最終更新: 2026年11月29日 ｜ Lumada・GlobalLogic・ジョブ型採用で変革する総合電機・社会インフラ企業</p>
 
         {/* 直答box (P0/company年収) */}
         <div className="bg-petrol-soft border-l-4 border-petrol-deep rounded-r-xl p-6 mb-6">
           <h2 className="text-lg font-bold text-slate-900 mb-2">【直答】日立製作所の年収は？</h2>
-          <p className="text-sm leading-7 text-slate-700 mb-3"><strong>日立製作所の平均年間給与は961万円です（2025年3月期 有価証券報告書・提出会社単体の全社員平均、平均年齢42.6歳・平均勤続18.7年）。</strong></p>
-          <ul className="text-sm leading-7 text-slate-700 space-y-1.5"><li>・平均年間給与 961万円です（2025年3月期 有価証券報告書）。株式会社日立製作所単体の全従業員平均で、特定職種の数値ではありません。</li><li>・エンジニア職に限定した公式の年収レンジは公表されていません。日本経済新聞の企業年収データなど二次情報も同水準（約961万円）を報じています。</li><li>・具体的な提示年収は募集職種・経験・現年収により変動するため、求人票かエージェント経由で確認するのが確実です。</li></ul>
+          <p className="text-sm leading-7 text-slate-700 mb-3"><strong>日立製作所の平均年間給与は約995万円（9,949,714円）です（2026年3月期 有価証券報告書・提出会社単体の全社員平均、平均年齢42.2歳・平均勤続18.1年）。</strong></p>
+          <ul className="text-sm leading-7 text-slate-700 space-y-1.5"><li>・平均年間給与 約995万円です（2026年3月期 有価証券報告書・前期比+3.5%、前期は961万円）。株式会社日立製作所単体の全従業員平均で、特定職種の数値ではありません。</li><li>・エンジニア職に限定した公式の年収レンジは公表されていません。</li><li>・具体的な提示年収は募集職種・経験・現年収により変動するため、求人票かエージェント経由で確認するのが確実です。</li></ul>
         </div>
 
         <p className="text-slate-700 leading-relaxed mb-6">
           日立製作所は「デジタルシステム&サービス」を中核に、IoT/AIプラットフォーム<strong>Lumada</strong>とGlobalLogicの買収を通じてグローバルなデジタルエンジニアリング企業への変革を進めています。本ガイドでは、有価証券報告書・公式採用ページ・口コミプラットフォームなど<strong>出典が確認できる情報のみ</strong>を使い、エンジニア転職に必要な実データを整理します。製造業・社会インフラの現場からIT/DX領域へキャリアを広げたいミドルエンジニアにとっても示唆の多い企業です。
         </p>
 
-        <DataNote surveyedAt="2026年6月" sources={["日立製作所 2025年3月期 有価証券報告書", "日立製作所 公式キャリア採用ページ", "日立製作所 公式ニュースリリース（2024年7月）", "OpenWork（社員クチコミ傾向）"]} />
+        <DataNote surveyedAt="2026年6月" sources={["日立製作所 第157期（2026年3月期）有価証券報告書（EDINET S100YGBO・2026年6月22日提出）", "日立製作所 公式キャリア採用ページ", "日立製作所 公式ニュースリリース（2024年7月）", "OpenWork（社員クチコミ傾向）"]} />
 
         <nav aria-label="目次" className="bg-slate-50 border border-slate-200 rounded-xl p-5 mb-10">
           <p className="font-bold text-slate-700 mb-3 text-sm">目次</p>
@@ -120,7 +120,7 @@ export default function HitachiCompanyPage() {
             <p><strong>難易度は高い水準にあります。ただしジョブ型・職種別の通年採用のため、専門性が募集要件に合えば30代・40代でも十分にチャンスがあります。</strong></p>
             <p>・<strong>向いている人</strong>：Lumada／クラウド（AWS・Azure・GCP）／生成AI／データ基盤の実務経験者、電力・鉄道・製造などの社会インフラ×ITに関心がある人、OT×ITの融合領域に取り組みたい人が該当します。</p>
             <p>・<strong>向いていない人</strong>：少人数・スピード最優先のプロダクト開発のみを志向する人、配属部署による文化差を許容しにくい人です。</p>
-            <p>・<strong>年収の目安</strong>：全社員平均は961万円（2025年3月期有価証券報告書）となっています。エンジニア職の公式レンジは非公表のため、具体額はエージェント経由で確認するのが現実的です。</p>
+            <p>・<strong>年収の目安</strong>：全社員平均は約995万円（2026年3月期有価証券報告書）となっています。エンジニア職の公式レンジは非公表のため、具体額はエージェント経由で確認するのが現実的です。</p>
           </div>
         </section>
 
@@ -180,8 +180,8 @@ export default function HitachiCompanyPage() {
           <h2 className="text-xl font-bold text-slate-800 mb-4">年収データ</h2>
           <div className="bg-amber-50 border border-amber-200 rounded-lg p-5 mb-4">
             <p className="text-sm text-amber-900 leading-relaxed">
-              <strong>有価証券報告書（2025年3月期）の全社員平均年収：961万円</strong><br />
-              平均年齢42.6歳／平均勤続年数18.7年です（提出会社＝株式会社日立製作所単体の値）。これは特定職種ではなく全従業員の平均で、エンジニア職に限定した公式レンジは公表されていません。日本経済新聞の企業年収データなど複数の二次情報も同水準（約961万円）を報じています。
+              <strong>有価証券報告書（2026年3月期）の全社員平均年収：約995万円（9,949,714円）</strong><br />
+              平均年齢42.2歳／平均勤続年数18.1年です（提出会社＝株式会社日立製作所単体・従業員25,934人の値）。前期（2025年3月期）の961万円から3.5%増えています。これは特定職種ではなく全従業員の平均で、エンジニア職に限定した公式レンジは公表されていません（出典：<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YGBO.pdf" target="_blank" rel="noopener noreferrer" className="text-petrol hover:underline">日立製作所 第157期（2026年3月期）有価証券報告書（EDINET S100YGBO・2026年6月22日提出）</a>・2026年11月29日確認）。
             </p>
           </div>
           <p className="text-slate-700 text-sm leading-relaxed">

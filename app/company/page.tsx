@@ -99,7 +99,7 @@ const categories = [
     companies: [
       { slug: "toyota", name: "トヨタ自動車", salary: "全社平均1,006万円(2026/3)", tech: "C++ / Python / ROS / AWS", desc: "自動運転・モビリティのソフトウェア投資を強化しています。" },
       { slug: "sony", name: "ソニーグループ", salary: "持株会社単体の平均1,155万円(2026/3)", tech: "Python / C++ / AWS / AI/ML", desc: "ハード×AIの研究開発から事業化まで幅広く手がけています。" },
-      { slug: "hitachi", name: "日立製作所", salary: "全社平均961万円(2025/3)", tech: "Java / Python / Azure / IoT", desc: "社会インフラ×ITのLumadaを軸にDXを推進しています。" },
+      { slug: "hitachi", name: "日立製作所", salary: "全社平均995万円(2026/3)", tech: "Java / Python / Azure / IoT", desc: "社会インフラ×ITのLumadaを軸にDXを推進しています。" },
       { slug: "panasonic", name: "パナソニック", salary: "持株会社(HD)単体の平均956万円(2025/3)", tech: "C++ / Python / AWS / Embedded", desc: "家電〜車載まで組込みソフトの裾野が広い点が特徴です。" },
       { slug: "fujitsu", name: "富士通", salary: "全社平均1,012万円(2026/3)", tech: "Java / Python / Azure / Cloud", desc: "ジョブ型の人事制度へ移行し、クラウド・DX人材の募集を強化しています。" },
       { slug: "nec", name: "NEC（日本電気）", salary: "963万円(全従業員平均)", tech: "AI / 社会インフラ / クラウド / セキュリティ", desc: "生体認証AI・社会インフラを手がけ、ジョブ型への移行によりミドル層の経験が評価されやすくなっています。" },
