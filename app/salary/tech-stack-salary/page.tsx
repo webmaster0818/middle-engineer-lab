@@ -29,7 +29,7 @@ const companies: Row[] = [
   { rank: 9, slug: "kddi", name: "KDDI", salary: 1018, period: "2025年3月期・全社員平均", tech: "5G / クラウド / データ・AI" },
   { rank: 10, slug: "toyota", name: "トヨタ自動車", salary: 1006, period: "2026年3月期", tech: "C++ / Python / ROS / AWS" },
   { rank: 11, slug: "hitachi", name: "日立製作所", salary: 995, period: "2026年3月期", tech: "Java / Python / Azure / IoT" },
-  { rank: 12, slug: "nintendo", name: "任天堂", salary: 966, period: "2025年3月期", tech: "C++ / C# / Unity / 自社エンジン" },
+  { rank: 12, slug: "nintendo", name: "任天堂", salary: 982, period: "2026年3月期", tech: "C++ / C# / Unity / 自社エンジン" },
   { rank: 13, slug: "nec", name: "NEC", salary: 963, period: "2025年3月期・単体全従業員", tech: "AI / 社会インフラ / クラウド / セキュリティ" },
   { rank: 14, slug: "panasonic", name: "パナソニック", salary: 956, period: "2025年3月期・HD", tech: "C++ / Python / AWS / Embedded" },
   { rank: 15, slug: "plaid", name: "プレイド", salary: 939, period: "直近有価証券報告書", tech: "Go / TypeScript / GCP / BigQuery" },

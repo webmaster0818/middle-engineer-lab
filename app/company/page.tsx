@@ -121,7 +121,7 @@ const categories = [
     name: "ゲーム・エンタメ",
     intro: "ゲーム開発に関心のあるエンジニアが経験を活かせる領域です。C++/C#やゲームエンジンの経験が評価されます。",
     companies: [
-      { slug: "nintendo", name: "任天堂", salary: "全社平均966万円(2025/3)", tech: "C++ / C# / Unity / 自社エンジン", desc: "ハードと一体となった開発体制で、独自エンジンの知見が中心となります。" },
+      { slug: "nintendo", name: "任天堂", salary: "全社平均982万円(2026/3)", tech: "C++ / C# / Unity / 自社エンジン", desc: "ハードと一体となった開発体制で、独自エンジンの知見が中心となります。" },
       { slug: "bandai-namco", name: "バンダイナムコ", salary: "持株会社単体の平均984万円(2026/3)", tech: "C++ / C# / Unreal Engine / Unity", desc: "IPを活かしたゲームの大規模開発を行い、多様な職種を擁しています。" },
       { slug: "square-enix", name: "スクウェア・エニックス", salary: "持株1,427万円(実態乖離注意)", tech: "C++ / C# / Java / 自社エンジン", desc: "FF・ドラクエを擁する大手で、中途採用では専門性を重視しています。" },
       { slug: "capcom", name: "カプコン", salary: "985万円(2026/3単体)", tech: "C++ / 内製RE ENGINE", desc: "モンハン・スト6を手がけ、内製エンジンを中心に開発しています。" },

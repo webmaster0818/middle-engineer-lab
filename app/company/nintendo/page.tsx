@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/company/nintendo/" },
   title: "任天堂の年収は平均966万円【2026年・有報】エンジニア転職・選考ガイド",
   description:
-    "任天堂のエンジニア中途採用を有価証券報告書・公式採用ページの一次情報で解説します。平均年収966万円(2025年3月期)、選考フロー、技術スタック、30代40代の現実を中立にまとめました。",
+    "任天堂のエンジニア中途採用を有価証券報告書・公式採用ページの一次情報で解説します。平均年収982万円(2026年3月期)、選考フロー、技術スタック、30代40代の現実を中立にまとめました。",
 };
 
 const toc = [
@@ -29,24 +29,24 @@ const toc = [
 const basicData: [string, string][] = [
   ["企業名", "任天堂株式会社（証券コード7974・東証プライム）"],
   ["業種", "ゲーム・エンタテインメント（ハード／ソフト一体開発）"],
-  ["平均年収", "966万円（2025年3月期・提出会社単体／全従業員平均・賞与含む）"],
-  ["平均年齢", "40.2歳（2025年3月期・提出会社単体）"],
-  ["従業員数", "2,962名（2025年3月期・提出会社単体）／連結 約7,700名"],
+  ["平均年収", "9,824,708円＝約982万円（2026年3月期・提出会社単体／全従業員平均・賞与含む・前期比+1.64%。前期 2025年3月期は966万円）"],
+  ["平均年齢", "40.5歳（2026年3月期・提出会社単体）"],
+  ["従業員数", "3,084名（2026年3月31日現在・提出会社単体）／連結 8,666名"],
   ["本社所在地", "京都府京都市南区"],
   ["技術スタック", "C++（本体・システムソフト）／Go・Kotlin・Java・Ruby・JavaScript（ネットワークサービス）"],
 ];
 
 const salaryRows: [string, string][] = [
-  ["平均年収（提出会社単体・全従業員）", "966万円"],
-  ["平均年齢", "40.2歳"],
-  ["平均勤続年数", "14.4年"],
-  ["前年度比", "約+3.9万円（前期から微増）"],
+  ["平均年収（提出会社単体・全従業員）", "9,824,708円（約982万円）"],
+  ["平均年齢", "40.5歳"],
+  ["平均勤続年数", "14.6年"],
+  ["前年度比", "+1.64%（前期 2025年3月期は966万円）"],
 ];
 
 const faqs = [
   { q: "任天堂はエンジニアの中途採用（キャリア採用）を行っている？", a: "はい。公式の「キャリア採用」ページでソフトウェアエンジニア職を継続的に募集しています。調査時点ではNintendo Switch 2のHOMEメニューUI/UXエンジニア、Webサービス開発のフロントエンドエンジニア、モバイルアプリエンジニアなどの募集が公開されていました。募集職種は時期により変動するため、最新は公式採用ページをご確認ください。" },
-  { q: "任天堂の平均年収はいくら？", a: "2025年3月期の有価証券報告書によると、提出会社（任天堂株式会社単体）の平均年間給与は966万円、平均年齢40.2歳、平均勤続年数14.4年です。これは賞与を含む全従業員（エンジニア以外も含む）の平均で、職種別・等級別の内訳は公式には開示されていません。" },
-  { q: "任天堂のエンジニア職の提示年収レンジは公開されている？", a: "任天堂は職種別・等級別の年収レンジを公式に開示していません。求人サイトでも具体的な提示レンジが常時公開されているわけではないため、当ガイドでは推測の数値表は掲載していません。目安としては有価証券報告書の平均年収966万円が参考値になります。" },
+  { q: "任天堂の平均年収はいくら？", a: "2026年3月期（第86期）の有価証券報告書によると、提出会社（任天堂株式会社単体）の従業員3,084人の平均年間給与は9,824,708円（約982万円・前期比+1.64%）、平均年齢40.5歳、平均勤続年数14.6年です。これは賞与を含む全従業員（エンジニア以外も含む）の平均で、職種別・等級別の内訳は公式には開示されていません。" },
+  { q: "任天堂のエンジニア職の提示年収レンジは公開されている？", a: "任天堂は職種別・等級別の年収レンジを公式に開示していません。求人サイトでも具体的な提示レンジが常時公開されているわけではないため、当ガイドでは推測の数値表は掲載していません。目安としては有価証券報告書の平均年収約982万円（2026年3月期）が参考値になります。" },
   { q: "任天堂の選考フローは？", a: "公式採用プロセスによると、(1)ホームページの「キャリア採用Web応募」から応募 →(2)作品選考（職種により実施）→(3)面接（複数回を予定）→(4)内定、という流れです。応募から内定まで2〜3か月程度、書類選考の結果連絡まで約1か月を要すると明記されています。" },
   { q: "任天堂で使われている開発言語は？", a: "公式の職種紹介によると、ゲーム機本体・システムソフト・ライブラリの開発にはC++が用いられ、ネットワークサービス開発ではGo・Kotlin・Java・Ruby・JavaScriptなどが使われています。ゲーム開発職ではC++の経験が必須、C#・Python・Rubyなどが歓迎スキルとされる募集が見られます。" },
   { q: "任天堂の勤務地は？リモートワークはできる？", a: "京都市南区の本社が開発の中心です。一部職種では東京勤務の募集もあります。リモートワークの可否は職種・募集要項により異なるため、応募時に各募集要項で確認する必要があります。" },
@@ -59,7 +59,7 @@ export default function NintendoCompanyPage() {
 
   return (
     <>
-      <ArticleJsonLd title="任天堂 エンジニア転職ガイド" description="任天堂へのエンジニア転職を有価証券報告書・公式採用ページの一次情報で解説します。平均年収966万円(2025年3月期)、選考フロー、技術スタックをまとめました。" url="/company/nintendo/" />
+      <ArticleJsonLd title="任天堂 エンジニア転職ガイド" description="任天堂へのエンジニア転職を有価証券報告書・公式採用ページの一次情報で解説します。平均年収982万円(2026年3月期)、選考フロー、技術スタックをまとめました。" url="/company/nintendo/" />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
       <Breadcrumb items={[{ name: "ホーム", href: "/" }, { name: "企業別ガイド", href: "/company/" }, { name: "任天堂" }]} />
 
@@ -73,11 +73,11 @@ export default function NintendoCompanyPage() {
         {/* 直答box (P0/company年収) */}
         <div className="bg-petrol-soft border-l-4 border-petrol-deep rounded-r-xl p-6 mb-6">
           <h2 className="text-lg font-bold text-slate-900 mb-2">【直答】任天堂の年収は？</h2>
-          <p className="text-sm leading-7 text-slate-700 mb-3"><strong>提出会社（任天堂株式会社単体）の平均年間給与は966万円です（2025年3月期 有価証券報告書・全従業員平均・賞与含む、平均年齢40.2歳）。</strong></p>
-          <ul className="text-sm leading-7 text-slate-700 space-y-1.5"><li>・平均年収 966万円です（2025年3月期 有価証券報告書・提出会社単体／全従業員平均・賞与含む）。前期からは微増（約+3.9万円）となっています。</li><li>・平均年齢40.2歳・平均勤続年数14.4年です（同 有価証券報告書）。業績連動賞与の比重が大きい給与構造が高水準を支えています。</li><li>・職種別・等級別のレンジは非公表です。エンジニア個人の提示額は求人・面談での確認が必要です。</li></ul>
+          <p className="text-sm leading-7 text-slate-700 mb-3"><strong>提出会社（任天堂株式会社単体）の平均年間給与は約982万円です（2026年3月期 有価証券報告書・全従業員平均・賞与含む、平均年齢40.5歳）。</strong></p>
+          <ul className="text-sm leading-7 text-slate-700 space-y-1.5"><li>・平均年収 約982万円です（2026年3月期 有価証券報告書・提出会社単体／全従業員平均・賞与含む）。前期（2025年3月期）の966万円から1.64%増えています。</li><li>・平均年齢40.5歳・平均勤続年数14.6年です（同 有価証券報告書）。</li><li>・職種別・等級別のレンジは非公表です。エンジニア個人の提示額は求人・面談での確認が必要です。</li></ul>
         </div>
 
-        <DataNote surveyedAt="2026年6月" sources={["任天堂 有価証券報告書（2025年3月期）", "任天堂 公式採用サイト（キャリア採用）", "IRBANK", "OpenWork（口コミ傾向）"]} />
+        <DataNote surveyedAt="2026年6月" sources={["任天堂 第86期（2026年3月期）有価証券報告書（EDINET S100Y9NX・2026年6月25日提出）", "任天堂 公式採用サイト（キャリア採用）", "OpenWork 任天堂株式会社（2026年11月30日確認）"]} />
 
         <section id="conclusion" className="mb-10">
           <h2 className="text-xl font-bold text-slate-800 mb-4">転職難易度と向いている人</h2>
@@ -86,7 +86,7 @@ export default function NintendoCompanyPage() {
             <ul className="space-y-2 text-sm text-blue-900">
               <li>・自社ハード（Nintendo Switch等）の制約下で体験品質を高める、C++中心の低レイヤー最適化が中核です。<strong>コンソールゲーム開発・組み込み近傍の経験者</strong>に向いています。</li>
               <li>・選考は<strong>作品選考＋複数回面接</strong>で、応募から内定まで2〜3か月かかります。即戦力性とモノづくりへの姿勢が重視されます。</li>
-              <li>・年収は提出会社単体の平均で<strong>966万円（2025年3月期・有価証券報告書）</strong>です。財務基盤が安定しており、業績連動賞与の比重が大きい給与構造とされています。</li>
+              <li>・年収は提出会社単体の平均で<strong>約982万円（2026年3月期・有価証券報告書）</strong>です。</li>
             </ul>
             <p className="text-xs text-blue-800 mt-3">逆に、最新のWebモダン技術を最優先したい人や、フルリモート前提の人は京都本社中心の働き方とミスマッチが起きやすい点に注意が必要です。</p>
           </div>
@@ -110,7 +110,7 @@ export default function NintendoCompanyPage() {
               ))}
             </tbody></table>
           </div>
-          <p className="text-xs text-slate-500">出典：任天堂「有価証券報告書」2025年3月期（提出会社＝任天堂株式会社単体の従業員データ）、IRBANK集計、任天堂公式採用サイトの職種紹介。連結従業員数は概数です。</p>
+          <p className="text-xs text-slate-500">出典：任天堂「有価証券報告書」第86期（2026年3月期・EDINET S100Y9NX）の従業員の状況（提出会社＝任天堂株式会社単体、連結は2026年3月31日現在）、任天堂公式採用サイトの職種紹介。</p>
         </section>
 
         <section id="feature" className="mb-10">
@@ -118,7 +118,7 @@ export default function NintendoCompanyPage() {
           <div className="space-y-4">
             <div className="bg-petrol-soft rounded-lg p-5"><h3 className="font-bold text-blue-800 mb-2">ハード×ソフトの一体開発</h3><p className="text-sm text-petrol-deep">ゲーム機本体からシステムソフト、ライブラリ、ゲームソフトまでを自社で一体開発する数少ない企業です。ハードの性能を引き出すための最適化や、限られたリソースの中で体験品質を高めるエンジニアリングが中核に置かれています。</p></div>
             <div className="bg-petrol-soft rounded-lg p-5"><h3 className="font-bold text-blue-800 mb-2">世界的IPのゲーム／サービス開発</h3><p className="text-sm text-petrol-deep">公式の職種紹介では、ゲーム開発はグラフィックス・物理演算・AI・サウンド・UI・ゲームシステム・通信など多岐にわたるプログラム実装を担当すると説明されています。ネットワークサービス開発はWebアプリケーション領域として独立した職種があります。</p></div>
-            <div className="bg-petrol-soft rounded-lg p-5"><h3 className="font-bold text-blue-800 mb-2">安定した財務基盤</h3><p className="text-sm text-petrol-deep">有価証券報告書ベースで平均勤続年数は14.4年と長く、定着率の高さがうかがえます。業績好調時には賞与の比重が大きくなる給与構造で、これが平均年収966万円（2025年3月期）を支える一因とされています。</p></div>
+            <div className="bg-petrol-soft rounded-lg p-5"><h3 className="font-bold text-blue-800 mb-2">安定した財務基盤</h3><p className="text-sm text-petrol-deep">有価証券報告書ベースで平均勤続年数は14.6年（2026年3月期・提出会社単体）です。平均年間給与は約982万円で、賞与を含む税込支給額です。</p></div>
           </div>
         </section>
 
@@ -140,14 +140,14 @@ export default function NintendoCompanyPage() {
           <h2 className="text-xl font-bold text-slate-800 mb-4">年収データ</h2>
           <div className="bg-slate-50 rounded-xl border border-slate-200 overflow-hidden mb-3">
             <table className="w-full text-sm">
-              <thead><tr className="bg-slate-100"><th className="px-4 py-3 text-left font-medium text-slate-700 border-b border-slate-200">項目</th><th className="px-4 py-3 text-left font-medium text-slate-700 border-b border-slate-200">数値（2025年3月期・提出会社単体）</th></tr></thead>
+              <thead><tr className="bg-slate-100"><th className="px-4 py-3 text-left font-medium text-slate-700 border-b border-slate-200">項目</th><th className="px-4 py-3 text-left font-medium text-slate-700 border-b border-slate-200">数値（2026年3月期・提出会社単体）</th></tr></thead>
               <tbody>{salaryRows.map(([k, v], i) => (<tr key={i} className={i % 2 === 0 ? "bg-white" : "bg-slate-50"}><td className="px-4 py-3 text-slate-600 border-b border-slate-200">{k}</td><td className="px-4 py-3 text-slate-700 border-b border-slate-200 font-medium">{v}</td></tr>))}</tbody>
             </table>
           </div>
           <p className="text-sm text-slate-600 leading-relaxed mb-2">
-            上表は任天堂の<strong>有価証券報告書（2025年3月期）</strong>に記載された提出会社（任天堂株式会社単体）の数値です。これは<strong>エンジニア以外も含む全従業員の平均</strong>であり、職種別・等級別の年収は公式に開示されていません。そのため、当ガイドでは出典のない等級別年収表は掲載していません。
+            上表は任天堂の<strong>有価証券報告書（2026年3月期）</strong>に記載された提出会社（任天堂株式会社単体）の数値です。これは<strong>エンジニア以外も含む全従業員の平均</strong>であり、職種別・等級別の年収は公式に開示されていません。そのため、当ガイドでは出典のない等級別年収表は掲載していません。
           </p>
-          <p className="text-xs text-slate-500">出典：任天堂「有価証券報告書」2025年3月期、IRBANK集計。エンジニア職の提示年収レンジは公式・求人サイトで継続的に確認できる公開値がないため記載を控えています。</p>
+          <p className="text-xs text-slate-500">出典：任天堂「有価証券報告書」第86期（2026年3月期・EDINET S100Y9NX）。エンジニア職の提示年収レンジは公式・求人サイトで継続的に確認できる公開値がないため記載を控えています。</p>
         </section>
 
         <section id="flow" className="mb-10">
@@ -180,18 +180,28 @@ export default function NintendoCompanyPage() {
         </section>
 
         <section id="review" className="mb-10">
-          <h2 className="text-xl font-bold text-slate-800 mb-4">社員口コミの傾向</h2>
+          <h2 className="text-xl font-bold text-slate-800 mb-4">口コミ・評判の掲載状況</h2>
           <p className="text-sm text-slate-600 leading-relaxed mb-3">
-            OpenWork等の口コミプラットフォームでは、任天堂について<strong>「ブランド力・京都勤務という条件への満足度が高い」「給与・福利厚生への評価が高い」</strong>という声が見られる一方、<strong>「業務量に対して人員が限られ、部署によっては残業が多い」「社内での成長機会・配置に課題を感じる場合がある」</strong>といった指摘も見られます。「会社（任天堂というプロダクト）が好きであることが前提になる」という趣旨の声もあり、IPやモノづくりへの愛着が定着の鍵になる傾向がうかがえます。
+            社員による評価は、<a href="https://www.openwork.jp/company.php?m_id=a0910000000FrgK" rel="nofollow noopener" target="_blank" className="text-petrol underline">OpenWork（任天堂株式会社）</a>で確認できます。2026年11月30日に同ページで確認した集計値は次のとおりです。
           </p>
-          <p className="text-xs text-slate-500">出典：OpenWork掲載の社員クチコミの傾向を要約しています（個別スコア・原文の転載はしていません）。評価は部署・時期・職種により大きく異なります。</p>
+          <div className="overflow-x-auto mb-3">
+            <table className="w-full text-sm border border-slate-200">
+              <tbody>
+                <tr className="border-b border-slate-200"><td className="p-2 font-medium">社員による会社評価スコア</td><td className="p-2">3.79（回答者149人・社員クチコミ711件）</td></tr>
+                <tr className="border-b border-slate-200"><td className="p-2 font-medium">残業時間（月間）・有給休暇消化率</td><td className="p-2">25.4時間・83.9%</td></tr>
+                <tr className="border-b border-slate-200"><td className="p-2 font-medium">評価が高い項目</td><td className="p-2">法令順守意識 4.9・社員の相互尊重 4.2・社員の士気 4.1・待遇面の満足度 4.0</td></tr>
+                <tr><td className="p-2 font-medium">評価が低い項目</td><td className="p-2">20代成長環境 2.9・人材の長期育成 2.9・人事評価の適正感 2.9・風通しの良さ 3.3</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-slate-500">出典：OpenWork 任天堂株式会社（2026年11月30日確認）。いずれも投稿者の主観にもとづく集計で、職種・部署・時期による違いは数値から読み取れません。クチコミ本文の要約・転載はしていません。</p>
         </section>
 
         <section id="middle" className="mb-10">
           <h2 className="text-xl font-bold text-slate-800 mb-4">30代・40代から見た任天堂</h2>
           <div className="space-y-4 text-sm text-slate-600 leading-relaxed">
-            <p>提出会社単体の<strong>平均年齢は40.2歳、平均勤続年数14.4年です</strong>（2025年3月期・有価証券報告書）。新卒からの長期勤続者が中核を占める組織で、年齢構成としては30代・40代のミドル層が多数派の落ち着いた環境といえます。中途で入る場合は、即戦力としての専門性に加え、長期での品質追求文化に馴染めるかが定着のポイントになります。</p>
-            <p>30代・40代のコンソールゲーム開発経験者・組み込み近傍のC++エンジニアにとっては、キャリアの専門性が直接活きる希少なポジションです。一方で、Webモダン技術やフルリモートを最優先するキャリア観の場合は、京都本社中心・自社技術中心の環境との相性を事前に見極めることをおすすめします。年収面では平均966万円が一つの基準となり、前職年収との比較や賞与比率の確認が重要です。</p>
+            <p>提出会社単体の<strong>平均年齢は40.5歳、平均勤続年数14.6年です</strong>（2026年3月期・有価証券報告書）。新卒からの長期勤続者が中核を占める組織で、年齢構成としては30代・40代のミドル層が多数派の落ち着いた環境といえます。中途で入る場合は、即戦力としての専門性に加え、長期での品質追求文化に馴染めるかが定着のポイントになります。</p>
+            <p>30代・40代のコンソールゲーム開発経験者・組み込み近傍のC++エンジニアにとっては、キャリアの専門性が直接活きる希少なポジションです。一方で、Webモダン技術やフルリモートを最優先するキャリア観の場合は、京都本社中心・自社技術中心の環境との相性を事前に見極めることをおすすめします。年収面では平均約982万円（2026年3月期）が一つの基準となり、前職年収との比較や賞与比率の確認が重要です。</p>
             <p>転職活動では、ミドル層の年収交渉・キャリア整理の観点も押さえておきたいところです。<Link href="/knowledge/salary-40s/" className="text-petrol hover:underline">40代の年収相場</Link>や<Link href="/knowledge/market-value/" className="text-petrol hover:underline">市場価値の把握</Link>もあわせて確認してください。</p>
           </div>
         </section>
@@ -224,7 +234,7 @@ export default function NintendoCompanyPage() {
           <h2 className="text-xl font-bold text-slate-800 mb-4">ゲーム・IT業界の転職市場と任天堂の位置づけ</h2>
           <div className="space-y-3 text-sm text-slate-600 leading-relaxed">
             <p>経済産業省「IT人材需給に関する調査」（2019年公表の試算）では、2030年に最大約79万人のIT人材不足が見込まれています。需要が構造的に拡大するなかで、コンソールゲーム特有の低レイヤー最適化スキルは希少性が高く、任天堂のような自社ハードを持つ企業は限られた選択肢になります。</p>
-            <p>年代別の年収水準の目安として、レバテックが公表する正社員SEの平均年収（2025年）は30代約499万円・40代約618万円とされています。これはIT職全般の平均で、任天堂の提出会社平均966万円（2025年3月期・有価証券報告書）はこれを大きく上回ります。ただし有価証券報告書の値は全従業員平均であり、職種・等級・賞与により個人差が大きい点に留意が必要です。</p>
+            <p>年代別の年収水準の目安として、レバテックが公表する正社員SEの平均年収（2025年）は30代約499万円・40代約618万円とされています。これはIT職全般の平均で、任天堂の提出会社平均約982万円（2026年3月期・有価証券報告書）はこれを大きく上回ります。ただし有価証券報告書の値は全従業員平均であり、職種・等級・賞与により個人差が大きい点に留意が必要です。</p>
             <p>つまり任天堂は「希少な専門性を、業界平均より高い水準で評価する」企業といえます。一方で募集職種が専門特化しているため、自分の経験がどの募集とマッチするかの見極めが転職成功の鍵になります。</p>
           </div>
         </section>

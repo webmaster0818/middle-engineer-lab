@@ -53,19 +53,19 @@ const industries: Industry[] = [
     ],
   },
   {
-    key: "auto", name: "自動車・車載", avg: 923,
+    key: "auto", name: "自動車・車載", avg: 935,
     note: "車載ソフト・制御の需要が拡大しています。大手は平均年齢が高く有価証券報告書平均も高めです。",
     companies: [
-      { name: "トヨタ自動車", slug: "toyota", salary: 983 },
+      { name: "トヨタ自動車", slug: "toyota", salary: 1006 },
       { name: "デンソー", slug: "denso", salary: 863 },
     ],
   },
   {
-    key: "game", name: "ゲーム・エンタメ", avg: 884,
+    key: "game", name: "ゲーム・エンタメ", avg: 886,
     note: "ゲーム・出版・エンタメです。ヒット次第で変動はありますが、大手は高水準を維持します。",
     companies: [
       { name: "バンダイナムコ", slug: "bandai-namco", salary: 1216 },
-      { name: "任天堂", slug: "nintendo", salary: 966 },
+      { name: "任天堂", slug: "nintendo", salary: 982 },
       { name: "カプコン", slug: "capcom", salary: 918 },
       { name: "KADOKAWA", slug: "kadokawa", salary: 885 },
       { name: "グリー（GREE）", slug: "gree", salary: 865 },
