@@ -107,6 +107,7 @@ const knowledgeCategories = [
       { name: "リモートワーク転職", href: "/knowledge/remote-work/", desc: "フルリモート求人の探し方と現実です。" },
       { name: "ワークライフバランス", href: "/knowledge/work-life-balance/", desc: "働き方を軸にした転職先の選び方です。" },
       { name: "IT業界はブラックか", href: "/knowledge/it-industry-working-conditions/", desc: "情報通信業の労働時間・残業・離職率・有給取得率を厚労省の統計で16産業と比べ、白書の調査結果と見分け方を整理します。" },
+      { name: "SEのやりがい", href: "/knowledge/se-yarigai/", desc: "厚労省の転職者実態調査で、情報通信業の転職者の仕事内容への満足度と11項目の16産業中の順位を集計します。" },
       { name: "IT人材の需要", href: "/knowledge/it-jinzai-demand/", desc: "経済産業省の需給試算の前提と9通りの結果、ハローワークの有効求人倍率と情報通信業の就業者数の推移（当サイト集計）を整理します。" },
       { name: "スタートアップvs大企業", href: "/knowledge/startup-vs-enterprise/", desc: "規模で変わる働き方とリスクです。" },
       { name: "マネジメントへの道", href: "/knowledge/management/", desc: "プレイヤーから管理職への移行の進め方です。" },
