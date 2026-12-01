@@ -333,7 +333,7 @@ export default function ManufacturingPage() {
                 { name: "富士フイルムHD", href: "/company/fujifilm/", salary: "1,124万円", note: "2025年3月期・HD単体" },
                 { name: "トヨタ自動車", href: "/company/toyota/", salary: "1,006万円", note: "2026年3月期" },
                 { name: "日立製作所", href: "/company/hitachi/", salary: "995万円", note: "2026年3月期" },
-                { name: "パナソニックHD", href: "/company/panasonic/", salary: "956万円", note: "2025年3月期・HD" },
+                { name: "パナソニックHD", href: "/company/panasonic/", salary: "988万円", note: "2026年3月期・HD" },
                 { name: "デンソー", href: "/company/denso/", salary: "863万円", note: "2025年3月期" },
               ],
             },

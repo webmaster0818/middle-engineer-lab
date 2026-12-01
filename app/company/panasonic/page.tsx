@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/company/panasonic/" },
   title: "パナソニックの年収は平均956万円【2026年・有報】エンジニア転職・選考ガイド",
   description:
-    "パナソニックのエンジニア転職を実データで解説します。有価証券報告書の平均年収956万円(2025年3月期・HD)、持株会社制とコネクト社のDX、Blue Yonder、選考フロー、口コミ傾向、30代40代視点まで網羅しています。",
+    "パナソニックのエンジニア転職を実データで解説します。有価証券報告書の平均年間給与988万円(2026年3月期・HD)、持株会社制とコネクト社のDX、Blue Yonder、選考フロー、口コミ傾向、30代40代視点まで網羅しています。",
 };
 
 const toc = [
@@ -30,8 +30,8 @@ const basicData: [string, string][] = [
   ["業種", "総合電機・エネルギー・B2Bソリューション・IoT"],
   ["主な事業会社", "パナソニック コネクト（B2B・DX）、パナソニック エナジー（車載電池）ほか"],
   ["従業員数", "連結 約23万人規模（公式IR・有価証券報告書ベース。年度で変動）"],
-  ["提出会社（HD）の平均年間給与", "956万円（2025年3月期 有価証券報告書・全社員平均）"],
-  ["平均年齢 / 勤続年数", "44.0歳 / 17.9年（同 有価証券報告書・HD提出会社ベース）"],
+  ["提出会社（HD）の平均年間給与", "988万円（9,880,585円・2026年3月期 有価証券報告書・前期比+3.0%）"],
+  ["平均年齢 / 勤続年数", "44.1歳 / 18.6年（同 有価証券報告書・HD提出会社1,431人）"], ["パナソニック株式会社の平均年間給与", "862万円（8,616,392円・14,500人・43.6歳・同 有価証券報告書「最大人員会社の状況」）"],
   ["本社所在地", "大阪府門真市"],
   ["公開されている主な技術領域", "B2B/SCM DX（Blue Yonder）、組み込み/IoT、エッジ、クラウド、AI/画像解析"],
 ];
@@ -43,7 +43,7 @@ const faqs = [
   },
   {
     q: "パナソニックの平均年収はいくらですか？",
-    a: "2025年3月期の有価証券報告書によると、提出会社であるパナソニック ホールディングス（HD）の従業員の平均年間給与は956万円、平均年齢44.0歳、平均勤続年数17.9年です。これは持株会社（HD）提出会社ベースの全社員平均であり、各事業会社やグループ全体の平均とは異なる点に注意が必要です。",
+    a: "2026年3月期の有価証券報告書（第119期・2026年6月19日提出）によると、提出会社であるパナソニック ホールディングス（HD）の従業員1,431人の平均年間給与は9,880,585円（約988万円・前期比+3.0%）、平均年齢44.1歳、平均勤続年数18.6年です。同じ有価証券報告書の「最大人員会社の状況」では、パナソニック株式会社（14,500人）の平均年間給与は8,616,392円（約862万円）です。HDの値は持株会社の全社員平均で、各事業会社やグループ全体の平均とは異なります。前期（2025年3月期）は956万円でした。",
   },
   {
     q: "パナソニックの事業構造（持株会社制）はどうなっていますか？",
@@ -84,7 +84,7 @@ export default function PanasonicCompanyPage() {
 
   return (
     <>
-      <ArticleJsonLd title="パナソニック エンジニア転職ガイド" description="パナソニックへのエンジニア転職を実データで解説します。有価証券報告書の平均年収956万円、持株会社制とコネクト社のDX、Blue Yonder、選考フロー、口コミ傾向、30代40代視点まで網羅しています。" url="/company/panasonic/" />
+      <ArticleJsonLd title="パナソニック エンジニア転職ガイド" description="パナソニックへのエンジニア転職を実データで解説します。有価証券報告書の平均年間給与988万円、持株会社制とコネクト社のDX、Blue Yonder、選考フロー、口コミ傾向、30代40代視点まで網羅しています。" url="/company/panasonic/" />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
       <Breadcrumb items={[{ name: "組込みの転職ガイド", href: "/skill/embedded/" }, { name: "IT企業平均年収ランキング43社【有報準拠】", href: "/salary/company-ranking/" }, { name: "ホーム", href: "/" }, { name: "企業別ガイド", href: "/company/" }, { name: "パナソニック" }]} />
 
@@ -95,15 +95,15 @@ export default function PanasonicCompanyPage() {
         {/* 直答box (P0/company年収) */}
         <div className="bg-petrol-soft border-l-4 border-petrol-deep rounded-r-xl p-6 mb-6">
           <h2 className="text-lg font-bold text-slate-900 mb-2">【直答】パナソニックの年収は？</h2>
-          <p className="text-sm leading-7 text-slate-700 mb-3"><strong>提出会社（パナソニック ホールディングス）の平均年間給与は956万円です（2025年3月期 有価証券報告書・全社員平均、平均年齢44.0歳）。</strong></p>
-          <ul className="text-sm leading-7 text-slate-700 space-y-1.5"><li>・平均年間給与 956万円です（2025年3月期 有価証券報告書・HD提出会社ベース／全社員平均、平均勤続年数17.9年）。</li><li>・これは持株会社（HD）ベースの全社員平均で、パナソニック株式会社や各事業会社（コネクト等）、グループ全体の平均とは異なります。</li><li>・事業会社・職種別の公式レンジは非公表です。具体額はエージェント・求人での確認が現実的です。</li></ul>
+          <p className="text-sm leading-7 text-slate-700 mb-3"><strong>提出会社（パナソニック ホールディングス）の平均年間給与は約988万円です（2026年3月期 有価証券報告書・全社員平均、平均年齢44.1歳）。</strong></p>
+          <ul className="text-sm leading-7 text-slate-700 space-y-1.5"><li>・平均年間給与 9,880,585円です（2026年3月期 有価証券報告書・HD提出会社1,431人の全社員平均、平均勤続年数18.6年、前期比+3.0%）。</li><li>・これは持株会社（HD）ベースの全社員平均です。同じ有価証券報告書では、パナソニック株式会社（14,500人）が8,616,392円、パナソニック インダストリー株式会社（9,359人）が8,294,005円と開示されています。コネクト等ほかの事業会社とグループ全体の平均は開示されていません。</li><li>・事業会社・職種別の公式レンジは非公表です。具体額はエージェント・求人での確認が現実的です。</li></ul>
         </div>
 
         <p className="text-slate-700 leading-relaxed mb-6">
           パナソニックは持株会社制（パナソニック ホールディングス傘下に事業会社が並ぶ構造）を採り、IT/ソフトウェアエンジニアの中心的な活躍領域は<strong>B2B/DXを担うパナソニック コネクト</strong>です。同社はSCM領域のSaaS企業<strong>Blue Yonder</strong>を取り込み、現場データ×AIによる付加価値創出を進めています。本ガイドでは、有価証券報告書・公式採用ページ・口コミプラットフォームなど<strong>出典が確認できる情報のみ</strong>を使い、エンジニア転職の実態を整理します。製造業の現場知識を持つミドルエンジニアにも接点の多い企業です。
         </p>
 
-        <DataNote surveyedAt="2026年6月" sources={["パナソニック ホールディングス 2025年3月期 有価証券報告書", "パナソニック コネクト 公式採用ページ", "OpenWork（社員クチコミ傾向）"]} />
+        <DataNote surveyedAt="2026年12月1日（年収）" sources={["パナソニック ホールディングス 2026年3月期 有価証券報告書（EDINET S100YETA）", "パナソニック コネクト 公式採用ページ", "OpenWork（社員クチコミ傾向）"]} />
 
         <nav aria-label="目次" className="bg-slate-50 border border-slate-200 rounded-xl p-5 mb-10">
           <p className="font-bold text-slate-700 mb-3 text-sm">目次</p>
@@ -120,7 +120,7 @@ export default function PanasonicCompanyPage() {
             <p><strong>難易度は高めです。ただし事業会社ごとの通年採用のため、専門性が募集要件に合えば30代・40代にも十分に機会があります。IT/ソフトウェアはコネクト社が中心です。</strong></p>
             <p>・<strong>向いている人</strong>：B2B/SCMのDX・SaaS開発、組み込み/IoT/エッジ、クラウド、AI/画像解析の実務経験者、製造現場×ITに関心がある人です。</p>
             <p>・<strong>向いていない人</strong>：単一のWebプロダクトのみを志向する人、事業会社・部署による文化差を許容しにくい人です。</p>
-            <p>・<strong>年収の目安</strong>：HD提出会社の全社員平均は956万円です（2025年3月期有価証券報告書）。事業会社・職種別の公式レンジは非公表のため、具体額はエージェント経由で確認するのが現実的です。</p>
+            <p>・<strong>年収の目安</strong>：HD提出会社の全社員平均は約988万円、パナソニック株式会社は約862万円です（2026年3月期有価証券報告書）。事業会社・職種別の公式レンジは非公表のため、具体額はエージェント経由で確認するのが現実的です。</p>
           </div>
         </section>
 
@@ -180,9 +180,9 @@ export default function PanasonicCompanyPage() {
           <h2 className="text-xl font-bold text-slate-800 mb-4">年収データ</h2>
           <div className="bg-amber-50 border border-amber-200 rounded-lg p-5 mb-4">
             <p className="text-sm text-amber-900 leading-relaxed">
-              <strong>有価証券報告書（2025年3月期）の全社員平均年収：956万円</strong><br />
-              平均年齢44.0歳／平均勤続年数17.9年です（提出会社＝パナソニック ホールディングスの値）。<br className="hidden md:block" />
-              <strong className="block mt-1">注意：</strong>この956万円は<strong>持株会社（HD）提出会社ベース</strong>の全社員平均で、パナソニック株式会社や各事業会社（コネクト等）、グループ全体の平均とは異なります。日本経済新聞の企業年収データなど複数の二次情報も同水準（約956万円）を報じています。
+              <strong>有価証券報告書（2026年3月期）の平均年間給与：9,880,585円（約988万円）</strong><br />
+              平均年齢44.1歳／平均勤続年数18.6年／従業員1,431人です（提出会社＝パナソニック ホールディングスの値・前期956万円から+3.0%）。<br className="hidden md:block" />
+              <strong className="block mt-1">注意：</strong>この約988万円は<strong>持株会社（HD）提出会社ベース</strong>の全社員平均です。同じ有価証券報告書の「最大人員会社の状況」では、パナソニック株式会社の平均年間給与は8,616,392円（約862万円・14,500人・43.6歳）です。2025年度から平均年間給与は所得税法上の課税対象の給与等で算出され、前期比は同じ条件で比べた値と注記されています（<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YETA.pdf" target="_blank" rel="noopener noreferrer nofollow" className="underline">有価証券報告書 原本PDF</a>）。
             </p>
           </div>
           <p className="text-slate-700 text-sm leading-relaxed">
