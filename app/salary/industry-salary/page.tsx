@@ -75,7 +75,7 @@ const industries: Industry[] = [
     ],
   },
   {
-    key: "web", name: "Web・ネット・SaaS", avg: 796,
+    key: "web", name: "Web・ネット・SaaS", avg: 798,
     note: "メガベンチャーからSaaSスタートアップまでを含みます。有価証券報告書は全社平均かつ平均年齢が若いため数値は中位に出ますが、エンジニアの提示レンジ上限は高い傾向です。",
     companies: [
       { name: "メルカリ", slug: "mercari", salary: 1176 },
@@ -83,7 +83,7 @@ const industries: Industry[] = [
       { name: "プレイド", slug: "plaid", salary: 939 },
       { name: "LINEヤフー", slug: "line-yahoo", salary: 884 },
       { name: "ビジョナル/ビズリーチ", slug: "visional", salary: 861 },
-      { name: "楽天グループ", slug: "rakuten", salary: 820 },
+      { name: "楽天グループ", slug: "rakuten", salary: 851 },
       { name: "Sansan", slug: "sansan", salary: 780 },
       { name: "note（ノート）", slug: "note", salary: 763 },
       { name: "ラクスル（RAKSUL）", slug: "raksul", salary: 742 },
@@ -106,7 +106,7 @@ const faqs = [
   },
   {
     q: "Web・SaaS系は年収が低いのですか？",
-    a: "有価証券報告書の平均（約796万円）では中位に見えますが、これは全社平均かつ平均年齢が若いことが大きく影響しています。メルカリ1,176万円・リクルート1,145万円のように高水準の企業もあり、エンジニア職の提示年収レンジ上限はむしろ高い傾向です。平均額だけでなく、職種別・スキル別のレンジも併せて見るのが実務的です。",
+    a: "有価証券報告書の平均（約798万円）では中位に見えますが、これは全社平均かつ平均年齢が若いことが大きく影響しています。メルカリ1,176万円・リクルート1,145万円のように高水準の企業もあり、エンジニア職の提示年収レンジ上限はむしろ高い傾向です。平均額だけでなく、職種別・スキル別のレンジも併せて見るのが実務的です。",
   },
   {
     q: "この業界別年収はエンジニアの年収ですか？",

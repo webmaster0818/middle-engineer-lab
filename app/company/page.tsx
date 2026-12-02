@@ -32,7 +32,7 @@ const categories = [
       { slug: "mercari", name: "メルカリ", salary: "全社平均1,176万円(2025/6)", tech: "Go / Kubernetes / GCP / Microservices", desc: "マイクロサービス基盤と多国籍チームが特徴です。" },
       { slug: "line-yahoo", name: "LINEヤフー", salary: "全社平均902万円(2026/3)", tech: "Java / Kotlin / Spring / Kubernetes", desc: "国内最大級のトラフィックを扱う大規模開発が特徴です。" },
       { slug: "cyberagent", name: "サイバーエージェント", salary: "全社平均913.8万円(2025/9)", tech: "Go / React / AWS / MLOps", desc: "広告・メディア・ゲームと幅広い事業領域を持ちます。" },
-      { slug: "rakuten", name: "楽天グループ", salary: "全社平均820万円(2024/12)", tech: "Java / Spring / AWS / React", desc: "社内公用語を英語とし、EC〜フィンテックまで事業を横断しています。" },
+      { slug: "rakuten", name: "楽天グループ", salary: "全社平均851万円(2025/12)", tech: "Java / Spring / AWS / React", desc: "社内公用語を英語とし、EC〜フィンテックまで事業を横断しています。" },
       { slug: "dena", name: "DeNA", salary: "提出会社平均1,117.9万円(2026/3)", tech: "Go / Python / AWS / Unity", desc: "ゲーム・ヘルスケア・モビリティと多角的に事業を展開しています。" },
       { slug: "recruit", name: "リクルート", salary: "持株会社平均1,145万円(2025/3)", tech: "Java / React / GCP / Python", desc: "事業ドメインが広く、データ活用に積極的です。" },
       { slug: "zozo", name: "ZOZO", salary: "全社平均856万円(2026/3)", tech: "Go / Kotlin / AWS / Microservices", desc: "ファッションECの技術刷新を進めており、研究組織も有しています。" },

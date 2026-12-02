@@ -8,14 +8,14 @@ export const metadata: Metadata = {
   alternates: { canonical: "/company/rakuten/" },
   title: "楽天グループの年収は平均820万円【2026年・有報】エンジニア転職・選考ガイド",
   description:
-    "楽天グループへのエンジニア転職を実データで解説します。有価証券報告書の平均年収820万円（2024年12月期・全社員平均）、英語公用語環境、Java等の技術スタック、選考フロー、30代40代の現実までまとめました。",
+    "楽天グループへのエンジニア転職を実データで解説します。有価証券報告書の平均年収851万円（2025年12月期・全社員平均）、英語公用語環境、Java等の技術スタック、選考フロー、30代40代の現実までまとめました。",
 };
 
 const basicData: [string, string][] = [
   ["企業名", "楽天グループ株式会社（東証プライム・4755）"],
   ["事業領域", "EC・フィンテック・モバイル通信・トラベル等の多角的事業"],
-  ["平均年間給与", "820万円（2024年12月期 有価証券報告書・全社員平均）"],
-  ["平均年齢", "35.3歳（2024年12月期 有価証券報告書）"],
+  ["平均年間給与", "851万円（2025年12月期 有価証券報告書・全社員平均。前期820万円）"],
+  ["平均年齢", "36.0歳（2025年12月期 有価証券報告書）"],
   ["本社所在地", "東京都世田谷区（二子玉川）"],
   ["技術スタック（公開情報）", "Java / Python / Ruby / Go / Kotlin / JavaScript / TypeScript ほか"],
 ];
@@ -41,7 +41,7 @@ const faqs = [
   },
   {
     q: "楽天グループの平均年収はいくらですか？",
-    a: "2024年12月期の有価証券報告書によると、全社員平均の平均年間給与は820万円、平均年齢は35.3歳です。これは技術職に限らない全社員平均値であり、エンジニア個人の年収は職種・グレードにより異なります。",
+    a: "2025年12月期（第29期）の有価証券報告書によると、全社員平均の平均年間給与は8,508,495円（約851万円）、平均年齢は36.0歳です。前期（2024年12月期）の820万円から約31万円増えました。これは技術職に限らない全社員平均値であり、エンジニア個人の年収は職種・グレードにより異なります。",
   },
   {
     q: "楽天グループの技術スタックは？",
@@ -65,7 +65,7 @@ const faqs = [
   },
   {
     q: "30代・40代でも楽天グループに転職できますか？",
-    a: "平均年齢35.3歳と幅のある組織で、年齢よりも担えるロールと専門性が重視される傾向があります。70以上のサービスを抱えるため、特定ドメインの深い経験やマネジメント経験が活かしやすい環境です。",
+    a: "平均年齢36.0歳（2025年12月期）と幅のある組織で、年齢よりも担えるロールと専門性が重視される傾向があります。70以上のサービスを抱えるため、特定ドメインの深い経験やマネジメント経験が活かしやすい環境です。",
   },
 ];
 
@@ -82,7 +82,7 @@ export default function RakutenCompanyPage() {
 
   return (
     <>
-      <ArticleJsonLd title="楽天グループ エンジニア転職ガイド" description="楽天グループへのエンジニア転職を実データで解説します。有価証券報告書の平均年収820万円（2024年12月期・全社員平均）、英語公用語環境、Java等の技術スタック、選考フロー、30代40代の現実までまとめました。" url="/company/rakuten/" />
+      <ArticleJsonLd title="楽天グループ エンジニア転職ガイド" description="楽天グループへのエンジニア転職を実データで解説します。有価証券報告書の平均年収851万円（2025年12月期・全社員平均）、英語公用語環境、Java等の技術スタック、選考フロー、30代40代の現実までまとめました。" url="/company/rakuten/" />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
       <Breadcrumb items={[{ name: "フルスタックの転職ガイド", href: "/skill/typescript/" }, { name: "Pythonの転職ガイド", href: "/skill/python/" }, { name: "Rubyの転職ガイド", href: "/skill/ruby/" }, { name: "Kotlinの転職ガイド", href: "/skill/kotlin/" }, { name: "Javaの転職ガイド", href: "/skill/java/" }, { name: "IT企業平均年収ランキング43社【有報準拠】", href: "/salary/company-ranking/" }, { name: "ホーム", href: "/" }, { name: "企業別ガイド", href: "/company/" }, { name: "楽天グループ" }]} />
 
@@ -93,8 +93,8 @@ export default function RakutenCompanyPage() {
         {/* 直答box (P0/company年収) */}
         <div className="bg-petrol-soft border-l-4 border-petrol-deep rounded-r-xl p-6 mb-6">
           <h2 className="text-lg font-bold text-slate-900 mb-2">【直答】楽天グループの年収は？</h2>
-          <p className="text-sm leading-7 text-slate-700 mb-3"><strong>楽天グループ株式会社の全社員平均年収は820万円です（2024年12月期 有価証券報告書・平均年齢35.3歳・平均勤続年数5.8年）。</strong></p>
-          <ul className="text-sm leading-7 text-slate-700 space-y-1.5"><li>・平均年間給与 820万円です（2024年12月期 有価証券報告書）。技術職に限らない全社員平均です。</li><li>・エンジニア職に限定した公式な提示年収レンジは一次情報が乏しく、当ガイドでは断定していません。</li><li>・実際の提示額はポジション・グレードにより幅があるため、個別求人・エージェント経由での確認が現実的です。</li></ul>
+          <p className="text-sm leading-7 text-slate-700 mb-3"><strong>楽天グループ株式会社の全社員平均年収は約851万円です（2025年12月期 有価証券報告書・8,508,495円・平均年齢36.0歳・平均勤続年数6.3年・従業員9,989人）。</strong></p>
+          <ul className="text-sm leading-7 text-slate-700 space-y-1.5"><li>・平均年間給与 約851万円です（2025年12月期 有価証券報告書。前期は820万円）。技術職に限らない全社員平均です。</li><li>・エンジニア職に限定した公式な提示年収レンジは一次情報が乏しく、当ガイドでは断定していません。</li><li>・実際の提示額はポジション・グレードにより幅があるため、個別求人・エージェント経由での確認が現実的です。</li></ul>
         </div>
 
         <p className="text-slate-600 leading-relaxed mb-4">
@@ -102,9 +102,9 @@ export default function RakutenCompanyPage() {
         </p>
 
         <DataNote
-          surveyedAt="2026年6月"
+          surveyedAt="2026年12月2日（年収）"
           sources={[
-            "楽天グループ 有価証券報告書（2024年12月期）",
+            "楽天グループ 有価証券報告書（2025年12月期・第29期・2026年3月26日提出・EDINET S100XTNW）",
             "楽天グループ公式 採用ページ",
             "OpenWork（口コミ傾向）",
           ]}
@@ -149,7 +149,7 @@ export default function RakutenCompanyPage() {
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-slate-400 mt-2">※平均年間給与・平均年齢は2024年12月期 有価証券報告書に基づく全社員平均値。技術スタックは公式採用ページの募集情報等の公開情報です。</p>
+          <p className="text-xs text-slate-400 mt-2">※平均年間給与・平均年齢は2025年12月期 有価証券報告書に基づく全社員平均値。技術スタックは公式採用ページの募集情報等の公開情報です。</p>
         </section>
 
         <section id="features" className="mb-10">
@@ -188,16 +188,17 @@ export default function RakutenCompanyPage() {
         <section id="salary" className="mb-10">
           <h2 className="text-xl font-bold text-slate-800 mb-4">年収データ（有価証券報告書ベース）</h2>
           <p className="text-sm text-slate-600 leading-relaxed mb-4">
-            上場企業である楽天グループは、有価証券報告書で全社員平均の平均年間給与を開示しています。<strong>2024年12月期は820万円（平均年齢35.3歳・平均勤続年数5.8年・全社員平均）</strong>です。
+            上場企業である楽天グループは、有価証券報告書で全社員平均の平均年間給与を開示しています。<strong>2025年12月期は8,508,495円（約851万円・平均年齢36.0歳・平均勤続年数6.3年・従業員9,989人・全社員平均）</strong>です。前期（2024年12月期）は820万円（平均年齢35.3歳・平均勤続年数5.8年）でした。
           </p>
           <div className="bg-slate-50 rounded-xl border border-slate-200 overflow-hidden mb-4">
             <table className="w-full text-sm">
               <tbody>
                 {[
-                  ["平均年間給与（全社員平均）", "820万円"],
-                  ["平均年齢", "35.3歳"],
-                  ["平均勤続年数", "5.8年"],
-                  ["対象決算期", "2024年12月期"],
+                  ["平均年間給与（全社員平均）", "約851万円（8,508,495円）"],
+                  ["平均年齢", "36.0歳"],
+                  ["平均勤続年数", "6.3年"],
+                  ["従業員数（提出会社）", "9,989人"],
+                  ["対象決算期", "2025年12月期（前期 2024年12月期は820万円）"],
                 ].map(([label, val], i) => (
                   <tr key={i} className={i % 2 === 0 ? "bg-white" : "bg-slate-50"}>
                     <th className="px-4 py-3 text-left font-medium text-slate-700 w-2/5 border-b border-slate-200">{label}</th>
@@ -207,7 +208,7 @@ export default function RakutenCompanyPage() {
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-slate-400 mb-4">出典: 楽天グループ 有価証券報告書（2024年12月期）。技術職に限らない<strong>全社員平均</strong>の平均年間給与です。エンジニア個人の年収は職種・グレードにより異なります。</p>
+          <p className="text-xs text-slate-400 mb-4">出典: <a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100XTNW.pdf" target="_blank" rel="noopener noreferrer" className="underline">楽天グループ 有価証券報告書（2025年12月期・第29期）「従業員の状況（2）提出会社の状況」</a>（2026年12月2日確認）。技術職に限らない<strong>全社員平均</strong>の平均年間給与です。エンジニア個人の年収は職種・グレードにより異なります。</p>
           <div className="bg-amber-50 border border-amber-200 rounded-lg p-4 text-sm text-amber-900">
             <p className="leading-relaxed">エンジニア職に限定した公式な提示年収レンジは一次情報が乏しいため本ページでは断定を避けています。実際の提示はポジション・グレードにより幅があるため、転職エージェント経由で個別の求人ごとに確認することを推奨します。</p>
           </div>
@@ -246,10 +247,10 @@ export default function RakutenCompanyPage() {
           <h2 className="text-xl font-bold text-slate-800 mb-4">30代・40代エンジニアの視点</h2>
           <div className="space-y-4 text-sm text-slate-600 leading-relaxed">
             <p>
-              楽天グループは平均年齢35.3歳（2024年12月期・全社員平均）で、70以上のサービスを抱える大規模組織です。30代・40代のミドルエンジニアにとっては、<strong>特定ドメイン（EC・金融・通信など）の深い経験やマネジメント経験を活かしやすい</strong>という特徴があります。一方、社内公用語が英語であるため、英語環境への適応は事前に意識しておきたいポイントです。
+              楽天グループは平均年齢36.0歳（2025年12月期・全社員平均）で、70以上のサービスを抱える大規模組織です。30代・40代のミドルエンジニアにとっては、<strong>特定ドメイン（EC・金融・通信など）の深い経験やマネジメント経験を活かしやすい</strong>という特徴があります。一方、社内公用語が英語であるため、英語環境への適応は事前に意識しておきたいポイントです。
             </p>
             <p>
-              年収面では、参考値としてレバテックが公表する正社員SEの年代別平均年収（2025年）は30代約499万円・40代約618万円です。楽天グループの全社員平均（820万円）はこれを上回りますが、これはグレード上位層を含む全社平均であり、入社時の提示はポジション・グレード次第です。30代・40代は個別求人で具体的なレンジをご確認ください。
+              年収面では、参考値としてレバテックが公表する正社員SEの年代別平均年収（2025年）は30代約499万円・40代約618万円です。楽天グループの全社員平均（約851万円・2025年12月期）はこれを上回りますが、これはグレード上位層を含む全社平均であり、入社時の提示はポジション・グレード次第です。30代・40代は個別求人で具体的なレンジをご確認ください。
             </p>
             <p>
               働き方は部署により差があるという口コミ傾向があるため、面談時にチームの開発スタイル・残業傾向・英語の使用頻度を確認しておくと安心です。<Link href="/age/40s/" className="text-petrol hover:underline">40代の転職事情</Link>や<Link href="/knowledge/salary-40s/" className="text-petrol hover:underline">40代の年収戦略</Link>も合わせて確認してください。
