@@ -156,6 +156,7 @@ const knowledgeCategories = [
       { name: "iDeCo・企業型DCと転職", href: "/knowledge/ideco/", desc: "転職時の移換手続きと6か月放置の自動移換リスクです。" },
       { name: "失業保険の受給と転職", href: "/knowledge/unemployment-insurance/", desc: "自己都合/会社都合の給付制限・受給期間と転職活動です。" },
       { name: "健康保険の任意継続vs国保", href: "/knowledge/health-insurance/", desc: "退職後の任意継続（2年・20日期限）と国保の比較です。" },
+      { name: "保険証・資格確認書の返却と郵送", href: "/knowledge/health-insurance-card-return/", desc: "退職時の保険証・資格確認書の返却義務と期限を健康保険法施行規則第51条で確認し、郵送する場合の方法別の送料・追跡・補償を比較します。" },
       { name: "住民税と転職", href: "/knowledge/residence-tax/", desc: "前年所得課税の仕組みと退職時期で変わる徴収方法です。" },
       { name: "副業の確定申告", href: "/knowledge/side-job-tax/", desc: "20万円ルールの正しい意味・所得区分・住民税申告を解説します。" },
     ],
@@ -232,6 +233,10 @@ const knowledgeCategories = [
       { name: "OSI参照モデル", href: "/knowledge/osi-model/", desc: "7層の役割をITU-T X.200の原文で整理し、TCP/IPの4層（RFC 1122）との対応と、curl -v の出力を層ごとに読む方法を掲載します。" },
       { name: "Pythonのオブジェクト指向", href: "/knowledge/python-oop/", desc: "クラス・継承とsuper()・@property・名前マングリング・dataclass・ABC・Protocolを、公式資料と当サイトの実行結果（Python 3.9.6）でご説明します。" },
       { name: "Visual Basicとは", href: "/knowledge/visual-basic/", desc: "VB6・VB.NET・VBA・VBScriptの4系統の最新版とサポート状況を公式資料で整理し、.NET各版のSDKに含まれるVBの版を集計します。" },
+      { name: "プロビジョニングとは", href: "/knowledge/provisioning/", desc: "NIST・SCIM（RFC 7644）・AWS・Microsoftなどの公式定義を対象別に比べ、IaC・構成管理・デプロイとの違いとIPAシラバスでの扱いを整理します。" },
+      { name: "ネイティブアプリとは", href: "/knowledge/native-app/", desc: "Webアプリ・PWA・Flutter等との違いを、公式資料から作成した配布・費用・使える機能の比較表と開発者調査の集計でご説明します。" },
+      { name: "ITILファンデーションの難易度", href: "/knowledge/itil-foundation/", desc: "試験仕様（40問・60分・65％）と日本の受験料を公式で確認し、合格に必要な正答数とITサービスマネージャ試験との比較表を掲載します。" },
+      { name: "クローリングとは", href: "/knowledge/crawling/", desc: "クローラーの仕組みとrobots.txtの規則をRFC 9309とGoogle公式で整理し、当サイトのrobots.txtをPythonで判定した結果と著作権法の条文を掲載します。" },
     ],
   },
 ];
