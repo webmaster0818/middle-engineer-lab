@@ -37,7 +37,7 @@ const categories = [
       { slug: "recruit", name: "リクルート", salary: "持株会社平均1,145万円(2025/3)", tech: "Java / React / GCP / Python", desc: "事業ドメインが広く、データ活用に積極的です。" },
       { slug: "zozo", name: "ZOZO", salary: "全社平均856万円(2026/3)", tech: "Go / Kotlin / AWS / Microservices", desc: "ファッションECの技術刷新を進めており、研究組織も有しています。" },
       { slug: "visional", name: "Visional（ビズリーチ）", salary: "全社平均861万円(2025/7)", tech: "Scala / TypeScript / AWS / Kubernetes", desc: "HR Tech領域で事業を展開し、プロダクト志向のエンジニア組織を持ちます。" },
-      { slug: "softbank", name: "ソフトバンク", salary: "全社平均849万円(2025/3)", tech: "Java / Python / AWS / AI/ML", desc: "通信×AIを軸に、大規模インフラと新規事業の両面で事業を進めています。" },
+      { slug: "softbank", name: "ソフトバンク", salary: "全社平均871万円(2026/3)", tech: "Java / Python / AWS / AI/ML", desc: "通信×AIを軸に、大規模インフラと新規事業の両面で事業を進めています。" },
       { slug: "smartnews", name: "SmartNews", salary: "公式平均は非公開", tech: "Java / Scala / Spark / AWS", desc: "大規模配信×機械学習を少数精鋭で支えるメディアテックです。" },
       { slug: "gmo-internet", name: "GMOインターネットグループ", salary: "持株693万円(2024/12)", tech: "Go / PHP / Java / TypeScript / AWS", desc: "ドメイン・クラウド・決済・金融の基盤を支える持株会社です。" },
       { slug: "dmm", name: "DMM.com", salary: "非開示(非上場)", tech: "Go / PHP / TypeScript / React / Vue", desc: "50以上の事業を展開する非上場メガベンチャーです。" },

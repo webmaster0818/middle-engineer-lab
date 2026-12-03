@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/company/softbank/" },
   title: "ソフトバンクの年収は平均849万円【2026年・有報】エンジニア転職・選考ガイド",
   description:
-    "ソフトバンクのエンジニア転職を実データで解説します。有価証券報告書の平均年収849万円(2025年3月期)、AI・5G・法人DXの募集職種と選考フロー、口コミ傾向、30代40代視点まで網羅しています。",
+    "ソフトバンクのエンジニア転職を実データで解説します。有価証券報告書の平均年収871万円(2026年3月期)、AI・5G・法人DXの募集職種と選考フロー、口コミ傾向、30代40代視点まで網羅しています。",
 };
 
 const toc = [
@@ -29,9 +29,9 @@ const basicData: [string, string][] = [
   ["企業名", "ソフトバンク株式会社（証券コード9434）"],
   ["業種", "通信・AI・法人DX"],
   ["事業領域", "コンシューマ通信、法人DX、メディア・EC、ファイナンス、先端技術（AI等）"],
-  ["従業員数", "連結 約5万人規模（公式IR・有価証券報告書ベース。年度で変動）"],
-  ["提出会社の平均年間給与", "849万円（2025年3月期 有価証券報告書・全社員平均）"],
-  ["平均年齢 / 勤続年数", "41.7歳 / 14.5年（同 有価証券報告書）"],
+  ["従業員数", "連結 58,432名・提出会社 19,150名（2026年3月期 有価証券報告書・2026年3月31日現在）"],
+  ["提出会社の平均年間給与", "871万円（8,713千円・前期比+2.6%／2026年3月期 有価証券報告書・全社員平均。前期は849万円）"],
+  ["平均年齢 / 勤続年数", "42.0歳 / 14.8年（同 有価証券報告書）"],
   ["本社所在地", "東京都港区"],
   ["公開されている主な技術領域", "AI/ML、AIプラットフォーム、AI-RAN、5G、クラウド、法人DX"],
 ];
@@ -43,7 +43,7 @@ const faqs = [
   },
   {
     q: "ソフトバンクの平均年収はいくらですか？",
-    a: "2025年3月期の有価証券報告書によると、ソフトバンク株式会社（提出会社）の従業員の平均年間給与は849万円、平均年齢41.7歳、平均勤続年数14.5年です。これは全従業員の平均であり、エンジニア職に限定した公式レンジではありません。日本経済新聞の企業年収データなど複数の二次情報も同水準（約849万円）を報じています。",
+    a: "2026年3月期（第40期・2026年6月19日提出）の有価証券報告書によると、ソフトバンク株式会社（提出会社）の従業員の平均年間給与は8,713千円（約871万円・前期比+2.6%）、平均年齢42.0歳、平均勤続年数14.8年、従業員数19,150名です。これは全従業員の平均であり、エンジニア職に限定した公式レンジではありません。前期（2025年3月期）は849万円でした。",
   },
   {
     q: "ソフトバンクのAIエンジニア職にはどんな経験が求められますか？",
@@ -84,7 +84,7 @@ export default function SoftbankCompanyPage() {
 
   return (
     <>
-      <ArticleJsonLd title="ソフトバンク エンジニア転職ガイド" description="ソフトバンクへのエンジニア転職を実データで解説します。有価証券報告書の平均年収849万円、AI・5G・法人DXの募集職種と選考フロー、口コミ傾向、30代40代視点まで網羅しています。" url="/company/softbank/" />
+      <ArticleJsonLd title="ソフトバンク エンジニア転職ガイド" description="ソフトバンクへのエンジニア転職を実データで解説します。有価証券報告書の平均年収871万円（2026年3月期）、AI・5G・法人DXの募集職種と選考フロー、口コミ傾向、30代40代視点まで網羅しています。" url="/company/softbank/" />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
       <Breadcrumb items={[{ name: "AI・機械学習の転職ガイド", href: "/skill/ai-ml/" }, { name: "IT企業平均年収ランキング43社【有報準拠】", href: "/salary/company-ranking/" }, { name: "ホーム", href: "/" }, { name: "企業別ガイド", href: "/company/" }, { name: "ソフトバンク" }]} />
 
@@ -95,15 +95,15 @@ export default function SoftbankCompanyPage() {
         {/* 直答box (P0/company年収) */}
         <div className="bg-petrol-soft border-l-4 border-petrol-deep rounded-r-xl p-6 mb-6">
           <h2 className="text-lg font-bold text-slate-900 mb-2">【直答】ソフトバンクの年収は？</h2>
-          <p className="text-sm leading-7 text-slate-700 mb-3"><strong>ソフトバンク株式会社（9434・提出会社）の平均年間給与は849万円です（2025年3月期 有価証券報告書・全社員平均、平均年齢41.7歳／平均勤続14.5年）。</strong></p>
-          <ul className="text-sm leading-7 text-slate-700 space-y-1.5"><li>・平均年間給与 849万円です（2025年3月期 有価証券報告書・提出会社の全社員平均）。エンジニア職限定の数値ではありません。</li><li>・ソフトバンクグループ（9984）とは別法人です。日本経済新聞の企業年収データなど二次情報も同水準（約849万円）です。</li><li>・職種別の公式年収レンジは非公表です。賞与・インセンティブが業績連動で上振れするとの口コミがあります。提示条件は求人票・エージェントで確認が必要です。</li></ul>
+          <p className="text-sm leading-7 text-slate-700 mb-3"><strong>ソフトバンク株式会社（9434・提出会社）の平均年間給与は約871万円です（2026年3月期 有価証券報告書・全社員平均、平均年齢42.0歳／平均勤続14.8年）。</strong></p>
+          <ul className="text-sm leading-7 text-slate-700 space-y-1.5"><li>・平均年間給与 約871万円（8,713千円）です（2026年3月期 有価証券報告書・提出会社の全社員平均。前期849万円から+2.6%）。エンジニア職限定の数値ではありません。</li><li>・ソフトバンクグループ（9984）とは別法人です。</li><li>・職種別の公式年収レンジは非公表です。提示条件は求人票・エージェントで確認が必要です。</li></ul>
         </div>
 
         <p className="text-slate-700 leading-relaxed mb-6">
           ソフトバンク株式会社（証券コード9434）は、コンシューマ通信を基盤に、<strong>AI・5G・法人DX</strong>へ事業を広げる総合テクノロジー企業です。公式キャリア採用ページでは、AI/MLエンジニアやAIプラットフォーム構築エンジニア、AI-RAN関連など、AI・データ・研究開発領域の募集職種が具体的に公開されています。本ガイドでは、有価証券報告書・公式採用ページ・口コミプラットフォームなど<strong>出典が確認できる情報のみ</strong>を使い、エンジニア転職の実態を整理します。
         </p>
 
-        <DataNote surveyedAt="2026年6月" sources={["ソフトバンク株式会社 2025年3月期 有価証券報告書", "ソフトバンク 公式キャリア採用ページ", "OpenWork・転職会議（社員クチコミ傾向）"]} />
+        <DataNote surveyedAt="2026年12月" sources={["ソフトバンク株式会社 2026年3月期 有価証券報告書（EDINET S100YE76）", "ソフトバンク 公式キャリア採用ページ", "OpenWork・転職会議（社員クチコミ傾向）"]} />
 
         <nav aria-label="目次" className="bg-slate-50 border border-slate-200 rounded-xl p-5 mb-10">
           <p className="font-bold text-slate-700 mb-3 text-sm">目次</p>
@@ -120,7 +120,7 @@ export default function SoftbankCompanyPage() {
             <p><strong>難易度は中〜高めです。AI・通信・法人DXを通年で幅広く募集しており、専門性と「スピード文化」への適性が合えば30代・40代にも機会が多い傾向にあります。</strong></p>
             <p>・<strong>向いている人</strong>：AI/ML・データ基盤、5G/通信ネットワーク、クラウド、法人向けSI/DXの実務経験者、スピード重視・新規事業に挑戦したい人です。</p>
             <p>・<strong>向いていない人</strong>：腰を据えた長期開発のみを好む人、評価制度・業務量の変動を許容しにくい人です。</p>
-            <p>・<strong>年収の目安</strong>：全社員平均は849万円です（2025年3月期有価証券報告書）。賞与・インセンティブが業績連動で上振れする傾向との口コミがあります。職種別の公式レンジは非公表です。</p>
+            <p>・<strong>年収の目安</strong>：全社員平均は約871万円です（2026年3月期有価証券報告書）。職種別の公式レンジは非公表です。</p>
           </div>
         </section>
 
@@ -180,8 +180,8 @@ export default function SoftbankCompanyPage() {
           <h2 className="text-xl font-bold text-slate-800 mb-4">年収データ</h2>
           <div className="bg-amber-50 border border-amber-200 rounded-lg p-5 mb-4">
             <p className="text-sm text-amber-900 leading-relaxed">
-              <strong>有価証券報告書（2025年3月期）の全社員平均年収：849万円</strong><br />
-              平均年齢41.7歳／平均勤続年数14.5年です（提出会社＝ソフトバンク株式会社の値）。全従業員の平均であり、エンジニア職に限定した公式レンジではありません。日本経済新聞の企業年収データなど複数の二次情報も同水準（約849万円）を報じています。
+              <strong>有価証券報告書（2026年3月期）の全社員平均年収：約871万円</strong><br />
+              平均年齢42.0歳／平均勤続年数14.8年です（提出会社＝ソフトバンク株式会社の値）。全従業員の平均であり、エンジニア職に限定した公式レンジではありません。出典：<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YE76.pdf" target="_blank" rel="noopener noreferrer" className="underline">有価証券報告書 第40期（EDINET）</a>
             </p>
           </div>
           <p className="text-slate-700 text-sm leading-relaxed">

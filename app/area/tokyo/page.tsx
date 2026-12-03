@@ -340,7 +340,7 @@ export default function TokyoAreaPage() {
                   { name: "NTTデータ", href: "/company/ntt-data/", salary: "923万円", note: "2025年3月期" },
                   { name: "サイバーエージェント", href: "/company/cyberagent/", salary: "913.8万円", note: "2025年9月期" },
                   { name: "LINEヤフー", href: "/company/line-yahoo/", salary: "902万円", note: "2026年3月期・二次集計" },
-                  { name: "ソフトバンク", href: "/company/softbank/", salary: "849万円", note: "2025年3月期" },
+                  { name: "ソフトバンク", href: "/company/softbank/", salary: "871万円", note: "2026年3月期" },
                   { name: "楽天グループ", href: "/company/rakuten/", salary: "820万円", note: "2024年12月期" },
                   { name: "MIXI", href: "/company/mixi/", salary: "847万円", note: "2026年3月期・単体" },
                   { name: "Sansan", href: "/company/sansan/", salary: "780万円", note: "2025年5月期" },
