@@ -72,6 +72,7 @@ const knowledgeCategories = [
       { name: "エージェントは複数登録すべき？", href: "/knowledge/multiple-agents/", desc: "3社併用が基本とされる理由です。" },
       { name: "エージェント初回面談の準備", href: "/knowledge/agent-first-meeting/", desc: "初回で伝えるべきこと・聞くべきことです。" },
       { name: "転職エージェントに相談だけはできる？", href: "/knowledge/agent-consult-only/", desc: "職業安定法の手数料の規定と令和6年度の求職者手数料の実績（当サイト算出）、主要8社の公式ページの利用条件・費用・退会方法を比較します。" },
+      { name: "人材紹介会社とは", href: "/knowledge/recruitment-agency/", desc: "人材紹介会社（有料職業紹介事業者）の定義を職業安定法の条文で整理し、許可の要件・有効期間、上限制・届出制の手数料、許可番号の見方と、令和6年度の事業所数・手数料内訳の集計を掲載します。" },
       { name: "エージェントに断られたら", href: "/knowledge/agent-rejection/", desc: "登録を断られたときの原因と対処です。" },
       { name: "スカウトサービスの使い方", href: "/knowledge/scout/", desc: "スカウト型で効率的に求人を集めます。" },
       { name: "直接応募という選択肢", href: "/knowledge/direct-apply/", desc: "エージェントを使わない応募の是非です。" },
@@ -242,6 +243,9 @@ const knowledgeCategories = [
       { name: "運用保守とは", href: "/knowledge/operation-maintenance/", desc: "運用と保守の違いを共通フレーム2013・IPA試験シラバスで比較し、保守の4タイプ、IT予算の配分、内製・外部委託の割合を公的資料でご説明します。" },
       { name: "MVP開発とは", href: "/knowledge/mvp-development/", desc: "デジタル庁・IPA・Eric Ries氏の定義を原文で確かめ、公的資料13件でのMVPの記載状況（当サイト集計）とPoC・プロトタイプとの違いをまとめます。" },
       { name: "システム監査とは", href: "/knowledge/system-audit/", desc: "経済産業省のシステム監査基準の定義と12の基準を原文で整理し、情報セキュリティ監査・J-SOX・ISMS審査との違い、監査企業台帳60者と試験17回分の推移（当サイト集計）を掲載します。" },
+      { name: "ORACLE MASTERの難易度", href: "/knowledge/oracle-master/", desc: "Bronze〜Platinumの出題数・合格ライン・前提資格・受験料を日本オラクル公式で確認し、合格に必要な正答数と取得費用、データベーススペシャリスト試験との比較を当サイトで算出しています。" },
+      { name: "院内SEとは", href: "/knowledge/hospital-se/", desc: "院内SEの役割を厚生労働省ガイドライン第7.0版で整理し、電子カルテ普及率の推移と未導入病院数（当サイト算出）、医療情報技師の認定者の勤務先構成比をまとめています。" },
+      { name: "テクニカルサポートの年収", href: "/knowledge/technical-support/", desc: "賃金構造基本統計調査から算出した関連職種の年収目安（609.8万円・407.0万円）、職業分類でのテクニカルサポート・ITヘルプデスクの定義、有効求人倍率の推移を公的統計でご説明します。" },
     ],
   },
 ];
