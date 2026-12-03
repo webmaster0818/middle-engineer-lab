@@ -28,6 +28,7 @@ const knowledgeCategories = [
       { name: "LinkedIn活用術", href: "/knowledge/linkedin/", desc: "スカウトを呼び込むプロフィールの整え方です。" },
       { name: "サイドプロジェクトの活かし方", href: "/knowledge/side-project/", desc: "個人開発を職務経歴で強みに変えます。" },
       { name: "エンジニアの履歴書テンプレート", href: "/knowledge/rirekisho-template/", desc: "厚生労働省履歴書様式例の13欄と旧JIS様式との違いを集計し、各欄の書き方と資格の正式名称を整理します。" },
+      { name: "職歴ロンダリングとは", href: "/knowledge/career-history-falsification/", desc: "法令用語ではないことをe-Govで確認し、モデル就業規則の懲戒事由・判決2件・入社手続きで前職の情報が記載される書類の一覧から、経歴詐称のリスクと正しい説明方法を整理します。" },
     ],
   },
   {
@@ -237,6 +238,10 @@ const knowledgeCategories = [
       { name: "ネイティブアプリとは", href: "/knowledge/native-app/", desc: "Webアプリ・PWA・Flutter等との違いを、公式資料から作成した配布・費用・使える機能の比較表と開発者調査の集計でご説明します。" },
       { name: "ITILファンデーションの難易度", href: "/knowledge/itil-foundation/", desc: "試験仕様（40問・60分・65％）と日本の受験料を公式で確認し、合格に必要な正答数とITサービスマネージャ試験との比較表を掲載します。" },
       { name: "クローリングとは", href: "/knowledge/crawling/", desc: "クローラーの仕組みとrobots.txtの規則をRFC 9309とGoogle公式で整理し、当サイトのrobots.txtをPythonで判定した結果と著作権法の条文を掲載します。" },
+      { name: "ホワイトハッカーとは", href: "/knowledge/white-hacker/", desc: "公的資料での位置づけを法令検索で確かめ、勉強の進め方、公的教材の公式条件の比較、支援士試験の年齢別合格率（当サイト集計）、不正アクセス禁止法の条文を整理します。" },
+      { name: "運用保守とは", href: "/knowledge/operation-maintenance/", desc: "運用と保守の違いを共通フレーム2013・IPA試験シラバスで比較し、保守の4タイプ、IT予算の配分、内製・外部委託の割合を公的資料でご説明します。" },
+      { name: "MVP開発とは", href: "/knowledge/mvp-development/", desc: "デジタル庁・IPA・Eric Ries氏の定義を原文で確かめ、公的資料13件でのMVPの記載状況（当サイト集計）とPoC・プロトタイプとの違いをまとめます。" },
+      { name: "システム監査とは", href: "/knowledge/system-audit/", desc: "経済産業省のシステム監査基準の定義と12の基準を原文で整理し、情報セキュリティ監査・J-SOX・ISMS審査との違い、監査企業台帳60者と試験17回分の推移（当サイト集計）を掲載します。" },
     ],
   },
 ];
