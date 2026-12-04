@@ -337,7 +337,7 @@ export default function TokyoAreaPage() {
                   { name: "野村総合研究所（NRI）", href: "/company/nri/", salary: "1,333万円", note: "2026年3月期" },
                   { name: "メルカリ", href: "/company/mercari/", salary: "1,176万円", note: "2025年6月期" },
                   { name: "リクルートHD", href: "/company/recruit/", salary: "1,145万円", note: "2025年3月期・持株全社員" },
-                  { name: "NTTデータ", href: "/company/ntt-data/", salary: "923万円", note: "2025年3月期" },
+                  { name: "NTTデータ", href: "/company/ntt-data/", salary: "958万円", note: "2026年3月期" },
                   { name: "サイバーエージェント", href: "/company/cyberagent/", salary: "913.8万円", note: "2025年9月期" },
                   { name: "LINEヤフー", href: "/company/line-yahoo/", salary: "902万円", note: "2026年3月期・二次集計" },
                   { name: "ソフトバンク", href: "/company/softbank/", salary: "871万円", note: "2026年3月期" },

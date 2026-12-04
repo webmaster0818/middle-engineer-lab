@@ -353,7 +353,7 @@ export default function ManufacturingPage() {
               rows: [
                 { name: "野村総合研究所（NRI）", href: "/company/nri/", salary: "1,333万円", note: "2026年3月期" },
                 { name: "富士通", href: "/company/fujitsu/", salary: "1,012万円", note: "2026年3月期" },
-                { name: "NTTデータ", href: "/company/ntt-data/", salary: "923万円", note: "2025年3月期" },
+                { name: "NTTデータ", href: "/company/ntt-data/", salary: "958万円", note: "2026年3月期" },
               ],
             },
           ].map((g, gi) => (

@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/company/ntt-data/" },
   title: "NTTデータ エンジニア転職ガイド【2026年】年収・選考フロー",
   description:
-    "NTTデータへのエンジニア転職を解説します。有価証券報告書の平均年収(2025年3月期)、国内最大級SIerの採用特徴、公式採用ページの選考フロー、口コミ傾向、30代・40代の有力な選択肢を出典を明記してまとめました。",
+    "NTTデータへのエンジニア転職を解説します。親会社NTTの有価証券報告書に載る平均年間給与958万円（2026年3月期）、採用の特徴、選考フロー、OpenWorkの評価を出典つきでまとめました。",
 };
 
 const toc = [
@@ -19,7 +19,7 @@ const toc = [
   { id: "salary", label: "年収データ" },
   { id: "flow", label: "選考フロー" },
   { id: "interview", label: "面接で重視される点" },
-  { id: "review", label: "口コミ・評判の傾向" },
+  { id: "review", label: "口コミ・評判の掲載状況" },
   { id: "middle", label: "30代・40代の視点" },
   { id: "agents", label: "おすすめエージェント" },
   { id: "faq", label: "よくある質問" },
@@ -27,10 +27,10 @@ const toc = [
 ];
 
 const basic: [string, string][] = [
-  ["企業名", "株式会社NTTデータグループ"],
+  ["企業名", "株式会社NTTデータ（国内事業会社。持株会社は株式会社NTTデータグループ）"],
   ["業種", "システムインテグレーション・ITサービス"],
-  ["上場区分", "東証プライム上場（NTTグループ）"],
-  ["平均年収", "923万円（2025年3月期 有価証券報告書・全社員平均、平均年齢39.7歳）"],
+  ["上場区分", "非上場（NTTデータグループは2025年9月に上場廃止し、NTT株式会社の完全子会社。NTT 有価証券報告書 第41期の沿革）"],
+  ["平均年間給与", "958万円（株式会社NTTデータ・2026年3月期・平均年齢37.8歳・平均勤続13.0年・13,189人。NTT株式会社 有価証券報告書 第41期（2026年3月期）「最大人員会社等の状況」）"],
   ["連結売上収益", "約4兆6,387億円（2025年3月期）"],
   ["本社所在地", "東京都江東区"],
   ["主要顧客領域", "金融・公共・通信・法人（社会インフラ系）"],
@@ -52,8 +52,9 @@ const features = [
 ];
 
 const salaryRows: [string, string][] = [
-  ["全社員平均年収（2025年3月期）", "923万円（平均年齢39.7歳）"],
-  ["出典", "NTTデータグループ 有価証券報告書（2025年3月期）に基づく公表値"],
+  ["株式会社NTTデータ（2026年3月期）", "9,583,906円（約958万円・前期比+4.6%）／平均年齢37.8歳・平均勤続13.0年・従業員13,189人"],
+  ["出典（2026年3月期）", "NTT株式会社 有価証券報告書 第41期（2026年3月期）「最大人員会社等の状況」"],
+  ["参考：NTTデータグループ（持株・2025年3月期）", "923万円（平均年齢39.7歳）。上場廃止後、同社の有価証券報告書は公式IRに2026年3月期分の掲載がありません（2026年12月4日確認）"],
 ];
 
 const flow = [
@@ -71,7 +72,7 @@ const faqs = [
   },
   {
     q: "NTTデータの平均年収はいくら？",
-    a: "2025年3月期の有価証券報告書に基づく公表値で全社員平均923万円（平均年齢39.7歳）です。これは全社員平均であり、エンジニア職個別の年収レンジを示すものではありません。",
+    a: "親会社NTT株式会社の有価証券報告書（第41期・2026年3月期）の「最大人員会社等の状況」によると、株式会社NTTデータの平均年間給与は9,583,906円（約958万円・前期比+4.6%）、平均年齢37.8歳、従業員13,189人です。全社員の平均であり、エンジニア職個別の年収レンジを示すものではありません。",
   },
   {
     q: "選考フローはどうなっている？",
@@ -83,11 +84,11 @@ const faqs = [
   },
   {
     q: "福利厚生は？",
-    a: "口コミプラットフォームではNTTグループならではの福利厚生の充実を評価する声が多く見られます。テレワーク・フレックス・短時間勤務など多様な働き方の制度が整っているとされています。",
+    a: "当サイトでは福利厚生の制度内容を公式資料で確認できていないため、具体的な制度名は掲載していません。応募時に公式の採用情報でご確認ください。参考として、OpenWorkの株式会社NTTデータのページでは有給休暇消化率82.7%と表示されています（2026年12月4日確認）。",
   },
   {
     q: "残業やワークライフバランスは？",
-    a: "OpenWork等の口コミプラットフォームでは、ワークライフバランスを評価する声がある一方、プロジェクトによっては仕事量が多いとの声も見られ、配属による差が大きい傾向にあります。",
+    a: "OpenWorkの株式会社NTTデータのページ（2026年12月4日確認）では、回答者3,152人の集計で月間残業時間31.8時間・有給休暇消化率82.7%と表示されています。プロジェクトや配属による差は、この数値からは分かりません。",
   },
   {
     q: "SIerからWeb系も検討すべき？",
@@ -112,7 +113,7 @@ export default function NttDataCompanyPage() {
 
   return (
     <>
-      <ArticleJsonLd title="NTTデータ エンジニア転職ガイド" description="NTTデータへのエンジニア転職を解説します。有価証券報告書の平均年収(2025年3月期)、選考フロー、口コミ傾向を出典を明記してまとめました。" url="/company/ntt-data/" />
+      <ArticleJsonLd title="NTTデータ エンジニア転職ガイド" description="NTTデータへのエンジニア転職を解説します。親会社NTTの有価証券報告書に載る平均年間給与（2026年3月期）、選考フロー、OpenWorkの評価を出典つきでまとめました。" url="/company/ntt-data/" />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
       <Breadcrumb items={[{ name: "AWSの転職ガイド", href: "/skill/aws/" }, { name: "GCPの転職ガイド", href: "/skill/gcp/" }, { name: "Azureの転職ガイド", href: "/skill/azure/" }, { name: "Javaの転職ガイド", href: "/skill/java/" }, { name: "ホーム", href: "/" }, { name: "企業別ガイド", href: "/company/" }, { name: "NTTデータ" }]} />
 
@@ -123,13 +124,13 @@ export default function NttDataCompanyPage() {
         {/* 直答box (P0/company年収) */}
         <div className="bg-petrol-soft border-l-4 border-petrol-deep rounded-r-xl p-6 mb-6">
           <h2 className="text-lg font-bold text-slate-900 mb-2">【直答】NTTデータの年収は？</h2>
-          <p className="text-sm leading-7 text-slate-700 mb-3"><strong>全社員平均の平均年収は923万円です（2025年3月期 有価証券報告書・全社員平均、平均年齢39.7歳）。</strong></p>
-          <ul className="text-sm leading-7 text-slate-700 space-y-1.5"><li>・全社員平均年収 923万円です（2025年3月期 有価証券報告書、平均年齢39.7歳）。管理職等を含む全社員平均で、職種別の年収を示す値ではありません。</li><li>・東証プライム上場（NTTグループ）の国内最大級SIerで、キャリア採用は注力施策として拡大しています。</li><li>・エンジニア職の個別レンジは非公表です。実際の提示額は求人票・オファー面談での確認が必要です。</li></ul>
+          <p className="text-sm leading-7 text-slate-700 mb-3"><strong>株式会社NTTデータの平均年間給与は958万円です（2026年3月期・平均年齢37.8歳。親会社NTTの有価証券報告書「最大人員会社等の状況」）。</strong></p>
+          <ul className="text-sm leading-7 text-slate-700 space-y-1.5"><li>・平均年間給与 958万円（前期比+4.6%）です（2026年3月期、従業員13,189人）。管理職等を含む全社員平均で、職種別の年収を示す値ではありません。</li><li>・NTTグループ（2025年9月にNTTデータグループが上場廃止・NTTの完全子会社）の国内最大級SIerで、キャリア採用は注力施策として拡大しています。</li><li>・エンジニア職の個別レンジは非公表です。実際の提示額は求人票・オファー面談での確認が必要です。</li></ul>
         </div>
         <p className="text-slate-600 text-sm leading-relaxed mb-4">
-          NTTデータは、金融・公共・通信といった社会インフラを支える国内最大級のSIerです。本記事では、有価証券報告書の平均年収、公式採用ページの選考フロー、口コミの傾向を出典を明記して整理し、30代・40代エンジニアが転職を判断する材料をまとめます。
+          NTTデータは、金融・公共・通信といった社会インフラを支える国内最大級のSIerです。本記事では、有価証券報告書の平均年間給与、公式採用ページの選考フロー、OpenWorkの評価を出典を明記して整理し、30代・40代エンジニアが転職を判断する材料をまとめます。
         </p>
-        <DataNote surveyedAt="2026年6月" sources={["NTTデータグループ 有価証券報告書（2025年3月期）", "NTTデータ 経験者採用情報（公式）", "OpenWork等の口コミプラットフォーム", "厚生労働省 job tag", "経済産業省 IT人材需給調査（2019年公表）"]} />
+        <DataNote surveyedAt="2026年6月" sources={["NTT株式会社 有価証券報告書 第41期（2026年3月期）", "NTTデータグループ 有価証券報告書（2025年3月期）", "NTTデータ 経験者採用情報（公式）", "OpenWork 株式会社NTTデータ（2026年12月4日確認）", "厚生労働省 job tag", "経済産業省 IT人材需給調査（2019年公表）"]} />
 
         <nav className="bg-slate-50 border border-slate-200 rounded-lg p-5 mb-10">
           <p className="font-bold text-slate-700 text-sm mb-3">目次</p>
@@ -146,7 +147,7 @@ export default function NttDataCompanyPage() {
           <h2 className="text-xl font-bold text-slate-800 mb-4">転職難易度と向いている人</h2>
           <div className="bg-petrol-soft border border-[var(--line)] rounded-xl p-6">
             <p className="text-slate-700 text-sm leading-relaxed mb-3">
-              <strong></strong>NTTデータは「社会インフラ級の大規模案件」と「安定した処遇（全社員平均923万円／2025年3月期 有価証券報告書）」を両立したいエンジニアに向いている企業です。人気が高く難易度は高い水準にありますが、キャリア採用は注力施策として拡大しています。
+              <strong></strong>NTTデータは「社会インフラ級の大規模案件」と「安定した処遇（平均年間給与958万円／2026年3月期）」を両立したいエンジニアに向いている企業です。人気が高く難易度は高い水準にありますが、キャリア採用は注力施策として拡大しています。
             </p>
             <ul className="space-y-1.5 text-sm text-slate-600">
               <li>・<strong>向いている人</strong>：大規模SI／PMO・PM経験者、金融・公共・通信のドメイン経験者、安定基盤で長期的にキャリアを築きたい人</li>
@@ -216,7 +217,7 @@ export default function NttDataCompanyPage() {
             </table>
           </div>
           <p className="text-sm text-slate-600 leading-relaxed">
-            参考までに、IT職全体の市場水準としては、レバテックの2025年公表値で正社員SEの30代平均が約499万円、40代平均が約618万円とされています。NTTデータの全社員平均923万円はこれを上回りますが、管理職等を含む全社員平均である点に注意してください。エンジニア職の実際の提示額は求人票・オファー面談でご確認ください。
+            参考までに、IT職全体の市場水準としては、レバテックの2025年公表値で正社員SEの30代平均が約499万円、40代平均が約618万円とされています。NTTデータの平均年間給与958万円（2026年3月期）はこれを上回りますが、管理職等を含む全社員平均である点に注意してください。エンジニア職の実際の提示額は求人票・オファー面談でご確認ください。
           </p>
         </section>
 
@@ -236,7 +237,7 @@ export default function NttDataCompanyPage() {
         <section id="interview" className="mb-10 scroll-mt-20">
           <h2 className="text-xl font-bold text-slate-800 mb-4">面接で重視される点</h2>
           <p className="text-sm text-slate-600 leading-relaxed mb-3">
-            公開情報・口コミの傾向から、面接では次のような点が確認されやすいと考えられます（傾向の整理であり、質問内容の断定ではありません）。
+            当サイトでは面接内容の一次情報（公式の公表や出典のある体験記）を確認できていません。以下は、本記事で整理した事業内容（大規模SI・金融/公共/通信）から、応募前に職務経歴で整理しておくとよい観点です。実際の質問内容を示すものではありません。
           </p>
           <ul className="space-y-2 text-sm text-slate-600 border border-slate-200 rounded-lg p-5">
             <li className="flex items-start gap-2"><span className="text-petrol shrink-0">✓</span>大規模プロジェクトでの役割・推進経験の具体性</li>
@@ -248,29 +249,19 @@ export default function NttDataCompanyPage() {
         </section>
 
         <section id="review" className="mb-10 scroll-mt-20">
-          <h2 className="text-xl font-bold text-slate-800 mb-4">口コミ・評判の傾向</h2>
+          <h2 className="text-xl font-bold text-slate-800 mb-4">口コミ・評判の掲載状況</h2>
           <p className="text-sm text-slate-600 leading-relaxed mb-3">
-            OpenWork等の口コミプラットフォームでは、NTTデータについて次のような傾向の声が見られます（原文の転載ではなく傾向の要約です）。
+            社員クチコミサイトOpenWorkの「株式会社NTTデータ」のページに表示されている集計値です（2026年12月4日確認）。個々のクチコミの内容は転載せず、数値のみを掲載しています。
           </p>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-            <div className="border border-green-200 bg-green-50 rounded-lg p-5">
-              <h3 className="font-bold text-green-800 text-sm mb-2">良い傾向の声</h3>
-              <ul className="space-y-1.5 text-sm text-green-700">
-                <li>・福利厚生が非常に充実しているとの評価があります</li>
-                <li>・優秀な社員が多く学べる環境という声があります</li>
-                <li>・テレワーク等の多様な働き方の制度が整っているとの声があります</li>
-              </ul>
-            </div>
-            <div className="border border-amber-200 bg-amber-50 rounded-lg p-5">
-              <h3 className="font-bold text-amber-800 text-sm mb-2">気になる傾向の声</h3>
-              <ul className="space-y-1.5 text-sm text-amber-700">
-                <li>・プロジェクトによっては仕事量が多い傾向にあります</li>
-                <li>・成長機会は配属・案件により個人差があります</li>
-                <li>・大企業ゆえの調整・手続きの多さの指摘があります</li>
-              </ul>
-            </div>
-          </div>
-          <p className="text-xs text-slate-400 mt-2">出典：OpenWork等の口コミプラットフォームに見られる傾向の要約。</p>
+          <table className="w-full text-sm border border-slate-200">
+            <tbody>
+              <tr className="border-b border-slate-200"><th className="bg-slate-50 text-left p-2 w-1/2">社員による会社評価スコア</th><td className="p-2">4.20（回答者3,152人）</td></tr>
+              <tr className="border-b border-slate-200"><th className="bg-slate-50 text-left p-2">社員クチコミ件数</th><td className="p-2">14,435件</td></tr>
+              <tr className="border-b border-slate-200"><th className="bg-slate-50 text-left p-2">月間残業時間／有給休暇消化率</th><td className="p-2">31.8時間／82.7%</td></tr>
+              <tr><th className="bg-slate-50 text-left p-2">評価項目（5点満点）</th><td className="p-2">待遇面の満足度3.8・社員の士気3.5・風通しの良さ4.0・社員の相互尊重4.2・20代成長環境3.8・人材の長期育成4.1・法令順守意識4.8・人事評価の適正感3.4</td></tr>
+            </tbody>
+          </table>
+          <p className="text-xs text-slate-400 mt-2">出典：<a href="https://www.openwork.jp/company.php?m_id=a0910000000Frwt" rel="nofollow noopener" target="_blank" className="underline">OpenWork（株式会社NTTデータ）</a>（2026年12月4日確認）。回答者の在籍時期・職種はさまざまで、配属による差はこの数値からは分かりません。</p>
         </section>
 
         <section id="middle" className="mb-10 scroll-mt-20">
@@ -280,7 +271,7 @@ export default function NttDataCompanyPage() {
               30代・40代のミドルエンジニアにとってNTTデータは、これまでの大規模SI・PMO/PM・ドメイン経験を活かしやすく、安定基盤で長期的にキャリアを築ける選択肢です。キャリア採用が注力施策として拡大しているため、即戦力としての中途市場価値を評価してもらいやすい時期といえます。
             </p>
             <p>
-              一方、コードを書き続ける現場志向の人には、規模が大きい分マネジメント・調整業務の比重が上がる点が合うか確認が必要です。年収の絶対額（全社員平均923万円）は高水準ですが全社員平均であるため、自分の等級・提示額はオファー面談で必ずご確認ください。年代別の相場は<Link href="/knowledge/salary-40s/" className="text-petrol hover:underline">40代エンジニアの年収</Link>も参考になります。
+              一方、コードを書き続ける現場志向の人には、規模が大きい分マネジメント・調整業務の比重が上がる点が合うか確認が必要です。年収の絶対額（平均年間給与958万円・2026年3月期）は高水準ですが全社員平均であるため、自分の等級・提示額はオファー面談で必ずご確認ください。年代別の相場は<Link href="/knowledge/salary-40s/" className="text-petrol hover:underline">40代エンジニアの年収</Link>も参考になります。
             </p>
           </div>
         </section>

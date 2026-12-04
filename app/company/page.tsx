@@ -81,7 +81,7 @@ const categories = [
     companies: [
       { slug: "accenture", name: "アクセンチュア", salary: "600〜1,200万円", tech: "Java / SAP / AWS / Azure", desc: "戦略〜実装まで担う総合コンサルです。育成体制が手厚い点が特徴です。" },
       { slug: "nri", name: "野村総合研究所（NRI）", salary: "全社平均1,333万円(2026/3)", tech: "Java / AWS / Salesforce / SAP", desc: "金融系に強みを持つ国内大手で、コンサルティングとSIの両面を手がけています。" },
-      { slug: "ntt-data", name: "NTTデータ", salary: "全社平均923万円(2025/3)", tech: "Java / AWS / Azure / Spring", desc: "官公庁・金融の大規模システムで多数の実績があります。" },
+      { slug: "ntt-data", name: "NTTデータ", salary: "平均958万円(2026/3)", tech: "Java / AWS / Azure / Spring", desc: "官公庁・金融の大規模システムで多数の実績があります。" },
       { slug: "ibm", name: "日本IBM", salary: "公式平均は非公開", tech: "OpenShift / IBM Cloud / watsonx / Java", desc: "バンド制を採用する外資系企業で、コンサル・アーキテクト志向のミドル層に適しています。" },
       { slug: "scsk", name: "SCSK", salary: "全社平均796万円(2026/3)", tech: "Java / Python / AWS / Azure / クラウドネイティブ", desc: "住友商事系のフルラインナップ大手SIerです。働き方改革に積極的です。" },
       { slug: "shift", name: "SHIFT", salary: "全社平均684万円(2025/8)", tech: "ソフトウェアテスト / 品質保証(QA) / テスト自動化", desc: "ソフトウェア品質保証(QA)を軸に急成長する東証プライム企業です。" },
