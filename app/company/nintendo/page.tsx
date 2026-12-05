@@ -19,7 +19,7 @@ const toc = [
   { id: "salary", label: "年収データ" },
   { id: "flow", label: "選考フロー" },
   { id: "interview", label: "面接で重視される点" },
-  { id: "review", label: "社員口コミの傾向" },
+  { id: "review", label: "口コミ・評判の掲載状況" },
   { id: "middle", label: "30代・40代から見た任天堂" },
   { id: "agent", label: "おすすめエージェント3社" },
   { id: "faq", label: "よくある質問" },
@@ -68,7 +68,7 @@ export default function NintendoCompanyPage() {
         <p className="text-slate-600 text-sm leading-relaxed mb-2">
           任天堂株式会社へのエンジニア中途採用（キャリア採用）について、有価証券報告書と公式採用ページの一次情報をもとに、転職難易度・年収・技術スタック・選考フローを中立にまとめました。マリオ・ゼルダ・ポケモンといった世界的IPを、自社のゲーム機ハードウェアと一体で開発できる数少ない企業です。
         </p>
-        <p className="text-slate-500 text-sm mb-6">最終更新: 2026年6月 ｜ 出典は各データの直後に明記しています。</p>
+        <p className="text-slate-500 text-sm mb-6">最終更新: 2026年12月5日 ｜ 出典は各データの直後に明記しています。</p>
 
         {/* 直答box (P0/company年収) */}
         <div className="bg-petrol-soft border-l-4 border-petrol-deep rounded-r-xl p-6 mb-6">
@@ -85,7 +85,7 @@ export default function NintendoCompanyPage() {
             <p className="text-sm text-blue-900 font-bold mb-3">転職難易度：かなり高い（経験者・専門特化型）</p>
             <ul className="space-y-2 text-sm text-blue-900">
               <li>・自社ハード（Nintendo Switch等）の制約下で体験品質を高める、C++中心の低レイヤー最適化が中核です。<strong>コンソールゲーム開発・組み込み近傍の経験者</strong>に向いています。</li>
-              <li>・選考は<strong>作品選考＋複数回面接</strong>で、応募から内定まで2〜3か月かかります。即戦力性とモノづくりへの姿勢が重視されます。</li>
+              <li>・選考は<strong>作品選考＋複数回面接</strong>で、応募から内定まで2〜3か月かかります。必須の実務経験は職種ごとに募集要項に明記されています。</li>
               <li>・年収は提出会社単体の平均で<strong>約982万円（2026年3月期・有価証券報告書）</strong>です。</li>
             </ul>
             <p className="text-xs text-blue-800 mt-3">逆に、最新のWebモダン技術を最優先したい人や、フルリモート前提の人は京都本社中心の働き方とミスマッチが起きやすい点に注意が必要です。</p>
@@ -156,7 +156,7 @@ export default function NintendoCompanyPage() {
             {[
               ["STEP 1", "Web応募", "公式サイトの「キャリア採用Web応募」から応募します。登録メールアドレスに完了通知が届きます。"],
               ["STEP 2", "作品選考", "職種により、必要に応じて実施されます（ポートフォリオ・作品提出）。"],
-              ["STEP 3", "面接", "複数回が予定されています。専門性に加え、モノづくりへの姿勢・志望度が見られます。"],
+              ["STEP 3", "面接", "複数回が予定されています（公式の採用プロセスに評価項目の記載はありません）。"],
               ["STEP 4", "内定", "採用条件が提示されます。応募から内定まで2〜3か月程度、書類選考の結果連絡まで約1か月とされています。"],
             ].map(([step, title, desc], i) => (
               <li key={i} className="flex gap-4 border border-slate-200 rounded-lg p-4">
@@ -169,14 +169,15 @@ export default function NintendoCompanyPage() {
         </section>
 
         <section id="interview" className="mb-10">
-          <h2 className="text-xl font-bold text-slate-800 mb-4">面接で重視される点（公開情報・口コミ傾向ベース）</h2>
-          <p className="text-sm text-slate-600 leading-relaxed mb-3">具体的な面接質問リストは公式に公開されておらず、断定はできません。公開されている募集要項と口コミプラットフォームの傾向から、評価されやすいと考えられるポイントを一般化して挙げます。</p>
+          <h2 className="text-xl font-bold text-slate-800 mb-4">面接で重視される点（公式の募集要項ベース）</h2>
+          <p className="text-sm text-slate-600 leading-relaxed mb-3">面接での具体的な質問や評価基準は公式に公開されていないため、当サイトでは断定しません。ここでは、任天堂のキャリア採用ページに2026年12月5日時点で掲載されていた募集要項5職種の「適性」「求める人物像」の記載をまとめています。</p>
           <ul className="space-y-2 text-sm text-slate-600">
-            <li className="flex items-start gap-2"><span className="text-petrol shrink-0">✓</span>C++を中心とした実装力と、ハード制約下での最適化・パフォーマンスへの理解</li>
-            <li className="flex items-start gap-2"><span className="text-petrol shrink-0">✓</span>「遊び」の体験価値を技術でどう高めるかという、プロダクト志向の思考</li>
-            <li className="flex items-start gap-2"><span className="text-petrol shrink-0">✓</span>長期での品質追求・モノづくりへの姿勢（定着率の高い文化との整合）</li>
-            <li className="flex items-start gap-2"><span className="text-petrol shrink-0">✓</span>担当領域（グラフィックス／ネットワーク／組み込み等）の専門的な深さ</li>
+            <li className="flex items-start gap-2"><span className="text-petrol shrink-0">✓</span>職種ごとに必須の実務経験が明記されています。たとえば「ハードウェア生産ITシステムエンジニア」では、Java（Spring等）またはPython（FastAPI／Django等）によるWebアプリケーションの設計・開発経験3年以上、RDBのテーブル設計とSQL実装、Gitを用いたチーム開発が必須とされています</li>
+            <li className="flex items-start gap-2"><span className="text-petrol shrink-0">✓</span>同職種の「求める人物像」には、利用部門と円滑にコミュニケーションを取りながら進めること、本質的な課題の整理、周囲を巻き込んだ改善の推進、責任を持って最後までやり遂げることが挙げられています</li>
+            <li className="flex items-start gap-2"><span className="text-petrol shrink-0">✓</span>掲載5職種のうち4職種で、「共同作業に際し、周囲の人と円滑に連携でき」る方、または関係者と協調して取り組める方など、連携に関する記載があります</li>
+            <li className="flex items-start gap-2"><span className="text-petrol shrink-0">✓</span>デザイナー職（グラフィックデザイナー・立体造形物デザイナー）では、応募時に作品と作品の説明資料（制作期間・担当箇所など）の提出が求められます</li>
           </ul>
+          <p className="text-xs text-slate-500 mt-2">出典：<a href="https://www.nintendo.co.jp/jobs/career/index.html" rel="nofollow noopener" target="_blank" className="text-petrol underline">任天堂 キャリア採用：募集要項</a>（2026年12月5日確認・掲載職種：グラフィックデザイナー（広告）／立体造形物デザイナー（協業監修）／製品法規制対応エンジニア／ハードウェア生産ITシステムエンジニア／グローバルローカライズコーディネーター）。募集職種は随時入れ替わります。</p>
         </section>
 
         <section id="review" className="mb-10">
