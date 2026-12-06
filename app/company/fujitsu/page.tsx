@@ -17,6 +17,7 @@ const toc = [
   { id: "features", label: "エンジニア採用の特徴" },
   { id: "tech", label: "技術スタック・領域" },
   { id: "salary", label: "年収データ" },
+  { id: "fujitsu-japan", label: "富士通Japanの年収について" },
   { id: "flow", label: "選考フロー" },
   { id: "interview", label: "面接で重視される点" },
   { id: "review", label: "口コミ・評判の傾向" },
@@ -31,7 +32,7 @@ const basic: [string, string][] = [
   ["業種", "総合ITベンダー・SIer"],
   ["上場区分", "東証プライム上場"],
   ["平均年収", "1,012万円（2026年3月期 有価証券報告書・全社員平均、平均年齢42.7歳）"],
-  ["従業員数", "連結で十数万名規模（公式IR）"],
+  ["従業員数", "単体32,224人（2026年3月31日現在・有価証券報告書）。連結では十数万名規模（公式IR）"],
   ["本社所在地", "東京都港区"],
   ["主要領域", "DX（Fujitsu Uvance）・クラウド・AI・セキュリティ・コンピューティング"],
 ];
@@ -65,6 +66,10 @@ const flow = [
 ];
 
 const faqs = [
+  {
+    q: "富士通Japanの平均年収はいくらですか？",
+    a: "富士通Japan株式会社は富士通の100%子会社で、自社の有価証券報告書を提出しておらず、親会社である富士通の有価証券報告書（2026年3月期）にも富士通Japan単独の平均年間給与は記載されていません。公表されている1,012万円は富士通株式会社の全社員平均です。なお、2026年4月1日に富士通Japanの民需分野の一部事業は富士通に承継されています（2026年12月6日確認）。",
+  },
   {
     q: "富士通のエンジニア転職の難易度はどの程度ですか？",
     a: "東証プライム上場の大手で人気が高く、転職メディアでは難易度は高めと評されることが多くあります。ジョブ型採用のため、応募ポジションの専門性に合致した経験が重視されます。出典：talentsquare等の転職メディア解説。",
@@ -118,13 +123,13 @@ export default function FujitsuCompanyPage() {
 
       <article className="max-w-4xl mx-auto px-4 py-10">
         <h1 className="text-2xl md:text-3xl font-bold text-slate-800 mb-4">富士通 エンジニア転職ガイド【2026年版】</h1>
-        <p className="text-slate-500 text-sm mb-2">最終更新: 2026年6月 | DX推進と最先端コンピューティングの総合ITベンダー</p>
+        <p className="text-slate-500 text-sm mb-2">最終更新: 2026年12月 | DX推進と最先端コンピューティングの総合ITベンダー</p>
 
         {/* 直答box (P0/company年収) */}
         <div className="bg-petrol-soft border-l-4 border-petrol-deep rounded-r-xl p-6 mb-6">
           <h2 className="text-lg font-bold text-slate-900 mb-2">【直答】富士通の年収は？</h2>
           <p className="text-sm leading-7 text-slate-700 mb-3"><strong>富士通株式会社の平均年収は1,012万円です（2026年3月期 有価証券報告書・全社員平均、平均年齢42.7歳）。</strong></p>
-          <ul className="text-sm leading-7 text-slate-700 space-y-1.5"><li>・平均年収 1,012万円です（2026年3月期 有価証券報告書）。前期の929万円から80万円超増え、全社員平均で1,000万円台に到達しました。エンジニア職個別の年収レンジを示すものではありません。</li><li>・ジョブ型人材マネジメントを採用しており、職務・等級により金額に幅があります。</li><li>・エンジニア職の実際の提示額は求人票（ジョブディスクリプション）・オファーで確認が必要です。</li></ul>
+          <ul className="text-sm leading-7 text-slate-700 space-y-1.5"><li>・平均年収 1,012万円です（2026年3月期 有価証券報告書）。前期の929万円から80万円超増え、全社員平均で1,000万円台に到達しました。エンジニア職個別の年収レンジを示すものではありません。</li><li>・有価証券報告書の原数値は平均年間給与10,122,665円・平均年齢42.7歳・平均勤続年数17.6年・従業員数32,224人で、平均年間給与は前事業年度比9.0%の増加です（2026年3月31日現在・提出会社）。</li><li>・子会社の<strong>富士通Japan株式会社の平均年収は公表されていません</strong>（<a href="#fujitsu-japan" className="underline">詳しくはこちら</a>）。</li><li>・ジョブ型人材マネジメントを採用しており、職務・等級により金額に幅があります。</li><li>・エンジニア職の実際の提示額は求人票（ジョブディスクリプション）・オファーで確認が必要です。</li></ul>
         </div>
 
         <p className="text-slate-600 text-sm leading-relaxed mb-4">
@@ -217,7 +222,22 @@ export default function FujitsuCompanyPage() {
             </table>
           </div>
           <p className="text-sm text-slate-600 leading-relaxed">
-            参考までに、IT職全体の市場水準としては、レバテックの2025年公表値で正社員SEの30代平均が約499万円、40代平均が約618万円とされています。富士通の全社員平均929万円はこれを上回りますが、管理職等を含む全社員平均です。ジョブ型のため、エンジニア職の実際の提示額は求人票（ジョブディスクリプション）・オファーでご確認ください。
+            参考までに、IT職全体の市場水準としては、レバテックの2025年公表値で正社員SEの30代平均が約499万円、40代平均が約618万円とされています。富士通の全社員平均1,012万円（2026年3月期）はこれを上回りますが、管理職等を含む全社員平均です。ジョブ型のため、エンジニア職の実際の提示額は求人票（ジョブディスクリプション）・オファーでご確認ください。
+          </p>
+        </section>
+
+        <section id="fujitsu-japan" className="mb-10 scroll-mt-20">
+          <h2 className="text-xl font-bold text-slate-800 mb-4">富士通Japanの年収について</h2>
+          <p className="text-sm text-slate-600 leading-relaxed mb-3">
+            「富士通Japan 年収」で調べる方も多いため、当サイトで富士通株式会社の有価証券報告書（第126期・2026年6月26日提出）を確認しました。結果は次のとおりです。
+          </p>
+          <ul className="text-sm text-slate-600 leading-relaxed space-y-1.5 mb-3">
+            <li>・富士通Japan株式会社は富士通の連結子会社（議決権100%）で、自社では有価証券報告書を提出していません。親会社の有価証券報告書の「従業員の状況」にも、<strong>富士通Japan単独の平均年間給与の記載はありません</strong>。上記の1,012万円は富士通株式会社（提出会社）の数値で、富士通Japanの社員の年収ではありません。</li>
+            <li>・同じ有価証券報告書に掲載されている富士通Japanの指標は、管理職に占める女性労働者の割合11.1%、男性労働者の育児休業取得率86.4%、男女の賃金の差異76.3%（全労働者）です。</li>
+            <li>・富士通は2026年4月1日付で、富士通Japanの民需分野の準大手・中堅中小企業向けおよび地域農林水産機関向けのソリューションビジネスを吸収分割により承継しました。応募先が富士通と富士通Japanのどちらになるかは、求人票の雇用主欄でご確認ください。</li>
+          </ul>
+          <p className="text-xs text-slate-400">
+            出典：富士通株式会社 有価証券報告書 第126期（EDINET S100YM3K）https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YM3K.pdf （2026年12月6日確認）。富士通Japanの具体的な年収は、求人票・オファー面談で確認する必要があります。
           </p>
         </section>
 

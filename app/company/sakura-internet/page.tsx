@@ -22,7 +22,8 @@ const basicData: [string, string][] = [
   ["事業領域", "データセンター運営・クラウドコンピューティング（さくらのクラウド等）・GPUクラウド"],
   ["平均年間給与", "741万円（2026年3月期 有価証券報告書・全社員平均）"],
   ["平均年齢", "40.3歳（2026年3月期 有価証券報告書）"],
-  ["従業員数", "934名（2026年3月期 有価証券報告書・単体）"],
+  ["平均勤続年数", "7.04年（2026年3月期 有価証券報告書）"],
+  ["従業員数", "934名（2026年3月期 有価証券報告書・単体。前期末から117名増）／連結1,135名"],
   ["本社所在地", "大阪府大阪市（東京・福岡等にも拠点）"],
   ["技術スタック（公式）", "Go / Python / Ruby / TypeScript / React / Linux / KVM / OpenStack / Kubernetes / Terraform"],
 ];
@@ -91,13 +92,13 @@ export default function SakuraInternetCompanyPage() {
 
       <article className="max-w-4xl mx-auto px-4 py-10">
         <h1 className="text-2xl md:text-3xl font-bold text-slate-800 mb-4">さくらインターネット エンジニア転職ガイド【2026年版】</h1>
-        <p className="text-slate-500 text-sm mb-4">最終更新: 2026年6月 | データセンター・クラウドを自社運営するインフラ企業のエンジニア採用</p>
+        <p className="text-slate-500 text-sm mb-4">最終更新: 2026年12月 | データセンター・クラウドを自社運営するインフラ企業のエンジニア採用</p>
 
         {/* 直答box (P0/company年収) */}
         <div className="bg-petrol-soft border-l-4 border-petrol-deep rounded-r-xl p-6 mb-6">
           <h2 className="text-lg font-bold text-slate-900 mb-2">【直答】さくらインターネットの年収は？</h2>
           <p className="text-sm leading-7 text-slate-700 mb-3"><strong>さくらインターネット株式会社の全社員平均年収は741万円です（2026年3月期 有価証券報告書・平均年齢40.3歳）。</strong></p>
-          <ul className="text-sm leading-7 text-slate-700 space-y-1.5"><li>・平均年間給与 741万円です（2026年3月期 有価証券報告書）。技術職に限らない全社員平均です。</li><li>・推移は2024年3月期614万円→2025年3月期700万円→2026年3月期741万円と2年で120万円超上昇しています（各期 有価証券報告書）。</li><li>・専門性の高いインフラ・SREポジションでは全社平均と異なる水準が提示される場合があり、実額は個別求人・面談で確認が必要です。</li></ul>
+          <ul className="text-sm leading-7 text-slate-700 space-y-1.5"><li>・平均年間給与 741万円です（2026年3月期 有価証券報告書）。技術職に限らない全社員平均です。</li><li>・推移は2024年3月期614万円→2025年3月期700万円→2026年3月期741万円と2年で120万円超上昇しています（各期 有価証券報告書）。</li><li>・平均年間給与の対前事業年度増減率は+5.8%、平均勤続年数は7.04年です。従業員は1年で117名増え、有価証券報告書では増加の理由を「エンジニア、営業・マーケティング人材の採用を強化したこと」と説明しています。</li><li>・同じインフラ系のIIJ（インターネットイニシアティブ）の全社員平均は747万円（2026年3月期）で、さくらインターネットとほぼ同水準です。</li><li>・専門性の高いインフラ・SREポジションでは全社平均と異なる水準が提示される場合があり、実額は個別求人・面談で確認が必要です。</li></ul>
         </div>
 
         <p className="text-slate-600 leading-relaxed mb-4">
@@ -215,6 +216,16 @@ export default function SakuraInternetCompanyPage() {
             </table>
           </div>
           <p className="text-xs text-slate-400 mb-4">出典: さくらインターネット 有価証券報告書（各年3月期）。いずれも技術職に限らない<strong>全社員平均</strong>の平均年間給与です。エンジニア個人の年収は職種・グレードにより異なります。</p>
+          <div className="bg-white border border-slate-200 rounded-lg p-4 mb-4 text-sm text-slate-700 leading-relaxed">
+            <p className="font-bold text-slate-800 mb-2">エンジニアの年収として読むときのポイント（2026年3月期 有価証券報告書より）</p>
+            <ul className="space-y-1.5">
+              <li>・平均年間給与7,413千円は前事業年度比+5.8%です。平均年齢40.33歳・平均勤続年数7.04年で、勤続年数が短い＝中途入社の社員が多い構成です。</li>
+              <li>・単体の従業員は934名で、前期末から117名増えています。増加の理由は「エンジニア、営業・マーケティング人材の採用を強化したこと」と記載されています。</li>
+              <li>・同社はクラウド・インターネットインフラ事業の単一セグメントのため、職種別・部門別の平均年収は開示されていません。</li>
+              <li>・比較として、同じインフラ系の<Link href="/company/iij/" className="text-petrol underline">IIJ</Link>の全社員平均は747万円（2026年3月期）です。</li>
+            </ul>
+            <p className="text-xs text-slate-400 mt-2">出典：さくらインターネット株式会社 有価証券報告書 第27期（EDINET S100YBG6）https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YBG6.pdf （2026年12月6日確認）</p>
+          </div>
           <div className="bg-amber-50 border border-amber-200 rounded-lg p-4 text-sm text-amber-900">
             <p className="leading-relaxed">全社員平均にはエンジニア以外の職種も含まれます。専門性の高いインフラ・SREポジションでは、全社平均と異なる水準が提示される場合があります。提示額は募集ポジション・グレードにより幅があるため、個別求人ごとに確認するのが確実です。</p>
           </div>

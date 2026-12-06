@@ -66,7 +66,7 @@ const agents = [
     href: "/review/geekly/",
     type: "IT特化型",
     company: "株式会社Geekly（2011年8月設立・渋谷区）",
-    scale: "IT・WEB求人45,400件以上（2026年10月時点・公式）",
+    scale: "IT・WEB求人46,200件以上（2026年11月時点・公式）",
     salary: "年収アップ率約81%・平均上昇額約76万円（2025年9月時点・二次情報）",
     area: "首都圏中心",
     point:

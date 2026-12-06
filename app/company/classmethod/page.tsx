@@ -17,6 +17,8 @@ const basicData: [string, string][] = [
   ["パートナー実績", "AWSプレミアティアサービスパートナー（公式パートナープログラムの最上位ティア）"],
   ["平均年間給与", "非上場のため公式非開示（有価証券報告書なし）"],
   ["技術メディア", "DevelopersIO（自社技術ブログ。AWS関連を中心に多数の記事を公開）"],
+  ["従業員数", "約900名（2026年4月現在・グループ全体／公式会社概要）"],
+  ["設立", "2004年7月7日（公式会社概要）"],
   ["本社所在地", "東京都港区（国内外に複数拠点）"],
   ["技術スタック（公式）", "AWS / Google Cloud / TypeScript / Python / Go / React / Flutter / Terraform / 各種データ分析基盤"],
 ];
@@ -85,13 +87,24 @@ export default function ClassmethodCompanyPage() {
 
       <article className="max-w-4xl mx-auto px-4 py-10">
         <h1 className="text-2xl md:text-3xl font-bold text-slate-800 mb-4">クラスメソッド エンジニア転職ガイド【2026年版】</h1>
-        <p className="text-slate-500 text-sm mb-4">最終更新: 2026年6月 | AWSプレミアティアパートナー・技術発信に強いクラウド企業のエンジニア採用</p>
+        <p className="text-slate-500 text-sm mb-4">最終更新: 2026年12月 | AWSプレミアティアパートナー・技術発信に強いクラウド企業のエンジニア採用</p>
 
         {/* 直答box (P0/company年収) */}
         <div className="bg-petrol-soft border-l-4 border-petrol-deep rounded-r-xl p-6 mb-6">
           <h2 className="text-lg font-bold text-slate-900 mb-2">【直答】クラスメソッドの年収は？</h2>
           <p className="text-sm leading-7 text-slate-700 mb-3"><strong>クラスメソッド株式会社は非上場で有価証券報告書がなく、平均年収は公式に開示されていません。本ガイドでは推測による年収額の創作は行いません。</strong></p>
           <ul className="text-sm leading-7 text-slate-700 space-y-1.5"><li>・非上場・有価証券報告書なしのため公式の平均年収は非開示です。提示額はポジション・グレードにより幅があります。</li><li>・参考としてレバテック2025年公表の正社員SEは30代約499万円・40代約618万円です。クラウド/AWS領域は専門性次第で市場水準を上回る可能性があります。</li><li>・具体的な提示水準は求人情報・面談、またはエージェント経由の想定年収でご確認ください。</li></ul>
+        </div>
+
+        <div className="bg-white border border-slate-200 rounded-xl p-5 mb-6">
+          <h2 className="text-lg font-bold text-slate-900 mb-2">クラスメソッドの強み（公式サイトの掲載事実）</h2>
+          <ul className="text-sm leading-7 text-slate-700 space-y-1.5">
+            <li>・<strong>AWSの表彰</strong>：2026年にAWS「Consulting Partner of the Year – Japan」（日本最優秀SIパートナー）を受賞しています（2年連続・5度目）。2022年にはAWS「Global SI Partner of the Year」を受賞しています。</li>
+            <li>・<strong>エンジニアの資格</strong>：AWS「All Certification Engineers Champion」を4年連続で受賞し、AWS認定資格の保有数は4,000以上、AWS全認定資格の保有者数は国内AWSパートナーで最多と掲載しています。AWS Community Buildersには27名が選出されています。</li>
+            <li>・<strong>AWS以外の領域</strong>：Google Cloud プレミアパートナー、Snowflake Partner Champion、dbt Labs 公式トレーニングパートナー（日本初）、OpenAI Select Partner などの認定があります。</li>
+            <li>・<strong>規模</strong>：従業員数は約900名（2026年4月現在・グループ全体）です。</li>
+          </ul>
+          <p className="text-xs text-slate-400 mt-2">出典：クラスメソッド株式会社 会社概要 https://classmethod.jp/company/ （2026年12月6日確認）。転職先として見ると、AWSを中心とした資格取得と技術発信（DevelopersIO）が評価される環境である点が特徴です。</p>
         </div>
 
         <p className="text-slate-600 leading-relaxed mb-4">

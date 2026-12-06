@@ -14,7 +14,8 @@ export const metadata: Metadata = {
 
 const toc = [
   { id: "conclusion", label: "どちらがおすすめか" },
-  { id: "basic", label: "基本データ比較表（2026年6月時点）" },
+  { id: "basic", label: "基本データ比較表（2026年12月確認）" },
+  { id: "search-count", label: "公式サイトの検索件数で見る違い" },
   { id: "jobs", label: "求人数で比較" },
   { id: "salary", label: "年収アップ実績で比較" },
   { id: "support", label: "サポート体制で比較" },
@@ -30,10 +31,10 @@ const toc = [
 
 const comparison = [
   { item: "運営会社", levtech: "レバテック株式会社（レバレジーズグループ・二次情報）", geekly: "株式会社Geekly（2011年8月設立・渋谷区／公式会社概要）" },
-  { item: "公開求人数", levtech: "約5万件超（2026年6月時点・複数転職メディア集計）", geekly: "IT・WEB求人45,400件以上（2026年10月時点・公式）" },
-  { item: "対応エリア", levtech: "首都圏中心（二次情報）", geekly: "首都圏中心（二次情報）" },
+  { item: "公開求人数", levtech: "53,000件以上（非公開求人を含む・2026年1月時点・公式）／公開求人の検索結果 61,427件（2026年12月6日確認）", geekly: "IT・WEB求人46,200件以上（2026年11月時点・公式）／トップの求人検索 36,274件（2026年12月6日確認）" },
+  { item: "対応エリア", levtech: "東京都の求人が39,140件で、公開求人61,427件の約64%（2026年12月6日・公式検索画面）", geekly: "関東29,114件・関西6,305件・東海4,125件ほか（2026年12月6日・公式検索画面。複数エリアに掲載される求人があるため合計は総数と一致しません）" },
   { item: "得意領域", levtech: "IT/Web全般。高年収求人の比率が高い傾向", geekly: "IT/Web/ゲーム業界に専門特化。提案スピードが強み" },
-  { item: "年収アップ実績", levtech: "応募時年収との差70万円以上が3人に2人（2023年1月〜2024年3月実績）", geekly: "年収アップ率約81%・平均上昇額約76万円（2025年9月時点・二次情報）" },
+  { item: "年収アップ実績", levtech: "応募時年収との差70万円以上が3人に2人（2023年1月〜2024年3月実績）", geekly: "年収アップ率約81%・平均上昇額約76万円（2025年9月時点・二次情報）。公式トップでは転職後活躍率90%（2026年2月時点）・IT転職支援実績15年（2026年8月時点）を掲載" },
   { item: "利用者層", levtech: "利用者の約80%が20〜30代（公式系）", geekly: "実務経験者への提案数が多い傾向（二次情報）" },
   { item: "料金", levtech: "求職者無料", geekly: "求職者無料" },
 ];
@@ -41,7 +42,8 @@ const comparison = [
 const faqs = [
   { q: "レバテックキャリアとGeeklyはどちらがおすすめですか？", a: "IT/Web全般から高年収求人を幅広く見たいならレバテックキャリア、Web系・ゲーム業界に絞ってスピード感のある提案を受けたいならGeeklyがおすすめです。得意領域が異なるため、両方無料で登録して比較するのが効率的です。" },
   { q: "年収アップしやすいのはどちらですか？", a: "レバテックキャリアは内定承諾者のうち応募時年収との差が70万円以上の人が3人に2人です（2023年1月〜2024年3月実績）。Geeklyは年収アップ率約81%・平均上昇額約76万円（2025年9月時点・二次情報）を公表しています。集計基準が異なるため単純比較はできませんが、いずれも高年収帯の実績を打ち出しています。" },
-  { q: "求人数が多いのはどちらですか？", a: "レバテックキャリアが約5万件超（2026年6月時点・複数転職メディア集計）、GeeklyはIT・WEB求人45,400件以上（2026年10月時点・公式）です。いずれも時点と集計元が異なる二次情報のため、件数の多寡だけで優劣は判断しないことをおすすめします。" },
+  { q: "求人数が多いのはどちらですか？", a: "公式の表記では、レバテックキャリアが53,000件以上（非公開求人を含む・2026年1月時点）、GeeklyがIT・WEB求人46,200件以上（2026年11月時点）です。2026年12月6日に両社の公式サイトの求人検索で表示された件数は、レバテックキャリア61,427件、Geekly 36,274件でした。時点と数え方が異なるため、件数の多寡だけで優劣は判断せず、希望職種の件数で比べることをおすすめします。" },
+  { q: "ゲーム業界の求人が多いのはどちらですか？", a: "2026年12月6日に公式サイトの検索画面で確認した件数では、Geeklyの職種「ゲーム」が1,226件、レバテックキャリアの「ゲームプログラマー」347件・「ゲームプランナー」312件（合計659件）でした。職種の区分が異なるため目安ですが、ゲーム業界を志望する場合はGeeklyの求人を確認する価値があります。" },
   { q: "Geeklyは連絡がしつこいというのは本当ですか？", a: "口コミプラットフォーム（Qiita Job Change等）では「レスポンスが早い」と評価する声がある一方、「連絡がしつこい」「勝手に応募されたとの報告例」という声も見られます。連絡頻度や応募範囲は初回面談で明確に希望を伝えておくと、ミスマッチを避けやすくなります。" },
   { q: "Geeklyは断られることがありますか？", a: "Geeklyは実務経験者への提案数が多いとされる一方、IT/Web/ゲーム特化のため、経験や希望条件によっては紹介が限定的になる場合があります。レバテックキャリアも「未経験者は紹介されにくい」との声が見られます。経験が浅い場合は総合型エージェントの併用も検討するとよいでしょう。" },
   { q: "30代エンジニアにはどちらが適していますか？", a: "Web系・ゲーム業界志望でスピード重視ならGeekly、SIerやインフラ・社内SEも含め幅広く見たいならレバテックキャリアが向きます。レバテックは利用者の約80%が20〜30代（公式系）で、30代の利用実績が豊富です。" },
@@ -102,15 +104,16 @@ export default function LevtechVsGeeklyPage() {
           レバテックキャリアとGeekly（ギークリー）比較｜どちらがおすすめ？
         </h1>
         <p className="text-slate-500 text-sm mb-6">
-          最終更新: 2026年7月 ｜ IT特化型エージェント2社を実データで比較
+          最終更新: 2026年12月 ｜ IT特化型エージェント2社を実データで比較
         </p>
 
         {/* 冒頭直答box */}
         <div className="bg-emerald-50 border-l-4 border-emerald-600 rounded-r-lg p-5 mb-6">
           <h2 className="text-lg font-bold text-slate-900 mb-2">どちらがおすすめ？</h2>
           <ul className="text-sm leading-7 text-slate-700 space-y-1.5">
-            <li>・<strong>IT/Web全般から高年収求人を幅広く見たい → レバテックキャリア</strong>（約5万件超・2026年6月時点の二次集計）</li>
+            <li>・<strong>IT/Web全般から高年収求人を幅広く見たい → レバテックキャリア</strong>（53,000件以上・非公開求人を含む・2026年1月時点・公式）</li>
             <li>・<strong>Web系・ゲーム業界に絞ってスピード感ある提案を受けたい → Geekly</strong>（IT/Web/ゲーム特化・提案スピードが強み）</li>
+            <li>・当サイトが2026年12月6日に両社の公式検索画面で件数を確認したところ、<strong>東京都の求人はレバテックキャリアが39,140件</strong>、<strong>ゲーム職種はGeeklyが1,226件</strong>（レバテックキャリアはゲームプログラマー・プランナー計659件）でした（<a href="#search-count" className="underline">詳しい比較表</a>）。</li>
             <li>・得意領域が異なる2社のため、<strong>両方無料登録して比較するのが最も効率的</strong>です（本文の比較表・チェックリストで詳細を確認できます）。</li>
           </ul>
         </div>
@@ -120,8 +123,10 @@ export default function LevtechVsGeeklyPage() {
         </p>
 
         <DataNote
-          surveyedAt="2026年6月"
+          surveyedAt="2026年12月6日（求人数・公式表記）／2026年6月（その他）"
           sources={[
+            "レバテックキャリア公式サイト（career.levtech.jp・2026年12月6日確認）",
+            "Geekly公式サイト（geekly.co.jp・2026年12月6日確認）",
             "レバテックキャリア公式系ガイド記事",
             "株式会社Geekly公式会社概要",
             "Qiita Job Change等の口コミプラットフォーム（傾向要約）",
@@ -158,7 +163,7 @@ export default function LevtechVsGeeklyPage() {
 
         {/* 基本データ比較表 */}
         <section id="basic" className="mb-12 scroll-mt-20">
-          <h2 className="text-xl font-bold text-slate-800 mb-4">基本データ比較表（2026年6月時点）</h2>
+          <h2 className="text-xl font-bold text-slate-800 mb-4">基本データ比較表（2026年12月確認）</h2>
           <div className="overflow-x-auto">
             <table className="w-full text-sm border-collapse min-w-[640px]">
               <thead>
@@ -184,25 +189,69 @@ export default function LevtechVsGeeklyPage() {
           </p>
         </section>
 
+        {/* 公式検索件数（独自集計） */}
+        <section id="search-count" className="mb-12 scroll-mt-20">
+          <h2 className="text-xl font-bold text-slate-800 mb-4">公式サイトの検索件数で見る違い（2026年12月6日確認）</h2>
+          <p className="text-sm text-slate-600 leading-relaxed mb-4">
+            当サイトでは、両社の公式サイトのトップページにある求人検索に表示された件数を、2026年12月6日に確認して並べました。職種の区分は各社で異なるため、近い区分どうしを並べた目安です。
+          </p>
+          <div className="overflow-x-auto">
+            <table className="w-full text-sm border-collapse min-w-[640px]">
+              <thead>
+                <tr className="bg-slate-100">
+                  <th className="text-left px-3 py-3 border border-slate-200 font-medium">区分</th>
+                  <th className="text-left px-3 py-3 border border-slate-200 font-medium">レバテックキャリア</th>
+                  <th className="text-left px-3 py-3 border border-slate-200 font-medium">Geekly</th>
+                </tr>
+              </thead>
+              <tbody>
+                {[
+                  { k: "検索画面の総件数", l: "61,427件（公開求人）", g: "36,274件" },
+                  { k: "公式の掲載求人数", l: "53,000件以上（非公開を含む・2026年1月時点）", g: "IT・WEB求人46,200件以上（2026年11月時点）" },
+                  { k: "エンジニア職", l: "サーバーサイド10,582件・PM 7,238件・組込/制御6,124件・サーバー3,494件・社内SE 3,279件ほか", g: "技術職（SE・インフラ・Web）23,371件・組み込みソフトウェア836件" },
+                  { k: "ゲーム", l: "ゲームプログラマー347件・ゲームプランナー312件", g: "職種「ゲーム」1,226件" },
+                  { k: "Web・クリエイティブ", l: "Webディレクター3,501件・UI/UXデザイナー1,076件・Webデザイナー772件", g: "Web・PdM・クリエイティブ2,113件" },
+                  { k: "コンサルタント", l: "ITコンサルタント3,037件", g: "コンサルタント600件" },
+                  { k: "主な地域", l: "東京都39,140件・大阪府4,083件・愛知県2,796件・福岡県2,287件", g: "関東29,114件・関西6,305件・東海4,125件・九州/沖縄3,348件" },
+                ].map((r, i) => (
+                  <tr key={i} className="hover:bg-slate-50 align-top">
+                    <td className="px-3 py-3 border border-slate-200 font-medium whitespace-nowrap">{r.k}</td>
+                    <td className="px-3 py-3 border border-slate-200">{r.l}</td>
+                    <td className="px-3 py-3 border border-slate-200">{r.g}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <ul className="text-sm text-slate-600 leading-relaxed mt-4 space-y-1.5">
+            <li>・<strong>コンサル・PMを含むIT職全般</strong>は、レバテックキャリアの件数が多い結果でした。</li>
+            <li>・<strong>ゲーム職種</strong>は、Geeklyの件数がレバテックキャリアの約1.9倍でした（区分の違いがあるため目安です）。</li>
+            <li>・<strong>関西・東海</strong>は、Geeklyが地域単位で件数を表示しています。レバテックキャリアは都府県単位の表示で、東京都に求人の約64%が集まっています。</li>
+          </ul>
+          <p className="text-xs text-slate-500 mt-2">
+            ※ 出典：レバテックキャリア公式サイト https://career.levtech.jp/ ・Geekly公式サイト https://www.geekly.co.jp/ のトップページの求人検索（2026年12月6日確認）。件数は毎日変動します。Geeklyの地域別件数は複数地域に掲載される求人を重複して数えているため、合計は総数と一致しません。
+          </p>
+        </section>
+
         {/* 求人数 */}
         <section id="jobs" className="mb-12 scroll-mt-20">
           <h2 className="text-xl font-bold text-slate-800 mb-4">求人数で比較</h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-4">
             <div className="bg-petrol-soft rounded-lg p-5">
-              <h3 className="font-bold text-blue-800 mb-2">レバテックキャリア：約5万件超</h3>
+              <h3 className="font-bold text-blue-800 mb-2">レバテックキャリア：53,000件以上</h3>
               <p className="text-sm text-petrol-deep">
-                2026年6月時点・複数転職メディアの集計で約52,000〜57,000件と幅があります。IT/Web全般をカバーし、高年収求人（600万円以上が公開求人の約8割との二次情報）の比率が高いとされます。
+                公式トップでは「IT・Webに特化した53,000件以上の求人を保有」（非公開求人を含む・2026年1月時点）と掲載しています。2026年12月6日の公開求人の検索結果は61,427件でした。IT/Web全般をカバーし、高年収求人（600万円以上が公開求人の約8割との二次情報）の比率が高いとされます。
               </p>
             </div>
             <div className="bg-slate-50 border border-slate-200 rounded-lg p-5">
-              <h3 className="font-bold text-slate-800 mb-2">Geekly：IT・WEB求人45,400件以上</h3>
+              <h3 className="font-bold text-slate-800 mb-2">Geekly：IT・WEB求人46,200件以上</h3>
               <p className="text-sm text-slate-600">
-                IT・WEB求人は45,400件以上です（2026年10月時点・公式）。IT/Web/ゲーム業界に特化した求人構成が特徴です。
+                IT・WEB求人は46,200件以上です（2026年11月時点・公式）。IT/Web/ゲーム業界に特化した求人構成が特徴です。
               </p>
             </div>
           </div>
           <p className="text-sm text-slate-600 leading-relaxed">
-            件数はいずれも二次集計で取得時点が異なります。「どちらが多いか」よりも、自分の希望領域（Web系/ゲーム/SIer/インフラなど）にマッチした求人をどれだけ提案してもらえるかで判断するのが実務的です。
+            件数は両社とも公式の表記ですが、取得時点と数え方（非公開求人を含むか）が異なります。「どちらが多いか」よりも、自分の希望領域（Web系/ゲーム/SIer/インフラなど）にマッチした求人をどれだけ提案してもらえるかで判断するのが実務的です。
           </p>
         </section>
 

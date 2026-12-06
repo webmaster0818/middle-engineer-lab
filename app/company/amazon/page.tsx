@@ -119,7 +119,7 @@ export default function AmazonCompanyPage() {
           Amazon／AWS Japan エンジニア転職ガイド【2026年版】
         </h1>
         <p className="text-slate-500 text-sm mb-6">
-          最終更新: 2026年10月 ｜ OLP面接・Bar Raiser・年収を公式情報＋集計値で読み解く
+          最終更新: 2026年12月 ｜ OLP面接・Bar Raiser・年収を公式情報＋集計値で読み解く
         </p>
 
         {/* 直答box (P0/company年収) */}
@@ -136,6 +136,15 @@ export default function AmazonCompanyPage() {
           Principles、報酬集計サイトlevels.fyi、社員クチコミサイトOpenWorkを出典として明示し、
           30代・40代のミドルエンジニアが現実的に判断できる形で整理しています。年収は一次情報が存在しないため、出典・時点・変動の大きさを必ず添えています。
         </p>
+
+        <div className="border border-slate-200 bg-slate-50 rounded-lg px-4 py-3 mb-6 text-sm text-slate-700 leading-relaxed">
+          <p className="font-bold text-slate-800 mb-1">AWS（アマゾン ウェブ サービス ジャパン）の評判・転職難易度を知りたい方へ</p>
+          <p>
+            本ページはアマゾンジャパン（リテール・デバイス）とAWSジャパンをまとめて扱っています。AWSジャパンに絞った評判は、
+            <Link href="/company/aws-japan/" className="text-petrol underline">AWSジャパンへの転職・年収・評判</Link>
+            で、OpenWorkの社員による会社評価スコア4.46（回答者366人・社員クチコミ1,733件・2026年11月26日確認）、評価項目別の点数、SA・SDE・TAMの職種別の選考を整理しています。
+          </p>
+        </div>
 
         <DataNote surveyedAt="2026年10月" sources={sources} />
 
