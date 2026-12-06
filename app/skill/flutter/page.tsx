@@ -24,7 +24,6 @@ const toc = [
   { id: "middle", label: "30代・40代の視点" },
   { id: "study", label: "スキルアップ・学習戦略" },
   { id: "fit", label: "向いている人・向いていない人" },
-  { id: "voice", label: "転職活動の口コミ傾向" },
   { id: "faq", label: "よくある質問" },
 ];
 
@@ -319,14 +318,6 @@ export default function FlutterSkillPage() {
               </ul>
             </div>
           </div>
-        </section>
-
-        {/* 口コミ傾向 */}
-        <section id="voice" className="mb-10">
-          <h2 className="text-xl font-bold text-slate-800 mb-4">転職活動の口コミ傾向</h2>
-          <p className="text-sm text-slate-600 leading-relaxed">
-            Qiita Job Change・みん評などの口コミプラットフォームでは、Flutterエンジニアの転職に関して「公開アプリと状態管理（Riverpod/BLoC）の実装経験を見せると話が早かった」「正社員求人はネイティブより数が限られるため、フリーランス案件も並行して見た」といった声が見られます。エージェント利用については、IT/Web特化型に対して「スタートアップの内情まで教えてくれた」という肯定的な傾向がある一方、「Flutter指定の正社員求人はまだ多くないと正直に言われた」という現実的な指摘も見られます。あくまで傾向であり、担当者やタイミングによって体験は異なります。
-          </p>
         </section>
 
         {/* FAQ */}

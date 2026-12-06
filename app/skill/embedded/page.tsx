@@ -21,7 +21,7 @@ const toc = [
   { id: "middle", label: "30代・40代視点" },
   { id: "learning", label: "スキルアップ・学習戦略" },
   { id: "fit", label: "向いている人・向いていない人" },
-  { id: "voice", label: "求人・転職支援の口コミ傾向" },
+  { id: "voice", label: "求人を扱う主なエージェント" },
   { id: "faq", label: "よくある質問" },
   { id: "related", label: "関連記事" },
 ];
@@ -384,32 +384,17 @@ export default function EmbeddedSkillPage() {
           </p>
         </section>
 
-        {/* 口コミ傾向 */}
+        {/* 主なエージェント */}
         <section id="voice" className="mb-12 scroll-mt-20">
-          <h2 className="text-xl font-bold text-slate-800 mb-4">求人・転職支援の口コミ傾向</h2>
+          <h2 className="text-xl font-bold text-slate-800 mb-4">求人を扱う主なエージェント</h2>
           <p className="text-slate-600 leading-relaxed mb-4">
-            組込み案件を扱うエージェントについて、Qiita Job Change・みん評・イーデス等の口コミプラットフォームで見られる傾向を、出典名を挙げて要約します（原文転載は行いません）。
+            主なエージェントの料金・求人数・サポート内容は、公式情報を出典として以下のレビューにまとめています。
           </p>
-          <div className="space-y-3">
-            <div className="border border-slate-200 rounded-lg p-5">
-              <h3 className="font-bold text-slate-800 mb-2 text-sm">レバテックキャリアに見られる傾向</h3>
-              <p className="text-sm text-slate-600">
-                Qiita Job Change・イーデス等の口コミでは「書類添削・面接対策が丁寧」「高年収求人が多い」という声がある一方、「未経験者は紹介されにくい」という指摘も見られます。組込み実務の年数がある人ほど提案を受けやすい傾向があります。
-              </p>
-            </div>
-            <div className="border border-slate-200 rounded-lg p-5">
-              <h3 className="font-bold text-slate-800 mb-2 text-sm">ビズリーチに見られる傾向</h3>
-              <p className="text-sm text-slate-600">
-                ミライトーチ等の口コミでは「高年収求人が豊富」「市場価値を客観的に把握できる」という評価がある一方、「経歴次第でスカウトが来ない」という声もあります。自動車・半導体の専門性を職務経歴に書き込むほどスカウトが届きやすくなります。
-              </p>
-            </div>
-            <div className="border border-slate-200 rounded-lg p-5">
-              <h3 className="font-bold text-slate-800 mb-2 text-sm">リクルートエージェントITに見られる傾向</h3>
-              <p className="text-sm text-slate-600">
-                Qiita Job Change等の口コミでは「圧倒的な求人数」「非公開求人が充実」という声がある一方、「対応が事務的」「連絡頻度が高い」という指摘もあります。地方の製造業求人まで網羅したい人の取りこぼし防止に向くと語られます。
-              </p>
-            </div>
-          </div>
+          <ul className="list-disc pl-6 space-y-1 text-sm text-slate-600">
+            <li><Link href="/review/levtech/" className="text-petrol hover:underline">レバテックキャリアのレビュー</Link></li>
+            <li><Link href="/review/bizreach-it/" className="text-petrol hover:underline">ビズリーチのレビュー</Link></li>
+            <li><Link href="/review/recruit-it/" className="text-petrol hover:underline">リクルートエージェントのレビュー</Link></li>
+          </ul>
         </section>
 
         {/* FAQ */}

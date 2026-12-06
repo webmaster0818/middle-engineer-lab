@@ -24,7 +24,6 @@ const toc = [
   { id: "middle", label: "30代・40代の視点" },
   { id: "study", label: "スキルアップ・学習戦略" },
   { id: "fit", label: "向いている人・向いていない人" },
-  { id: "voice", label: "転職活動の口コミ傾向" },
   { id: "faq", label: "よくある質問" },
 ];
 
@@ -326,14 +325,6 @@ export default function ReactSkillPage() {
               </ul>
             </div>
           </div>
-        </section>
-
-        {/* 口コミ傾向 */}
-        <section id="voice" className="mb-10">
-          <h2 className="text-xl font-bold text-slate-800 mb-4">転職活動の口コミ傾向</h2>
-          <p className="text-sm text-slate-600 leading-relaxed">
-            Qiita Job Change・みん評などの口コミプラットフォームでは、Reactエンジニアの転職に関して「公開ポートフォリオと状態管理・テストの実装を見せると書類が通りやすかった」「自社開発企業ではパフォーマンス最適化やアクセシビリティの工夫を深掘りされた」といった声が見られます。エージェント利用については、IT/Web特化型に対して「Web系の開発文化まで把握していて提案が的確」という肯定的な傾向がある一方、総合型では「希望と異なる求人提案が混じることがある」という指摘も見られます。あくまで傾向であり、担当者やタイミングによって体験は異なります。
-          </p>
         </section>
 
         {/* FAQ */}

@@ -25,7 +25,6 @@ const toc = [
   { id: "middle", label: "30代・40代の視点" },
   { id: "study", label: "スキルアップ・学習戦略" },
   { id: "fit", label: "向いている人・向いていない人" },
-  { id: "voice", label: "転職活動の口コミ傾向" },
   { id: "faq", label: "よくある質問" },
 ];
 
@@ -327,14 +326,6 @@ export default function TypeScriptSkillPage() {
               </ul>
             </div>
           </div>
-        </section>
-
-        {/* 口コミ傾向 */}
-        <section id="voice" className="mb-10">
-          <h2 className="text-xl font-bold text-slate-800 mb-4">転職活動の口コミ傾向</h2>
-          <p className="text-sm text-slate-600 leading-relaxed">
-            Qiita Job Change・みん評などの口コミプラットフォームでは、TypeScript／フロントエンド転職に関して「GitHubのコードと型設計を見せると技術面接がスムーズだった」「自社開発企業ではテストやCI/CDの整備経験を深く聞かれた」といった声が見られます。エージェント利用については、IT/Web特化型に対して「技術スタックの解像度が高く提案が的確」という肯定的な傾向がある一方、「初回面談後の連絡が遅いことがあった」という指摘も一部に見られます。あくまで傾向であり、担当者やタイミングによって体験は異なります。
-          </p>
         </section>
 
         {/* FAQ */}

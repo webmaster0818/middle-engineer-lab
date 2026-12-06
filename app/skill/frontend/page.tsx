@@ -24,7 +24,6 @@ const toc = [
   { id: "middle", label: "30代・40代の視点" },
   { id: "study", label: "スキルアップ・学習戦略" },
   { id: "fit", label: "向いている人・向いていない人" },
-  { id: "voice", label: "転職活動の口コミ傾向" },
   { id: "faq", label: "よくある質問" },
 ];
 
@@ -329,14 +328,6 @@ export default function FrontendSkillPage() {
               </ul>
             </div>
           </div>
-        </section>
-
-        {/* 口コミ傾向 */}
-        <section id="voice" className="mb-10">
-          <h2 className="text-xl font-bold text-slate-800 mb-4">転職活動の口コミ傾向</h2>
-          <p className="text-sm text-slate-600 leading-relaxed">
-            Qiita Job Change・みん評などの口コミプラットフォームでは、フロントエンドエンジニアの転職に関して「公開ポートフォリオで設計・パフォーマンス配慮を見せると評価された」「Web系自社開発はTypeScriptとテストの実務を重視する傾向だった」といった声が見られます。エージェント利用については、IT/Web特化型に対して「フロントの技術文化まで把握していて話が早い」という肯定的な傾向がある一方、総合型では「フロントの専門性が弱い担当に当たることがある」という指摘も見られます。あくまで傾向であり、担当者やタイミングによって体験は異なります。
-          </p>
         </section>
 
         {/* FAQ */}

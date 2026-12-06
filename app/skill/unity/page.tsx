@@ -21,7 +21,7 @@ const toc = [
   { id: "middle", label: "30代・40代視点" },
   { id: "learning", label: "スキルアップ・学習戦略" },
   { id: "fit", label: "向いている人・向いていない人" },
-  { id: "voice", label: "求人・転職支援の口コミ傾向" },
+  { id: "voice", label: "求人を扱う主なエージェント" },
   { id: "faq", label: "よくある質問" },
   { id: "related", label: "関連記事" },
 ];
@@ -380,32 +380,17 @@ export default function UnitySkillPage() {
           </p>
         </section>
 
-        {/* 口コミ傾向 */}
+        {/* 主なエージェント */}
         <section id="voice" className="mb-12 scroll-mt-20">
-          <h2 className="text-xl font-bold text-slate-800 mb-4">求人・転職支援の口コミ傾向</h2>
+          <h2 className="text-xl font-bold text-slate-800 mb-4">求人を扱う主なエージェント</h2>
           <p className="text-slate-600 leading-relaxed mb-4">
-            Unity案件を扱うエージェントについて、Qiita Job Change・みん評・転職アンテナ等の口コミプラットフォームで見られる傾向を、出典名を挙げて要約します（原文転載は行いません）。
+            主なエージェントの料金・求人数・サポート内容は、公式情報を出典として以下のレビューにまとめています。
           </p>
-          <div className="space-y-3">
-            <div className="border border-slate-200 rounded-lg p-5">
-              <h3 className="font-bold text-slate-800 mb-2 text-sm">Geeklyに見られる傾向</h3>
-              <p className="text-sm text-slate-600">
-                転職アンテナ等の口コミでは「レスポンスが早い」「選考までスムーズ」「実務経験者への提案数が多い」という声がある一方、「連絡がしつこい」「担当者の質にばらつき」という指摘もあります。ゲーム/エンタメ求人の保有が強みとして語られる傾向があります。
-              </p>
-            </div>
-            <div className="border border-slate-200 rounded-lg p-5">
-              <h3 className="font-bold text-slate-800 mb-2 text-sm">レバテックキャリアに見られる傾向</h3>
-              <p className="text-sm text-slate-600">
-                Qiita Job Change・イーデス等の口コミでは「書類添削・面接対策が丁寧」「高年収求人が多い」という声がある一方、「未経験者は紹介されにくい」という指摘も見られます。非ゲーム領域のUnity案件を探す窓口として語られることもあります。
-              </p>
-            </div>
-            <div className="border border-slate-200 rounded-lg p-5">
-              <h3 className="font-bold text-slate-800 mb-2 text-sm">Greenに見られる傾向</h3>
-              <p className="text-sm text-slate-600">
-                みん評等の口コミでは「企業と直接やり取りでき速い」「ベンチャー求人が豊富」「カジュアル面談が好評」という声がある一方、「地方求人が少ない」「エージェント支援がない」という指摘もあります。自分で動ける人ほど活かしやすいサービスです。
-              </p>
-            </div>
-          </div>
+          <ul className="list-disc pl-6 space-y-1 text-sm text-slate-600">
+            <li><Link href="/review/geekly/" className="text-petrol hover:underline">Geeklyのレビュー</Link></li>
+            <li><Link href="/review/levtech/" className="text-petrol hover:underline">レバテックキャリアのレビュー</Link></li>
+            <li><Link href="/review/green/" className="text-petrol hover:underline">Greenのレビュー</Link></li>
+          </ul>
         </section>
 
         {/* FAQ */}

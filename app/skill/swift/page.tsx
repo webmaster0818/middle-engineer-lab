@@ -24,7 +24,6 @@ const toc = [
   { id: "middle", label: "30代・40代の視点" },
   { id: "study", label: "スキルアップ・学習戦略" },
   { id: "fit", label: "向いている人・向いていない人" },
-  { id: "voice", label: "転職活動の口コミ傾向" },
   { id: "faq", label: "よくある質問" },
 ];
 
@@ -319,14 +318,6 @@ export default function SwiftSkillPage() {
               </ul>
             </div>
           </div>
-        </section>
-
-        {/* 口コミ傾向 */}
-        <section id="voice" className="mb-10">
-          <h2 className="text-xl font-bold text-slate-800 mb-4">転職活動の口コミ傾向</h2>
-          <p className="text-sm text-slate-600 leading-relaxed">
-            Qiita Job Change・みん評などの口コミプラットフォームでは、iOSエンジニアの転職に関して「公開アプリやGitHubの提示で書類が通りやすくなった」「自社サービス企業は技術面接でアーキテクチャの意図を深く問われた」といった声が見られます。エージェント利用については、IT特化型に対して「モバイル案件の解像度が高く話が早い」という肯定的な傾向がある一方、総合型では「モバイルの専門性がやや弱い担当に当たることがある」という指摘も見られます。あくまで傾向であり、担当者個人やタイミングによって体験は異なります。
-          </p>
         </section>
 
         {/* FAQ */}
