@@ -31,7 +31,7 @@ const basicData: [string, string][] = [
   ["業種", "エレクトロニクス・ゲーム・半導体・エンタテインメント（持株会社）"],
   ["平均年収", "1,155万円（2026年3月期・提出会社＝持株会社単体／全従業員平均・賞与含む）"],
   ["平均年齢", "42.7歳（2026年3月期・提出会社単体）"],
-  ["従業員数", "2,166名（2026年3月期・提出会社単体）／連結 約11万名"],
+  ["従業員数", "2,166名（2026年3月期・提出会社単体）／連結 約94,900名（2026年3月末）"],
   ["本社所在地", "東京都港区"],
   ["人事制度", "ジョブグレード制（社員等級。I5までが一般社員層との社員言及あり）"],
   ["技術スタック", "C++ / Python / TypeScript / Verilog-HDL・SystemC（半導体）/ AWS・Azure 等（事業会社により異なる）"],
@@ -46,6 +46,7 @@ const salaryRows: [string, string][] = [
 const faqs = [
   { q: "ソニーグループはエンジニアの中途採用を行っている？", a: "はい。ソニーグループのキャリア採用ポータルや、ソニー株式会社・ソニーセミコンダクタソリューションズ・ソニーネットワークコミュニケーションズなど各事業会社の採用サイトで、経験者採用（キャリア採用）の募集が行われています。ソニーは持株会社制で多数の事業会社があるため、応募先・職種は会社ごとに分かれます。" },
   { q: "ソニーグループの平均年収はいくら？", a: "2026年3月期の有価証券報告書によると、提出会社（ソニーグループ株式会社単体＝持株会社）の平均年間給与は1,155万円、平均年齢42.7歳です。これは持株会社の全従業員（エンジニア以外も含む）の平均で、PlayStationや半導体などの事業会社ごとの給与水準は別途異なります。" },
+  { q: "ソニーの半導体子会社の年収は？", a: "ソニーグループの2026年3月期有価証券報告書「最大人員会社の状況」によると、ソニーセミコンダクタソリューションズの平均年間給与は10,044,992円（平均43.6歳・勤続15.9年・7,420名・前期比+3.2%）、ソニーセミコンダクタマニュファクチャリングは7,619,488円（平均42.8歳・勤続15.5年・9,265名・前期比+2.9%）です。いずれも全職種の平均で、賞与と基準外賃金を含みます。PlayStationを担うソニー・インタラクティブエンタテインメントやソニー株式会社の平均年収は記載がありません。" },
   { q: "ソニーのエンジニア職の提示年収レンジは公開されている？", a: "ソニーは職種別・等級別の年収レンジを公式に開示していません。求人サイトでも常時公開されているわけではないため、当ガイドでは推測の数値表は掲載していません。基準値としては有価証券報告書の提出会社平均1,155万円が参考になりますが、これは持株会社単体の数値である点に注意が必要です。" },
   { q: "ソニーのジョブ型人事制度とは？", a: "ソニーは専門性を重視するジョブグレード制（社員等級制度）を採用しています。OpenWork上の社員言及では「I5までが一般社員層」といった等級構造への言及が見られます。技術スペシャリストとマネジメントの双方のキャリアパスがあるとされますが、等級ごとの具体的な給与レンジは公式開示されていません。" },
   { q: "ソニーグループにはどんなエンジニア職がある？", a: "PlayStation関連（ソニー・インタラクティブエンタテインメント）、CMOSイメージセンサー等の半導体設計（ソニーセミコンダクタソリューションズ）、ネットワーク・クラウドサービス、AV機器・カメラ・スマートフォンの製品開発など、ハードからソフト・クラウドまで幅広い領域があります。応募は各事業会社単位です。" },
@@ -74,10 +75,10 @@ export default function SonyCompanyPage() {
         <div className="bg-petrol-soft border-l-4 border-petrol-deep rounded-r-xl p-6 mb-6">
           <h2 className="text-lg font-bold text-slate-900 mb-2">【直答】ソニーグループの年収は？</h2>
           <p className="text-sm leading-7 text-slate-700 mb-3"><strong>有価証券報告書上の平均年間給与は1,155万円ですが、これは持株会社ソニーグループ株式会社（6758・提出会社単体、全従業員平均、平均年齢42.7歳、2026年3月期）の数値で、事業会社の現場エンジニアの水準を直接表すものではありません。</strong></p>
-          <ul className="text-sm leading-7 text-slate-700 space-y-1.5"><li>・提出会社=持株会社単体の平均年間給与 1,155万円です（2026年3月期 有価証券報告書・全従業員平均、対象2,166名）。</li><li>・持株会社のコーポレート機能中心の数値で、PlayStation・半導体などの事業会社の現場エンジニア年収を直接表しません。</li><li>・職種別・等級別（ジョブグレード制）の年収は非公開です。提示は内定時に事業会社単位で個別確認が必要です。</li><li>・「ソニー エンジニア 年収」で検索される方へ: エンジニア職の公表実額はありません。有価証券報告書値は持株会社の全職種平均であり、エンジニアの提示額はジョブグレードと事業会社(ソニー(株)・SIE等)で決まります。</li></ul>
+          <ul className="text-sm leading-7 text-slate-700 space-y-1.5"><li>・提出会社=持株会社単体の平均年間給与 1,155万円です（2026年3月期 有価証券報告書・全従業員平均、対象2,166名）。</li><li>・持株会社のコーポレート機能中心の数値で、PlayStation・半導体などの事業会社の現場エンジニア年収を直接表しません。</li><li>・職種別・等級別（ジョブグレード制）の年収は非公開です。提示は内定時に事業会社単位で個別確認が必要です。</li><li>・事業会社では、半導体の設計・開発を担うソニーセミコンダクタソリューションズの平均年間給与が1,004万円（43.6歳・7,420名）、製造のソニーセミコンダクタマニュファクチャリングが762万円（42.8歳・9,265名）です（同有価証券報告書「最大人員会社の状況」）。</li><li>・「ソニー エンジニア 年収」で検索される方へ: エンジニア職の公表実額はありません。有価証券報告書値は持株会社の全職種平均であり、エンジニアの提示額はジョブグレードと事業会社(ソニー(株)・SIE等)で決まります。</li></ul>
         </div>
 
-        <DataNote surveyedAt="2026年6月" sources={["ソニーグループ 有価証券報告書（2026年3月期）", "ソニー各社 公式採用サイト", "日本経済新聞 会社情報", "OpenWork（口コミ傾向）"]} />
+        <DataNote surveyedAt="2026年12月" sources={["ソニーグループ 有価証券報告書（2026年3月期）", "ソニー各社 公式採用サイト", "日本経済新聞 会社情報", "OpenWork（口コミ傾向）"]} />
 
         <section id="conclusion" className="mb-10">
           <h2 className="text-xl font-bold text-slate-800 mb-4">転職難易度と向いている人</h2>
@@ -142,7 +143,28 @@ export default function SonyCompanyPage() {
           <p className="text-sm text-slate-600 leading-relaxed mb-2">
             上表はソニーグループの<strong>有価証券報告書（2026年3月期）</strong>に記載された提出会社（ソニーグループ株式会社＝持株会社）単体の数値です。<strong>これは持株会社のコーポレート機能を中心とした全従業員の平均</strong>であり、PlayStationや半導体といった事業会社の現場エンジニアの年収を直接表すものではありません。職種別・等級別の年収は公式に開示されていないため、当ガイドでは出典のない等級別年収表は掲載していません。
           </p>
-          <p className="text-xs text-slate-500">出典：ソニーグループ「有価証券報告書」2026年3月期、日本経済新聞 会社情報。エンジニア職の提示年収レンジは継続的に確認できる公式・求人公開値がないため記載を控えています。</p>
+          <p className="text-xs text-slate-500 mb-5">出典：ソニーグループ「有価証券報告書」2026年3月期、日本経済新聞 会社情報。エンジニア職の提示年収レンジは継続的に確認できる公式・求人公開値がないため記載を控えています。</p>
+
+          <h3 className="text-lg font-bold text-slate-800 mb-3">事業会社（半導体2社）の平均年収</h3>
+          <p className="text-sm text-slate-600 leading-relaxed mb-3">
+            同じ有価証券報告書の「最大人員会社の状況」には、国内で従業員数が多い事業会社2社の平均年間給与が掲載されています。いずれも半導体（イメージセンサー）事業の会社で、持株会社単体よりも現場エンジニアに近い母集団の数値です。
+          </p>
+          <div className="bg-slate-50 rounded-xl border border-slate-200 overflow-x-auto mb-3">
+            <table className="w-full text-sm">
+              <thead><tr className="bg-slate-100"><th className="px-3 py-2 text-left font-medium text-slate-700 border-b border-slate-200">会社名</th><th className="px-3 py-2 text-left font-medium text-slate-700 border-b border-slate-200">平均年間給与</th><th className="px-3 py-2 text-left font-medium text-slate-700 border-b border-slate-200">平均年齢</th><th className="px-3 py-2 text-left font-medium text-slate-700 border-b border-slate-200">平均勤続</th><th className="px-3 py-2 text-left font-medium text-slate-700 border-b border-slate-200">従業員数</th><th className="px-3 py-2 text-left font-medium text-slate-700 border-b border-slate-200">前期比</th></tr></thead>
+              <tbody>
+                <tr className="bg-white"><td className="px-3 py-2 border-b border-slate-200">ソニーセミコンダクタソリューションズ㈱（設計・開発）</td><td className="px-3 py-2 border-b border-slate-200 font-medium">10,044,992円</td><td className="px-3 py-2 border-b border-slate-200">43.6歳</td><td className="px-3 py-2 border-b border-slate-200">15.9年</td><td className="px-3 py-2 border-b border-slate-200">7,420名</td><td className="px-3 py-2 border-b border-slate-200">+3.2%</td></tr>
+                <tr className="bg-slate-50"><td className="px-3 py-2 border-b border-slate-200">ソニーセミコンダクタマニュファクチャリング㈱（製造）</td><td className="px-3 py-2 border-b border-slate-200 font-medium">7,619,488円</td><td className="px-3 py-2 border-b border-slate-200">42.8歳</td><td className="px-3 py-2 border-b border-slate-200">15.5年</td><td className="px-3 py-2 border-b border-slate-200">9,265名</td><td className="px-3 py-2 border-b border-slate-200">+2.9%</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 border-b border-slate-200">（参考）ソニーグループ㈱（持株会社）</td><td className="px-3 py-2 border-b border-slate-200 font-medium">11,550,986円</td><td className="px-3 py-2 border-b border-slate-200">42.7歳</td><td className="px-3 py-2 border-b border-slate-200">16.0年</td><td className="px-3 py-2 border-b border-slate-200">2,166名</td><td className="px-3 py-2 border-b border-slate-200">+3.3%</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <ul className="text-sm text-slate-600 leading-7 mb-3">
+            <li>・当サイトの比較では、設計・開発を担うソニーセミコンダクタソリューションズは持株会社より約151万円低く、製造会社より約243万円高い水準です。いずれも全職種の平均で、エンジニア職だけの数値ではありません。</li>
+            <li>・報酬はジョブグレード制度（年齢・勤続年数によらず役割と責任で等級を決定）で、基本給は等級ごとの給与レンジ内で決まります。2023年から2026年まで4年連続で給与レンジを引き上げ、2025年には賞与の一部を基本給に組み込んだと記載されています。</li>
+            <li>・連結従業員数は約94,900名（2026年3月末）で、セグメント別ではET&S 33,100名・I&SS 18,800名・G&NS 12,300名です。PlayStation（ソニー・インタラクティブエンタテインメント）やソニー㈱の平均年収は有価証券報告書に記載がありません。</li>
+          </ul>
+          <p className="text-xs text-slate-500">出典：ソニーグループ「有価証券報告書」2026年3月期（提出日2026年6月18日）「従業員の状況」「従業員給与等の額及び内容の決定に関する方針」 <a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YE2C.pdf" className="underline" target="_blank" rel="noopener noreferrer">EDINET 原本PDF</a>（2026年12月7日確認）。平均年間給与は賞与及び基準外賃金を含みます。</p>
         </section>
 
         <section id="flow" className="mb-10">

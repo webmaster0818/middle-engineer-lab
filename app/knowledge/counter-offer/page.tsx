@@ -117,8 +117,15 @@ export default function CounterOfferPage() {
           カウンターオファー対応【受けるべきか・断り方例文】
         </h1>
         <p className="text-slate-500 text-sm mb-6">
-          最終更新: 2026年6月 | 引き留めの判断軸と断り方の例文
+          最終更新: 2026年12月 | 引き留めの判断軸と断り方の例文
         </p>
+        <div className="max-w-3xl mx-auto mb-4 border border-slate-200 rounded-lg bg-slate-50 p-4 text-sm leading-7 text-slate-700">
+          <p className="font-bold text-slate-800 mb-1">「オファーを断る」の意味で記事を選んでください</p>
+          <ul className="space-y-1">
+            <li>・<strong>現職から引き留めの条件（昇給・昇進など）を提示され、それを断りたい</strong>場合は、このページで判断軸と断り方の例文を解説しています。</li>
+            <li>・<strong>転職先から受け取った内定（オファー）を辞退したい</strong>場合は、<Link href="/knowledge/offer-decline/" className="text-petrol underline font-semibold">内定辞退の伝え方【メール例文・電話の話し方】</Link>をご覧ください。複数の内定を比べて選ぶ段階であれば<Link href="/knowledge/offer-compare/" className="text-petrol underline">内定の比較方法</Link>、回答期限を延ばしたい場合は<Link href="/knowledge/offer-deadline/" className="text-petrol underline">内定の回答期限</Link>で整理しています。</li>
+          </ul>
+        </div>
 
         {/* 直答box (P6-C2) */}
         <section className="max-w-3xl mx-auto px-4 pt-2 pb-4">

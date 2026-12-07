@@ -50,7 +50,7 @@ const faqs = [
   },
   {
     q: "MIXIの平均年収はいくらですか？",
-    a: "2026年3月期の有価証券報告書（提出会社単体）によると、平均年間給与は847万円、平均年齢は38.1歳です。これは技術職に限らない全社員平均値で、上場以降緩やかな上昇傾向にあります。エンジニア個人の年収は等級・職種により異なります。",
+    a: "2026年3月期の有価証券報告書（提出会社単体）によると、平均年間給与は847万円（対前事業年度+2.0%）、平均年齢は38.1歳、平均勤続年数は6.2年です。これは技術職に限らない全社員平均値です。2026年3月期から算出方法が実績ベースに変わったため、前期以前の数値とは単純に比較できません。エンジニア個人の年収は等級・職種により異なります。",
   },
   {
     q: "MIXIの技術スタックは？",
@@ -99,7 +99,7 @@ export default function MixiCompanyPage() {
         <div className="bg-petrol-soft border-l-4 border-petrol-deep rounded-r-xl p-6 mb-6">
           <h2 className="text-lg font-bold text-slate-900 mb-2">【直答】MIXI（ミクシィ）の年収は？</h2>
           <p className="text-sm leading-7 text-slate-700 mb-3"><strong>株式会社MIXIの平均年間給与は847万円です（2026年3月期 有価証券報告書・提出会社単体、平均年齢38.1歳）。</strong></p>
-          <ul className="text-sm leading-7 text-slate-700 space-y-1.5"><li>・平均年間給与 847万円です（2026年3月期 有価証券報告書・単体）。全社員平均でエンジニア職限定の数値ではありません。</li><li>・上昇傾向が続いており、2024年3月期746万円→2025年3月期791万円→2026年3月期847万円と推移しています（各期 有価証券報告書・単体）。</li><li>・エンジニア職限定の公式な提示年収レンジは非公表です。提示額は等級・職種で変動するため個別求人での確認が確実です。</li></ul>
+          <ul className="text-sm leading-7 text-slate-700 space-y-1.5"><li>・平均年間給与 847万円です（2026年3月期 有価証券報告書・単体）。全社員平均でエンジニア職限定の数値ではありません。</li><li>・2026年3月期の対前事業年度増減率は+2.0%です。同期から算出方法が実績ベース（賃金総額÷人員数）に変わったため、2025年3月期の791万円（旧方法）との差をそのまま上昇幅とは読めません（有価証券報告書の注記）。</li><li>・平均勤続年数は6.2年、単体従業員1,316名、男女の賃金の差異は全労働者74.6%です（同報告書）。</li><li>・エンジニア職限定の公式な提示年収レンジは非公表です。提示額は等級・職種で変動するため個別求人での確認が確実です。</li></ul>
         </div>
 
         <p className="text-slate-600 leading-relaxed mb-4">
@@ -107,7 +107,7 @@ export default function MixiCompanyPage() {
         </p>
 
         <DataNote
-          surveyedAt="2026年6月"
+          surveyedAt="2026年12月"
           sources={[
             "MIXI 有価証券報告書（2026年3月期）",
             "MIXI公式 採用ページ／技術ブログ（ミクシル）",
@@ -196,7 +196,7 @@ export default function MixiCompanyPage() {
         <section id="salary" className="mb-10">
           <h2 className="text-xl font-bold text-slate-800 mb-4">年収データ（有価証券報告書ベース）</h2>
           <p className="text-sm text-slate-600 leading-relaxed mb-4">
-            上場企業であるMIXIは、有価証券報告書で提出会社（単体）の平均年間給与を開示しています。<strong>2026年3月期は847万円（平均年齢38.1歳・単体）</strong>で、上昇傾向が続いています。
+            上場企業であるMIXIは、有価証券報告書で提出会社（単体）の平均年間給与を開示しています。<strong>2026年3月期は847万円（平均年齢38.1歳・単体）</strong>です。2026年3月期から算出方法が「男女の賃金の差異」と同じ実績ベース（賃金総額÷人員数）に変わったため、前期との比較は有価証券報告書が示す<strong>対前事業年度増減率+2.0%</strong>（変更後の方法で計算し直した前期値との比較）を見るのが正確です。下表の2025年3月期以前の数値は旧方法による値で、2026年3月期の847万円とは単純に比べられません。
           </p>
           <div className="bg-slate-50 rounded-xl border border-slate-200 overflow-hidden mb-4">
             <table className="w-full text-sm">
@@ -216,6 +216,21 @@ export default function MixiCompanyPage() {
               </tbody>
             </table>
           </div>
+          <div className="bg-slate-50 rounded-xl border border-slate-200 overflow-x-auto mb-4">
+            <table className="w-full text-sm">
+              <thead><tr className="bg-slate-100"><th className="px-3 py-2 text-left font-medium text-slate-700 border-b border-slate-200">項目（2026年3月期・提出会社単体）</th><th className="px-3 py-2 text-left font-medium text-slate-700 border-b border-slate-200">数値</th></tr></thead>
+              <tbody>
+                <tr className="bg-white"><td className="px-3 py-2 border-b border-slate-200">平均年間給与</td><td className="px-3 py-2 border-b border-slate-200 font-medium">8,470千円（対前事業年度+2.0%・賞与及び基準外賃金を含む）</td></tr>
+                <tr className="bg-slate-50"><td className="px-3 py-2 border-b border-slate-200">平均年齢／平均勤続年数</td><td className="px-3 py-2 border-b border-slate-200">38.1歳／6.2年</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 border-b border-slate-200">従業員数（単体）</td><td className="px-3 py-2 border-b border-slate-200">1,316名（デジタルエンターテインメント事業423名・スポーツ事業231名・ライフスタイル事業104名・全社共通552名ほか）</td></tr>
+                <tr className="bg-slate-50"><td className="px-3 py-2 border-b border-slate-200">従業員数（連結）</td><td className="px-3 py-2 border-b border-slate-200">2,116名（前期末比399名増。主にPointsBet社の連結子会社化による）</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 border-b border-slate-200">男女の賃金の差異（全労働者／正規雇用）</td><td className="px-3 py-2 border-b border-slate-200">74.6%／76.4%</td></tr>
+                <tr className="bg-slate-50"><td className="px-3 py-2 border-b border-slate-200">女性管理職比率／男性育休取得率</td><td className="px-3 py-2 border-b border-slate-200">19.7%（目標30.0%）／52.9%</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 border-b border-slate-200">労働組合</td><td className="px-3 py-2 border-b border-slate-200">なし（有価証券報告書の記載）</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-slate-400 mb-4">出典: MIXI 有価証券報告書 第27期（2026年3月期・提出日2026年6月19日）「従業員の状況」 <a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YE1D.pdf" className="underline" target="_blank" rel="noopener noreferrer">EDINET 原本PDF</a>（2026年12月7日確認）。</p>
           <p className="text-xs text-slate-400 mb-4">出典: MIXI 有価証券報告書（各年3月期、提出会社単体）。いずれも技術職に限らない<strong>全社員平均</strong>の平均年間給与です。エンジニア個人の年収は等級・職種により異なります。</p>
           <div className="bg-amber-50 border border-amber-200 rounded-lg p-4 text-sm text-amber-900">
             <p className="leading-relaxed">上記は全社員平均であり、エンジニア職に限定した公式な提示年収レンジは一次情報が乏しいため本ページでは断定しません。提示額は募集ポジション・等級により幅があるため、個別求人ごとに確認するのが確実です。</p>
@@ -258,7 +273,7 @@ export default function MixiCompanyPage() {
               MIXIは単体の平均年齢38.1歳（2026年3月期）と、Web・ゲーム系の中では年齢層に幅があります。モンストのような長期運用タイトルや、みてねのような成長プロダクトを抱えるため、<strong>運用・スケール・技術的負債との向き合いといったミドルエンジニアの強みが活きる場面</strong>が多いのが特徴です。
             </p>
             <p>
-              年収面では、参考値としてレバテックが公表する正社員SEの年代別平均年収（2025年）は30代約499万円・40代約618万円です。MIXIの単体平均（791万円）はこれを上回りますが、これは全社平均であり、入社時の提示は等級・職種次第です。30代・40代は「自分が当てはまる等級の水準」を個別求人・面談で確認することが重要です。
+              年収面では、参考値としてレバテックが公表する正社員SEの年代別平均年収（2025年）は30代約499万円・40代約618万円です。MIXIの単体平均（847万円・2026年3月期）はこれを上回りますが、これは全社平均であり、入社時の提示は等級・職種次第です。30代・40代は「自分が当てはまる等級の水準」を個別求人・面談で確認することが重要です。
             </p>
             <p>
               ゲーム基盤・SRE・データ基盤・モバイルなど、特定領域での深い経験はミドル層の差別化に有効です。<Link href="/age/40s/" className="text-petrol hover:underline">40代の転職事情</Link>や<Link href="/knowledge/salary-40s/" className="text-petrol hover:underline">40代の年収戦略</Link>も合わせて参考にしてください。
