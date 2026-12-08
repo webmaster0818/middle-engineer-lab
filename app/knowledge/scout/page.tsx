@@ -153,7 +153,7 @@ export default function ScoutPage() {
 
         <DataNote
           surveyedAt="2026年6月"
-          sources={["各社公式サイト・公式ガイド", "転職メディア集計値（時点明記）", "Qiita Job Change等の口コミ傾向"]}
+          sources={["各社公式サイト・公式ガイド", "転職メディア集計値（時点明記）"]}
         />
 
         {/* 目次 */}
