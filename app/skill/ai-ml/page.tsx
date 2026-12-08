@@ -30,7 +30,24 @@ const salaryByAge = [
   ["50代", "約685万円", "技術責任者・AI戦略/組織づくり"],
 ];
 
+// 令和7年賃金構造基本統計調査 職種（小分類）第5表（e-Stat 000040421120・2026-12-08 取得）
+// 年収＝きまって支給する現金給与額×12＋年間賞与その他特別給与額（当サイト計算・job tag と同じ算式）
+const estatByAge = [
+  ["20〜24歳", "約388万円", "約363万円"],
+  ["25〜29歳", "約453万円", "約485万円"],
+  ["30〜34歳", "約549万円", "約560万円"],
+  ["35〜39歳", "約604万円", "約636万円"],
+  ["40〜44歳", "約681万円", "約686万円"],
+  ["45〜49歳", "約702万円", "約729万円"],
+  ["50〜54歳", "約725万円", "約722万円"],
+  ["55〜59歳", "約778万円", "約720万円"],
+];
+
 const faqs = [
+  {
+    q: "機械学習エンジニアの年齢別の年収は？",
+    a: "厚生労働省 job tag の「AIエンジニア」が使う職種区分（賃金構造基本統計調査の「その他の情報処理・通信技術者」）を年齢階級別に計算すると、30〜34歳で約549万円、40〜44歳で約681万円、50〜54歳で約725万円です（令和7年調査・企業規模10人以上・きまって支給する現金給与額×12＋年間賞与で当サイト計算）。従業員1,000人以上の企業に限ると30〜34歳約607万円・40〜44歳約719万円です。統計区分にはAI専任以外の職種も含まれるため、目安としてご覧ください。",
+  },
   {
     q: "AI・機械学習エンジニアの平均年収は？",
     a: "厚生労働省 job tagの「AIエンジニア」職業区分では平均年収約609.8万円・平均年齢42.2歳（令和7年賃金構造基本統計調査の結果を加工）と公表されています。ただしこれはIT職種を広くまとめた統計区分の参考値です。年代別の実感に近い水準としては、レバテック公表の正社員SE年収（2025年）で20代約378万円・30代約499万円・40代約618万円が一つの目安になります。AIスキルが評価される企業ではこれより上振れするケースもあります。",
@@ -96,7 +113,7 @@ export default function AiMlSkillPage() {
           AI・機械学習エンジニア転職の進め方｜年収・求人の探し方【2026年】
         </h1>
         <p className="text-slate-500 text-sm mb-6">
-          最終更新: 2026年7月 | AI・機械学習エンジニアの転職市場を公的データと年代別データで整理
+          最終更新: 2026年12月8日 | AI・機械学習エンジニアの転職市場を公的データと年代別データで整理
         </p>
 
         {/* 直答box (柱3/skill転職意図) */}
@@ -106,7 +123,8 @@ export default function AiMlSkillPage() {
           <ul className="text-sm leading-7 text-slate-700 space-y-1.5">
             <li>・<strong>難易度</strong>：モデル構築だけでなくデータ基盤・本番運用まで担える人材が不足しており、経験者が有利な状況です。</li>
             <li>・<strong>未経験／転向</strong>：Web系Python等の実務を土台に、NumPy/Pandas/scikit-learn＋統計で成果物を1つ作るのが現実的なルートです。</li>
-            <li>・<strong>年代別</strong>：レバテック公表の正社員SE年収（2025）で30代約499万円・40代約618万円が目安です。AIスキルを評価する企業では上振れする場合もあります。</li>
+            <li>・<strong>年齢別（公的統計）</strong>：job tag と同じ職種区分を年齢階級別に計算すると、30〜34歳 約549万円・40〜44歳 約681万円・50〜54歳 約725万円です（令和7年賃金構造基本統計調査・当サイト計算。<a href="#market" className="text-petrol underline">表</a>）。</li>
+            <li>・<strong>年代別（民間公表）</strong>：レバテック公表の正社員SE年収（2025）で30代約499万円・40代約618万円が目安です。AIスキルを評価する企業では上振れする場合もあります。</li>
             <li>・<strong>進め方</strong>：AI・データ領域の求人を扱う転職エージェントで、job tag等の公的相場と求人票レンジを照合します。</li>
           </ul>
         </div>
@@ -115,6 +133,7 @@ export default function AiMlSkillPage() {
           surveyedAt="2026年6月"
           sources={[
             "厚生労働省 job tag「AIエンジニア」（令和7年賃金構造基本統計調査の結果を加工）",
+            "厚生労働省「令和7年賃金構造基本統計調査」職種（小分類）第5表（e-Stat・2026年12月8日取得）",
             "レバテック公表 年代別平均年収（2025年）",
             "経済産業省「IT人材需給に関する調査」（2019年3月公表）",
           ]}
@@ -155,6 +174,32 @@ export default function AiMlSkillPage() {
           <h2 className="text-xl font-bold text-slate-800 mb-4">市場・年収データ</h2>
           <p className="text-sm text-slate-600 leading-relaxed mb-4">
             公的データを見るときの注意点として、厚生労働省 job tagのIT系職業区分は複数の職種で同一の統計値が表示される傾向があり、職種固有の精密値として扱うには注意が必要です。job tagの「AIエンジニア」職業区分では<strong>平均年収約609.8万円・平均年齢42.2歳</strong>（令和7年賃金構造基本統計調査の結果を加工）と公表されていますが、これは情報処理・通信技術者を広くまとめた区分の参考値と捉えるのが適切です。
+          </p>
+          <p className="text-sm text-slate-600 leading-relaxed mb-4">
+            job tag の値は全年齢の平均のため、同じ職種区分（賃金構造基本統計調査の「その他の情報処理・通信技術者」・平均年齢42.2歳・年収約609.8万円で job tag と一致）を年齢階級別に当サイトで計算しました。比較のため、プログラマー等を含む「ソフトウェア作成者」も並べています。
+          </p>
+          <div className="bg-slate-50 rounded-xl border border-slate-200 overflow-x-auto mb-3">
+            <table className="w-full text-sm">
+              <thead>
+                <tr className="bg-slate-100">
+                  <th className="px-4 py-3 text-left font-medium text-slate-700 border-b border-slate-200">年齢階級</th>
+                  <th className="px-4 py-3 text-left font-medium text-slate-700 border-b border-slate-200">その他の情報処理・通信技術者（job tag「AIエンジニア」の区分）</th>
+                  <th className="px-4 py-3 text-left font-medium text-slate-700 border-b border-slate-200">ソフトウェア作成者（参考）</th>
+                </tr>
+              </thead>
+              <tbody>
+                {estatByAge.map(([age, a, b], i) => (
+                  <tr key={i} className={i % 2 === 0 ? "bg-white" : "bg-slate-50"}>
+                    <td className="px-4 py-3 text-slate-600 border-b border-slate-200">{age}</td>
+                    <td className="px-4 py-3 text-slate-600 border-b border-slate-200 font-medium">{a}</td>
+                    <td className="px-4 py-3 text-slate-600 border-b border-slate-200">{b}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-slate-500 leading-relaxed mb-4">
+            ※出典：厚生労働省「令和7年賃金構造基本統計調査」職種（小分類）第5表（<a href="https://www.e-stat.go.jp/stat-search/files?stat_infid=000040421120" className="underline" target="_blank" rel="noopener noreferrer">e-Stat</a>・2026年12月8日取得）。企業規模10人以上・男女計の一般労働者。年収＝きまって支給する現金給与額×12＋年間賞与その他特別給与額で当サイトが計算した値です（残業代を含みます）。従業員1,000人以上の企業に限ると、その他の情報処理・通信技術者は30〜34歳 約607万円・40〜44歳 約719万円・50〜54歳 約788万円です。統計区分にはAI専任以外の職種も含まれるため、AI・機械学習エンジニアだけの年収ではありません。
           </p>
           <p className="text-sm text-slate-600 leading-relaxed mb-4">
             年代別の実感に近い目安としては、レバテックが公表する正社員SEの年代別平均年収（2025年）が参考になります。AIスキルが直接評価される企業では、これより上振れするケースもあります。

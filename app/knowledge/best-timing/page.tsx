@@ -98,7 +98,7 @@ export default function BestTimingPage() {
           エンジニア転職は何月がベスト？求人が増える時期と逆算スケジュール
         </h1>
         <p className="text-slate-500 text-sm mb-6">
-          最終更新: 2026年7月 | 公表データにもとづく月別の求人動向と動き出しの目安
+          最終更新: 2026年12月8日 | 公表データにもとづく月別の求人動向と動き出しの目安
         </p>
 
         {/* 直答box (P6-C2) */}
@@ -106,10 +106,10 @@ export default function BestTimingPage() {
           <div className="bg-petrol-soft border-l-4 border-petrol-deep rounded-r-xl p-6">
             <h2 className="text-lg font-bold text-slate-900 mb-2">【直答】エンジニア転職は何月がベスト？</h2>
             <p className="text-sm leading-7 text-slate-700 mb-3"><strong>有力な選択肢は「9〜10月」と「1〜3月」です。大手エージェントの公式解説が共通して挙げる求人の増加期で、dodaでは新規求人数が最も多いのは1月と10月とされています。</strong></p>
-            <ul className="text-sm leading-7 text-slate-700 space-y-1.5"><li>・増加期は上期・下期の切り替わりに当たる1〜3月と9〜10月です。逆に少ないのは8月・11月・12月です（dodaの法人向け解説）。</li><li>・応募〜内定は一般に2〜3ヶ月です。次の波の9〜10月を狙うなら、7〜8月に職務経歴書とエージェント登録を済ませておくことが、逆算した場合の目安です。</li><li>・エンジニア（IT・通信）の求人倍率は10.68倍（doda・2026年3月）で全職種平均2.44倍の4倍以上です。「時期を待つ」より「いい求人が出た瞬間に動ける準備」が重要です。</li></ul>
+            <ul className="text-sm leading-7 text-slate-700 space-y-1.5"><li>・増加期は上期・下期の切り替わりに当たる1〜3月と9〜10月です。逆に少ないのは8月・11月・12月です（dodaの法人向け解説）。</li><li>・応募〜内定は一般に2〜3ヶ月です。次の波は1〜3月のため、12月中に職務経歴書とエージェント登録を済ませておくことが、逆算した場合の目安です（その次は9〜10月の波で、7〜8月が準備期間です）。</li><li>・エンジニア（IT・通信）の求人倍率は10.68倍（doda・2026年3月）で全職種平均2.44倍の4倍以上です。「時期を待つ」より「いい求人が出た瞬間に動ける準備」が重要です。</li></ul>
           </div>
           <div className="mt-4 rounded-xl border border-amber-200 bg-amber-50/60 p-5">
-            <p className="text-sm leading-7 text-slate-700"><strong>いま（2026年10月）の現在地:</strong> 10月は新規求人数が多い月の一つ（dodaの法人向け解説）で、9〜10月の増加期の終盤にあたります。続く11月・12月は新規求人が少ない月ですが、次の増加期である<strong>1〜3月に向けた準備の時期</strong>です。応募〜内定は通常1〜2ヶ月かかるため、11〜12月のうちに職務経歴書の整備とエージェント登録を済ませておくと、1月からの求人増に間に合います。準備の具体的な進め方は下の逆算スケジュールをご覧ください。</p>
+            <p className="text-sm leading-7 text-slate-700"><strong>いま（2026年12月）の現在地:</strong> 12月は新規求人が少ない月です（dodaの法人向け解説）が、次の増加期である<strong>1〜3月に向けた準備の最終段階</strong>です。厚生労働省の最新公表（令和8年10月分・2026年12月1日公表）では、有効求人倍率（季節調整値）は1.19倍で前月と同水準、新規求人（原数値）は全体で前年同月比0.1％減の一方、<strong>情報通信業は15.5％増</strong>でした。応募〜内定は通常1〜2ヶ月かかるため、12月のうちに職務経歴書の整備とエージェント登録を済ませておくと、1月からの求人増に間に合います。準備の具体的な進め方は下の逆算スケジュールをご覧ください。</p>
           </div>
         </section>
 
@@ -122,7 +122,7 @@ export default function BestTimingPage() {
           sources={[
             "doda 転職求人倍率レポート（パーソルキャリア、2026年5月分・2026年6月18日発表）",
             "doda転職求人倍率レポート 2026年4月発行版（法人向け・職種別）",
-            "厚生労働省 一般職業紹介状況（令和8年5月分・2026年6月30日公表）",
+            "厚生労働省 一般職業紹介状況（令和8年10月分・2026年12月1日公表・参考統計表6）",
             "リクルートエージェント・マイナビ転職エージェント・doda法人向けの各公式解説",
             "経済産業省 IT人材需給に関する調査（2019年）／IPA DX動向2025",
           ]}
@@ -150,7 +150,7 @@ export default function BestTimingPage() {
               大手エージェントの公式解説が共通して挙げる求人の増加期は<strong>「1〜3月」と「9〜10月」</strong>です。dodaの法人向け解説では、新規求人数が最も多いのは<strong>1月と10月</strong>（企業の上期・下期の切り替わりが理由）とされています。
             </p>
             <p className="text-slate-700 leading-relaxed mb-3">
-              いまから狙うなら<strong>次の波は9〜10月です</strong>。応募〜内定は一般に2〜3ヶ月かかるため、<strong>7〜8月のうちに職務経歴書とエージェント登録を済ませておく</strong>ことが、逆算した場合の目安です。
+              2026年12月時点で狙うなら<strong>次の波は1〜3月です</strong>。応募〜内定は一般に2〜3ヶ月かかるため、<strong>12月のうちに職務経歴書とエージェント登録を済ませておく</strong>ことが、逆算した場合の目安です。9〜10月の波を狙う場合は、7〜8月が準備期間になります。
             </p>
             <p className="text-slate-700 leading-relaxed">
               なおエンジニア（IT・通信）の求人倍率は10.68倍（doda・2026年3月時点）と全職種平均（2.44倍）の4倍以上です。「時期を待つ」より「いい求人が出た瞬間に動ける準備」の方が重要であるという点も、データから読み取れます。
@@ -173,13 +173,14 @@ export default function BestTimingPage() {
               <tbody className="text-slate-600">
                 <tr className="border-t border-slate-100"><td className="p-3 font-semibold">転職求人倍率（全体）</td><td className="p-3">2.44倍（前月比+0.06pt・前年比+0.16pt）</td><td className="p-3">doda・2026年5月</td></tr>
                 <tr className="border-t border-slate-100"><td className="p-3 font-semibold">エンジニア（IT・通信）</td><td className="p-3">10.68倍（前年同月差-1.15pt）</td><td className="p-3">doda・2026年3月</td></tr>
-                <tr className="border-t border-slate-100"><td className="p-3 font-semibold">有効求人倍率（全体）</td><td className="p-3">1.17倍（季節調整値）</td><td className="p-3">厚生労働省・2026年5月</td></tr>
-                <tr className="border-t border-slate-100"><td className="p-3 font-semibold">情報処理・通信技術者</td><td className="p-3">有効1.30倍・新規2.86倍（常用・原数値）</td><td className="p-3">厚生労働省・2026年5月</td></tr>
+                <tr className="border-t border-slate-100"><td className="p-3 font-semibold">有効求人倍率（全体）</td><td className="p-3">1.19倍（季節調整値・前月と同水準）</td><td className="p-3">厚生労働省・2026年10月</td></tr>
+                <tr className="border-t border-slate-100"><td className="p-3 font-semibold">新規求人（情報通信業）</td><td className="p-3">前年同月比15.5％増（全産業は0.1％減）</td><td className="p-3">厚生労働省・2026年10月</td></tr>
+                <tr className="border-t border-slate-100"><td className="p-3 font-semibold">情報処理・通信技術者</td><td className="p-3">有効1.34倍・新規2.96倍（常用・パート含む・原数値）</td><td className="p-3">厚生労働省・2026年10月</td></tr>
               </tbody>
             </table>
           </div>
           <p className="text-xs text-slate-400 leading-relaxed mb-3">
-            ※dodaはエージェントサービス登録者ベース、厚労省はハローワーク経由の求人のみの統計です。エージェント経由の転職が中心となるITエンジニアでは、doda値（10倍超）の方が実感に近い一方、厚労省値でもIT技術者は職業計（有効0.99倍）を上回っています。
+            ※dodaはエージェントサービス登録者ベース、厚労省はハローワーク経由の求人のみの統計です。エージェント経由の転職が中心となるITエンジニアでは、doda値（10倍超）の方が実感に近い一方、厚労省値でもIT技術者（有効1.34倍）は職業計（有効1.09倍・常用・パート含む・2026年10月）を上回っています。dodaの数値は当サイトが2026年12月8日に最新版を取得できなかったため、記載の時点の値のままです。
           </p>
           <p className="text-slate-600 leading-relaxed">
             2026年上期の全体推移は、1月2.57倍→2月2.40倍→3月2.39倍→4月2.38倍→5月2.44倍です。求人数は前年同月比+14.9%（5月）と増え続けており、市場全体は堅調です。
