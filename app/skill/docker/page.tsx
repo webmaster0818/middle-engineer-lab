@@ -17,6 +17,7 @@ export const metadata: Metadata = {
 const toc = [
   { id: "conclusion", label: "1. Dockerスキルの転職での活かし方" },
   { id: "market", label: "2. 関連職種の市場・年収データ（出典明記）" },
+  { id: "freelance", label: "2-2. フリーランスのDocker案件（件数・単価）" },
   { id: "level", label: "3. 求められる経験レベルと求人要件の傾向" },
   { id: "career", label: "4. Dockerスキルを活かせるキャリアパス" },
   { id: "find", label: "5. 求人の探し方・エージェントの選び方" },
@@ -48,6 +49,10 @@ const faqs = [
     a: "サーバーサイドやインフラの実務経験があれば、Docker未経験でもポテンシャル採用の対象になり得ます。GitHubに自作アプリをDocker化した構成（Dockerfile・docker-compose・CIでのビルド）を公開し、なぜその構成にしたかを語れる状態にしておくと学習意欲と基礎力を示せます。ただし即戦力求人ではコンテナ本番運用の経験を求めるものもあります。",
   },
   {
+    q: "フリーランスのDocker案件はどのくらいありますか？単価の目安は？",
+    a: "フリーランス案件の横断検索サイト「フリーランスHub」のDocker案件一覧では、掲載案件数が15,422件、月額単価の相場が79万円と表示されています（2026年12月9日に当サイトで確認・同サイト調べ2026年12月）。リモートワーク案件が10,889件（70.6%）、都道府県別では東京都が11,939件で全体の約77%（当サイト計算）を占めます。職種別ではバックエンド・サーバーサイド・フロントエンドが多く、Dockerは開発案件の前提スキルとして求められていることが分かります。単価は契約上の月額報酬で、会社員の年収とは社会保険料や経費の扱いが異なるため、そのまま比較できない点にご注意ください。",
+  },
+  {
     q: "DockerとKubernetesはどちらを先に学ぶべきですか？",
     a: "Dockerが先です。Kubernetesはコンテナのオーケストレーションツールであり、Dockerで「コンテナとは何か・イメージとレイヤ・ネットワーク・ボリューム」を理解していないと習得が難しくなります。まずDockerで個人開発環境のコンテナ化を経験し、その上でKubernetesへ進むのが基本です。",
   },
@@ -55,6 +60,16 @@ const faqs = [
     q: "Dockerスキルを活かす転職におすすめのエージェントは？",
     a: "IT・Web特化で高年収求人比率が高いレバテックキャリア、ハイクラス・スカウト型でプラットフォーム／SRE級の求人に出会いやすいビズリーチ、Web系スタートアップの提案に強みを持つGeeklyの併用が選択肢です。Dockerは職種横断のスキルであるため、希望職種（DevOps・SRE・クラウド）を明確に伝えて求人の紹介を受けるのが効率的です。",
   },
+];
+
+const freelanceStats: [string, string][] = [
+  ["掲載案件数", "15,422件"],
+  ["月額単価の相場", "79万円"],
+  ["リモートワーク案件", "10,889件（70.6%）"],
+  ["常駐案件", "4,533件（29.4%）"],
+  ["都道府県別（上位）", "東京都 11,939件／大阪府 654件／神奈川県 381件／福岡県 257件／愛知県 108件"],
+  ["職種別（上位）", "バックエンド 3,752件／サーバーサイド 3,056件／フロントエンド 2,771件／インフラ 1,024件／PM 993件／SRE 586件"],
+  ["業界別（上位）", "サービス 9,052件／AI 2,105件／IT 1,693件／EC 1,683件／SaaS 1,470件"],
 ];
 
 const salaryTable: [string, string, string][] = [
@@ -96,7 +111,7 @@ export default function DockerSkillPage() {
           Dockerスキルで転職｜年収・求人・将来性【2026年】
         </h1>
         <p className="text-slate-500 text-sm mb-6">
-          最終更新: 2026年6月 | Dockerスキルの転職市場をミドル層向けに分析
+          最終更新: 2026年12月9日 | Dockerスキルの転職市場をミドル層向けに分析
         </p>
 
         <section className="mb-6">
@@ -109,8 +124,9 @@ export default function DockerSkillPage() {
         </section>
 
         <DataNote
-          surveyedAt="2026年6月"
+          surveyedAt="2026年6月（フリーランス案件の数値は2026年12月9日）"
           sources={[
+            "フリーランスHub「Dockerのフリーランス案件・求人一覧」（2026年12月9日確認・同サイト調べ2026年12月）",
             "求人ボックス「給料ナビ」クラウド／インフラ／ソフトウェアエンジニア（2026年5月時点・掲載求人ベース）",
             "レバテック公表 年代別平均年収（2025年）",
             "経済産業省「IT人材需給に関する調査」（2019年3月公表）",
@@ -141,6 +157,7 @@ export default function DockerSkillPage() {
             <ul className="space-y-2 text-sm text-slate-700">
               <li>・Docker単体の職種別年収は公表が乏しく、<strong>クラウド約488万円・インフラ約475万円</strong>（求人ボックス2026年5月）など近接職種で代替して把握します</li>
               <li>・求人では「コンテナでの開発・運用経験」「CI/CD構築経験」の文脈でDockerが問われます</li>
+              <li>・フリーランスでは、フリーランスHub掲載のDocker案件が<strong>15,422件・月額単価の相場79万円・リモート案件70.6%</strong>です（2026年12月9日確認）</li>
               <li>・Docker＋Kubernetes＋クラウドの掛け合わせで、SRE／プラットフォーム領域の高年収求人に応募しやすくなります</li>
             </ul>
           </div>
@@ -172,6 +189,36 @@ export default function DockerSkillPage() {
           </div>
           <p className="text-xs text-slate-500 leading-relaxed">
             ※ Dockerは独立職種としての年収公表が乏しいため、クラウド／インフラ／ソフトウェアエンジニアなどの職種年収で代替して示しています。求人ボックスの平均年収は掲載求人の記載額の集計であり、個人の支給額とは異なります。レバテックの年代別平均はSE全般の値です。実際のレンジは担当領域で幅が大きいため、エージェントで最新の保有求人を確認してください。
+          </p>
+        </section>
+
+        {/* フリーランス案件 */}
+        <section id="freelance" className="mb-10">
+          <h2 className="text-xl font-bold text-slate-800 mb-4">フリーランスのDocker案件（件数・単価）</h2>
+          <p className="text-sm text-slate-600 leading-relaxed mb-4">
+            「Docker 案件」で探している方向けに、複数のフリーランスエージェントの案件をまとめて掲載している「フリーランスHub」のDocker案件一覧の表示内容を、当サイトで2026年12月9日に確認して整理しました。
+          </p>
+          <div className="bg-slate-50 rounded-xl border border-slate-200 overflow-hidden mb-4">
+            <table className="w-full text-sm">
+              <tbody>
+                {freelanceStats.map(([label, value], i) => (
+                  <tr key={i} className={i % 2 === 0 ? "bg-white" : "bg-slate-50"}>
+                    <th className="px-4 py-3 text-left font-medium text-slate-700 w-1/3 border-b border-slate-200 align-top">
+                      {label}
+                    </th>
+                    <td className="px-4 py-3 text-slate-700 border-b border-slate-200 align-top">{value}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <ul className="space-y-2 text-sm text-slate-700 mb-4">
+            <li>・東京都の案件が11,939件で、掲載案件全体の約77%を占めます（当サイト計算）。地方在住の方はリモート案件（70.6%）から探すのが現実的です。</li>
+            <li>・職種別ではバックエンド・サーバーサイド・フロントエンドの開発案件が上位で、インフラ（1,024件）やSRE（586件）より多くなっています。Docker案件の多くは「開発の前提スキルとしてDockerを使う案件」と読み取れます。</li>
+            <li>・同じ一覧に掲載されている個別案件の例として、オンプレミスからAWS上のOpenShiftへのコンテナ移行設計（月額81万円・リモート併用）や、Laravel／React／DockerによるWebシステムの追加開発（月額75万円・週5日・出社あり）がありました（2026年12月9日時点の掲載）。</li>
+          </ul>
+          <p className="text-xs text-slate-500 leading-relaxed">
+            ※ 数値はフリーランスHubの掲載案件の集計（同サイト調べ・2026年12月）で、エージェントの非公開案件は含みません。案件数・単価は日々変わります。月額単価は業務委託の報酬額で、会社員の年収とは社会保険料・経費・稼働の安定性の扱いが異なります。エージェントごとの違いは<Link href="/compare/freelance-agents/" className="text-petrol hover:underline">フリーランスエージェント比較</Link>をご覧ください。
           </p>
         </section>
 

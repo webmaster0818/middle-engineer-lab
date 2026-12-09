@@ -14,6 +14,7 @@ export const metadata: Metadata = {
 const toc = [
   { id: "conclusion", label: "『労働者か否か』ですべての差が決まる" },
   { id: "compare", label: "4形態 横断比較表（契約・社保・税・労災）" },
+  { id: "data", label: "情報通信業の正社員・正社員以外の人数と年収（公的統計）" },
   { id: "line", label: "最大の分岐点『労働者性』の線引き" },
   { id: "ses", label: "IT特有の混同を解く（SES・請負・派遣・業務委託）" },
   { id: "takehome", label: "『一番手取りが多い形態』の落とし穴" },
@@ -21,6 +22,18 @@ const toc = [
   { id: "diagnosis", label: "向き不向き診断" },
   { id: "children", label: "形態別の詳しい解説ページ" },
   { id: "faq", label: "よくある質問" },
+];
+
+const ictRows: [string, string, string][] = [
+  ["労働者数（推計）", "約154.7万人", "約10.8万人"],
+  ["構成比（当サイト計算）", "93.5%", "6.5%"],
+  ["平均年齢", "39.3歳", "52.5歳"],
+  ["平均勤続年数", "11.9年", "17.7年"],
+  ["きまって支給する現金給与額（月）", "44.49万円", "35.12万円"],
+  ["年間賞与その他特別給与額", "147.48万円", "60.86万円"],
+  ["年収の目安（月額×12＋賞与・当サイト計算）", "約681万円", "約482万円"],
+  ["30〜34歳の年収の目安", "約601万円", "約358万円"],
+  ["40〜44歳の年収の目安", "約778万円", "約428万円"],
 ];
 
 const compareRows: { item: string; seishain: string; keiyaku: string; haken: string; itaku: string }[] = [
@@ -154,6 +167,10 @@ const faqs = [
     a: "正社員は厚生年金に加入するため、国民年金のみの業務委託（フリーランス）と比べて将来受け取る年金額が手厚くなる傾向があります。業務委託でiDeCo・国民年金基金・小規模企業共済などを活用して自助で補う設計をする人もいます。年金・税の具体的な計算は個別の状況で異なるため、年金事務所や税理士など専門家への確認が安全です。",
   },
   {
+    q: "IT業界では正社員以外で働く人はどのくらいいますか？",
+    a: "厚生労働省「令和7年賃金構造基本統計調査」（雇用形態別 第1表・民営事業所・企業規模10人以上・短時間労働者を除く一般労働者）では、情報通信業の労働者のうち正社員・正職員が約154.7万人、正社員・正職員以外が約10.8万人で、正社員以外の割合は約6.5%です（当サイト計算）。産業計の約15.6%と比べると、情報通信業は正社員の比率が高い業界です。年収の目安（月額×12＋賞与）は正社員 約681万円、正社員以外 約482万円でした。なお、業務委託（フリーランス）は雇用されていないため、この統計には含まれません。",
+  },
+  {
     q: "雇用形態を途中で変えることはできますか？",
     a: "可能です。契約社員から正社員、派遣から正社員（紹介予定派遣・登用）、正社員から業務委託（独立）、業務委託から正社員（復帰）など、形態間の移動は珍しくありません。重要なのは、移動のたびに社会保険・税・契約の扱いが変わることを理解し、ライフイベントとの兼ね合いで判断することです。",
   },
@@ -194,7 +211,7 @@ export default function EmploymentTopPage() {
           エンジニアの雇用形態の違い｜正社員・契約社員・派遣・業務委託を制度で比較
         </h1>
         <p className="text-slate-500 text-sm mb-6">
-          最終更新: 2026年6月 | 契約・社会保険・税・労災を横断で正確に整理
+          最終更新: 2026年12月9日 | 契約・社会保険・税・労災を横断で正確に整理
         </p>
 
         <p className="text-slate-600 leading-relaxed mb-4">
@@ -202,8 +219,9 @@ export default function EmploymentTopPage() {
         </p>
 
         <DataNote
-          surveyedAt="2026年6月"
+          surveyedAt="2026年6月（情報通信業の統計は2026年12月9日取得）"
           sources={[
+            "厚生労働省「令和7年賃金構造基本統計調査」雇用形態別 第1表（e-Stat・2026年12月9日取得）",
             "厚生労働省「さまざまな雇用形態」",
             "厚生労働省 労災保険 特別加入制度ページ",
             "レバテック「正社員と業務委託の違い」",
@@ -221,6 +239,7 @@ export default function EmploymentTopPage() {
               <li className="flex gap-2"><span className="text-petrol font-bold shrink-0">1.</span>正社員・契約社員・派遣＝労働者（労働法の保護あり）／業務委託＝事業主です（原則保護なし）。</li>
               <li className="flex gap-2"><span className="text-petrol font-bold shrink-0">2.</span>「手取りが多い形態」は単価が高い業務委託に見えますが、社保・税の自己負担で目減りする構造です。</li>
               <li className="flex gap-2"><span className="text-petrol font-bold shrink-0">3.</span>2024年11月1日からフリーランスも労災に特別加入可能になり、保護の差が一部縮小しました。</li>
+              <li className="flex gap-2"><span className="text-petrol font-bold shrink-0">4.</span>情報通信業で雇用されている人の約93.5%が正社員です。年収の目安は正社員 約681万円、正社員以外 約482万円です（令和7年賃金構造基本統計調査・当サイト計算）。</li>
             </ul>
           </div>
         </section>
@@ -271,6 +290,42 @@ export default function EmploymentTopPage() {
           </div>
           <p className="text-xs text-slate-500">
             出典: 厚生労働省「さまざまな雇用形態」、厚生労働省 労災保険 特別加入制度ページ（2024年11月1日施行）ほか。制度の細部や例外は個別の契約・状況により異なります。
+          </p>
+        </section>
+
+        {/* 情報通信業の統計 */}
+        <section id="data" className="mb-10 scroll-mt-20">
+          <h2 className="text-xl font-bold text-slate-800 mb-4">情報通信業の正社員・正社員以外の人数と年収（公的統計）</h2>
+          <p className="text-sm text-slate-600 leading-relaxed mb-4">
+            ITエンジニアが多く働く情報通信業について、厚生労働省「令和7年賃金構造基本統計調査」の雇用形態別の表から、正社員・正職員と正社員・正職員以外（契約社員・嘱託など）の人数と給与を当サイトで整理しました。
+          </p>
+          <div className="overflow-x-auto mb-4">
+            <table className="w-full text-sm border border-slate-200">
+              <thead className="bg-slate-100">
+                <tr>
+                  <th className="px-3 py-2 text-left text-slate-700">項目（情報通信業）</th>
+                  <th className="px-3 py-2 text-left text-slate-700">正社員・正職員</th>
+                  <th className="px-3 py-2 text-left text-slate-700">正社員・正職員以外</th>
+                </tr>
+              </thead>
+              <tbody>
+                {ictRows.map(([item, a, b], i) => (
+                  <tr key={item} className={i % 2 === 0 ? "bg-white" : "bg-slate-50"}>
+                    <th className="px-3 py-2 text-left font-medium text-slate-700 border-t border-slate-200">{item}</th>
+                    <td className="px-3 py-2 text-slate-700 border-t border-slate-200">{a}</td>
+                    <td className="px-3 py-2 text-slate-700 border-t border-slate-200">{b}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <ul className="space-y-2 text-sm text-slate-700 mb-4">
+            <li>・正社員以外の割合は、情報通信業が約6.5%、産業計が約15.6%です（当サイト計算）。ITの雇用は正社員が中心です。</li>
+            <li>・年収の目安の差は全体で約199万円です。差の多くは賞与で、正社員の年間賞与147.48万円に対し、正社員以外は60.86万円です。</li>
+            <li>・正社員以外の平均年齢は52.5歳で、定年後の再雇用（嘱託）が多く含まれると考えられます。30代・40代で比べると差はさらに大きくなります（30〜34歳で約243万円、40〜44歳で約350万円）。</li>
+          </ul>
+          <p className="text-xs text-slate-500 leading-relaxed">
+            出典: 厚生労働省「令和7年賃金構造基本統計調査」雇用形態別 第1表（正社員・正職員計／正社員・正職員以外計、民営事業所、企業規模計10人以上、Ｇ情報通信業、e-Stat statInfId 000040421141・000040421142、2026年12月9日取得）。労働者数は表の「十人」単位の値を人数に換算した推計です。対象は短時間労働者を除く一般労働者で、事務・営業などエンジニア以外の職種も含みます。業務委託（フリーランス）は雇用されていないため含まれません。年収の目安は、きまって支給する現金給与額（2025年6月分・残業代を含む）×12＋前年の年間賞与で、当サイトの計算による目安です。
           </p>
         </section>
 
