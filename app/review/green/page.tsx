@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/review/green/" },
   title: "Greenの転職評判は？エージェントとの違いを解説",
   description:
-    "Green（グリーン）の評判をエンジニア目線で検証します。エージェントではなく直接応募型転職サイトである違い、カジュアル面談、口コミの傾向、30代40代の使い分け戦略を出典を明記して解説します。",
+    "Green（グリーン）の評判をエンジニア目線で検証します。エージェントではなく直接応募型転職サイトである違い、カジュアル面談、30代40代の使い分け戦略を出典を明記して解説します。",
 };
 
 const toc = [
@@ -16,8 +16,6 @@ const toc = [
   { id: "vs-agent", label: "Greenはエージェントではない：違いを理解する" },
   { id: "basic", label: "基本データ（2026年6月時点）" },
   { id: "strength", label: "Greenの特徴・強み" },
-  { id: "good", label: "良い評判の傾向" },
-  { id: "bad", label: "悪い評判の傾向" },
   { id: "measure", label: "デメリットへの対処法" },
   { id: "strategy", label: "30代・40代エンジニアの活用戦略" },
   { id: "fit", label: "向いている人／向いていない人" },
@@ -50,47 +48,11 @@ const strengths = [
   },
   {
     title: "カジュアル面談文化でミスマッチを防げる",
-    body: "選考を前提としない「カジュアル面談」が根付いており、開発環境・チーム体制・社風を事前に質問できます。みん評等の口コミプラットフォームでも、このカジュアル面談がGreenの評価ポイントとして挙げられる傾向があります。入社後のミスマッチを減らしたいエンジニアにとって実利的な仕組みです。",
+    body: "選考を前提としない「カジュアル面談」が根付いており、開発環境・チーム体制・社風を事前に質問できます。入社後のミスマッチを減らしたいエンジニアにとって実利的な仕組みです。",
   },
   {
     title: "IT/Webベンチャー・スタートアップ求人に強い",
     body: "IT/Web業界に特化しており、ベンチャー・スタートアップ・メガベンチャーの求人が中心です。モダンな技術スタックや柔軟な働き方を打ち出す企業が多く、Web系のキャリアを志向するエンジニアと相性が良い一方、SIerや製造業、地方求人は手薄になりやすい傾向があります。",
-  },
-];
-
-const goodReviews = [
-  {
-    point: "企業と直接やり取りでき、スピードが速い",
-    detail:
-      "エージェントを介さないぶん、やり取りが速いという声が見られます。自分のペースでスピーディーに動きたい人に向く傾向です。",
-  },
-  {
-    point: "ベンチャー・Web系求人が豊富",
-    detail:
-      "IT/Webベンチャーやスタートアップの求人の多さを評価する声があります。モダンな開発環境を求める層に支持される傾向です。",
-  },
-  {
-    point: "カジュアル面談が好評",
-    detail:
-      "選考前に社風や開発体制を知れるカジュアル面談が評価されています。ミスマッチを避けたい人にとっての利点として挙げられています。",
-  },
-];
-
-const badReviews = [
-  {
-    point: "地方求人が少ない",
-    detail:
-      "東京・Web系企業に求人が偏る傾向があり、地方求人の少なさが指摘されています。地方在住者は総合型エージェントとの併用が現実的です。",
-  },
-  {
-    point: "内定につながりにくいという声",
-    detail:
-      "応募から内定までを自力で進める必要があるため、選考対策や段取りが甘いと通過率が伸びにくいという声が見られます。準備の質が結果を左右します。",
-  },
-  {
-    point: "エージェントの支援がない",
-    detail:
-      "書類添削・面接対策・年収交渉といった仲介サポートがない点が、サポートを求める人には不満として挙げられます。これは欠点というより設計上の特性です。",
   },
 ];
 
@@ -158,7 +120,7 @@ export default function GreenReview() {
     <>
       <ArticleJsonLd
         title="Greenの転職評判は？エージェントとの違いを解説"
-        description="Green（グリーン）の評判をエンジニア目線で検証します。エージェントではなく直接応募型転職サイトである違い、カジュアル面談、口コミの傾向、30代40代の使い分け戦略を出典を明記して解説します。"
+        description="Green（グリーン）の評判をエンジニア目線で検証します。エージェントではなく直接応募型転職サイトである違い、カジュアル面談、30代40代の使い分け戦略を出典を明記して解説します。"
         url="/review/green/"
       />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
@@ -174,7 +136,7 @@ export default function GreenReview() {
         <h1 className="text-2xl md:text-3xl font-bold text-slate-800 mb-4">
           Greenの転職評判は？エージェントとの違いを解説
         </h1>
-        <p className="text-slate-500 text-sm mb-6">最終更新: 2026年6月 ｜ 直接応募型転職サイトの仕組みと口コミ傾向を出典を明記して検証</p>
+        <p className="text-slate-500 text-sm mb-6">最終更新: 2026年12月9日 ｜ 直接応募型転職サイトの仕組みを出典を明記して検証</p>
 
         <p className="text-slate-700 leading-relaxed mb-6">
           Green（グリーン）は、株式会社アトラエが運営するIT/Web業界特化の転職サービスです。ここで最初に押さえておきたい最重要ポイントは、<span className="font-bold">Greenは転職エージェントではなく、企業と直接やり取りする「ダイレクトリクルーティング型の転職サイト」</span>だということです。担当アドバイザーがつくエージェントとは仕組みも使い方も大きく異なります。本記事では、この「エージェントとの違い」を軸に、Greenの特徴・口コミ傾向・30代40代の使い分け戦略を、出典を明示しながら解説します。
@@ -281,38 +243,6 @@ export default function GreenReview() {
               <div key={i} className="bg-petrol-soft rounded-lg p-5">
                 <h3 className="font-bold text-blue-800 mb-2">{i + 1}. {s.title}</h3>
                 <p className="text-sm text-blue-900 leading-relaxed">{s.body}</p>
-              </div>
-            ))}
-          </div>
-        </section>
-
-        {/* 良い評判 */}
-        <section id="good" className="mb-10 scroll-mt-20">
-          <h2 className="text-xl font-bold text-slate-800 mb-4">良い評判の傾向</h2>
-          <p className="text-sm text-slate-600 mb-4 leading-relaxed">
-            みん評等の口コミプラットフォームでは、主に次のような傾向の声が見られます（個別の体験談ではなく傾向の要約です）。
-          </p>
-          <div className="space-y-4">
-            {goodReviews.map((r, i) => (
-              <div key={i} className="border border-green-200 rounded-lg p-5">
-                <h3 className="font-bold text-green-700 mb-2 flex items-center gap-2"><span className="text-green-600">+</span>{r.point}</h3>
-                <p className="text-sm text-slate-600 leading-relaxed">{r.detail}</p>
-              </div>
-            ))}
-          </div>
-        </section>
-
-        {/* 悪い評判 */}
-        <section id="bad" className="mb-10 scroll-mt-20">
-          <h2 className="text-xl font-bold text-slate-800 mb-4">悪い評判の傾向</h2>
-          <p className="text-sm text-slate-600 mb-4 leading-relaxed">
-            一方で、axxis・HonNe等の口コミプラットフォームでは次のような不満の傾向も見られます。公平性のため、デメリットも具体的に確認しておくことをおすすめします。
-          </p>
-          <div className="space-y-4">
-            {badReviews.map((r, i) => (
-              <div key={i} className="border border-red-200 rounded-lg p-5">
-                <h3 className="font-bold text-red-700 mb-2 flex items-center gap-2"><span className="text-red-500">-</span>{r.point}</h3>
-                <p className="text-sm text-slate-600 leading-relaxed">{r.detail}</p>
               </div>
             ))}
           </div>
@@ -449,7 +379,7 @@ export default function GreenReview() {
         <section id="sources" className="mb-10 scroll-mt-20">
           <h2 className="text-xl font-bold text-slate-800 mb-4">評判・口コミの参照元</h2>
           <p className="text-sm text-slate-600 mb-4 leading-relaxed">
-            本記事の口コミ傾向は、Green自体のレビューではなく、第三者の口コミ・評判メディアに掲載された声を参照して傾向を要約したものです（原文・スコアの転載ではありません）。最新の内容は各リンク先でご確認ください。
+            Greenの口コミ・評判は、次の第三者の口コミ・評判メディアでご確認いただけます。当サイトでは各サイトの件数・点数を確認できていないため、口コミの要約は掲載していません（2026年12月9日時点）。最新の内容は各リンク先でご確認ください。
           </p>
           <ul className="space-y-2 text-sm text-slate-600 border border-slate-200 rounded-lg p-5 bg-slate-50">
             <li className="flex items-start gap-2">
