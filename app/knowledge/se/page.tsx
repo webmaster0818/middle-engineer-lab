@@ -18,6 +18,7 @@ export const metadata: Metadata = {
 const toc = [
   { id: "definition", label: "SEの定義（職業分類での位置づけ）" },
   { id: "tasks", label: "工程ごとの仕事内容" },
+  { id: "types", label: "SEの種類と仕事の違い" },
   { id: "wage", label: "SEに当たる職種の賃金と労働時間" },
   { id: "skill", label: "求められる知識（IPA試験の対象者像）" },
   { id: "career", label: "SEの経験を転職に活かすには" },
@@ -33,6 +34,10 @@ const faqs = [
   {
     q: "SEとプログラマーの違いは何ですか？",
     a: "厚生労働省編職業分類では、プログラマーはSEを含むソフトウェア開発技術者とは別の小分類（009-03）です。一般にSEは要件定義や設計を含めて担い、プログラマーは設計にもとづくプログラムの作成を中心に担いますが、職場によって分担は異なります。移行の進め方は「プログラマーからSEへの転職ガイド」をご覧ください。",
+  },
+  {
+    q: "SEにはどんな種類がありますか？",
+    a: "厚生労働省の職業情報提供サイト（job tag）では、システムエンジニア（受託開発）・（Webサービス開発）・（組込み、IoT）・（基盤システム）や、ソフトウェア開発（スマホアプリ）・（パッケージソフト）などに分けて紹介されています。ハローワークの求人統計（令和7年度・全国）では、有効求人倍率は組込み・IoTが4.26倍、受託開発などWEB・オープン系が2.54倍、基盤システムが2.24倍です（2026年12月10日確認）。",
   },
   {
     q: "SEの年収はどのくらいですか？",
@@ -71,7 +76,7 @@ export default function SePage() {
         <h1 className="text-2xl md:text-3xl font-bold text-slate-800 mb-4">
           SE（システムエンジニア）の仕事内容｜職業分類の定義・工程ごとの作業・賃金を公的資料で整理
         </h1>
-        <p className="text-slate-500 text-sm mb-6">最終更新: 2026年11月25日 | 公的資料の確認日: 2026年11月25日</p>
+        <p className="text-slate-500 text-sm mb-6">最終更新: 2026年12月10日 | 公的資料の確認日: 2026年11月25日（job tag は2026年12月10日）</p>
 
         <section className="max-w-3xl mx-auto px-4 pt-2 pb-4">
           <div className="bg-petrol-soft border-l-4 border-petrol-deep rounded-r-xl p-6">
@@ -82,6 +87,7 @@ export default function SePage() {
             <ul className="text-sm leading-7 text-slate-700 space-y-1.5">
               <li>・職業分類上は、ソフトウェア開発技術者（WEB・オープン系／組込・制御系）やITシステム設計技術者の例示に「システムエンジニア」が含まれます</li>
               <li>・IPAの調査では、新規開発の工数のうち製作工程が中央値で32.6％、要件定義は約9％です</li>
+              <li>・厚生労働省 job tag では、受託開発・Webサービス開発・組込み・基盤システムなど、作るものによってSEの職業が分けて紹介されています</li>
               <li>・賃金構造基本統計調査では、システムコンサルタント・設計者の年収目安が約889万円、ソフトウェア作成者が約578万円です（当サイト算出）</li>
             </ul>
           </div>
@@ -93,7 +99,7 @@ export default function SePage() {
 
         <DataNote
           surveyedAt="2026年11月25日"
-          sources={["厚生労働省編職業分類（2022年 第5回改定・JILPT）", "総務省「日本標準職業分類（平成21年12月告示）」", "IPA「ソフトウェア開発データ白書2018-2019」", "厚生労働省「令和7年賃金構造基本統計調査」", "IPA「応用情報技術者試験」試験区分"]}
+          sources={["厚生労働省編職業分類（2022年 第5回改定・JILPT）", "総務省「日本標準職業分類（平成21年12月告示）」", "IPA「ソフトウェア開発データ白書2018-2019」", "厚生労働省「令和7年賃金構造基本統計調査」", "IPA「応用情報技術者試験」試験区分", "厚生労働省 職業情報提供サイト（job tag）・ハローワーク求人統計（2026年12月10日確認）"]}
         />
 
         <nav className="bg-slate-50 border border-slate-200 rounded-xl p-5 mb-10">
@@ -161,6 +167,38 @@ export default function SePage() {
           <p className="text-xs text-slate-500 mt-2">出典：IPA「ソフトウェア開発データ白書2018-2019」図表7-1-16（基本設計〜総合テストの5工程・N=304）、図表7-1-18（要件定義を含む6工程・N=177）。中央値は工程ごとに求めた値のため、合計は100％になりません。</p>
           <p className="text-slate-600 leading-relaxed mt-4">
             白書は「新規開発では他の工程と比べて製作工程の工数の比率が高く、30％を超えている」としています。一方で、設計（基本設計・詳細設計）とテスト（結合・総合）をあわせると製作を上回り、SEの仕事はプログラムを書くことよりも、決めること・確かめることの比重が大きいことが分かります。要件定義と設計を中心とした仕事は<Link href="/knowledge/upstream/" className="text-blue-600 hover:underline">上流工程とは</Link>で詳しくご説明しています。
+          </p>
+        </section>
+
+        <section id="types" className="mb-12 scroll-mt-20">
+          <h2 className="text-xl font-bold text-slate-800 mb-4">SEの種類と仕事の違い（厚生労働省 job tag の職業区分）</h2>
+          <p className="text-slate-600 leading-relaxed mb-4">
+            同じ「SE」でも、何を作るかによって仕事の進め方が異なります。厚生労働省の職業情報提供サイト（job tag）では、SEに当たる職業が次のように分けて紹介されています。仕事の説明は各ページの要旨で、求人の数値はハローワークの求人統計（令和7年度・全国）です。
+          </p>
+          <div className="overflow-x-auto">
+            <table className="w-full text-sm border border-slate-200">
+              <thead className="bg-slate-50">
+                <tr>
+                  <th className="border border-slate-200 px-3 py-2 text-left">job tag の職業名</th>
+                  <th className="border border-slate-200 px-3 py-2 text-left">主な仕事（要旨）</th>
+                  <th className="border border-slate-200 px-3 py-2 text-right">有効求人倍率</th>
+                  <th className="border border-slate-200 px-3 py-2 text-right">求人賃金（月額）</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td className="border border-slate-200 px-3 py-2">システムエンジニア（受託開発）</td><td className="border border-slate-200 px-3 py-2">顧客から情報システムの開発を受託し、既存のパッケージと独自に作るソフトウェアを組み合わせて設計・開発します。近年はクラウド上に構築する仕事が大半とされています</td><td className="border border-slate-200 px-3 py-2 text-right" rowSpan={4}>2.54倍</td><td className="border border-slate-200 px-3 py-2 text-right" rowSpan={4}>36.4万円</td></tr>
+                <tr><td className="border border-slate-200 px-3 py-2">システムエンジニア（Webサービス開発）</td><td className="border border-slate-200 px-3 py-2">Webサービスをチームで企画し、要件定義から画面・機能・データベース・外部連携（API）の設計、開発、改善までを担います</td></tr>
+                <tr><td className="border border-slate-200 px-3 py-2">ソフトウェア開発（スマホアプリ）</td><td className="border border-slate-200 px-3 py-2">スマートフォン向けのネイティブアプリ・Webアプリを、企画・要件定義から開発まで行います</td></tr>
+                <tr><td className="border border-slate-200 px-3 py-2">ソフトウェア開発（パッケージソフト）</td><td className="border border-slate-200 px-3 py-2">既製品として販売するソフトウェアの企画・設計・開発・アップデートを行います</td></tr>
+                <tr><td className="border border-slate-200 px-3 py-2">システムエンジニア（組込み、IoT）</td><td className="border border-slate-200 px-3 py-2">製品や装置に組み込まれた小型コンピュータ（マイコン）のソフトウェアや、IoTとしてサーバーと連携するシステム全体を設計・開発します</td><td className="border border-slate-200 px-3 py-2 text-right">4.26倍</td><td className="border border-slate-200 px-3 py-2 text-right">35.6万円</td></tr>
+                <tr><td className="border border-slate-200 px-3 py-2">システムエンジニア（基盤システム）</td><td className="border border-slate-200 px-3 py-2">サーバー・ストレージ・ネットワークなどのITインフラを設計・構築します。クラウド上に構築する場合はハードウェアに触れずに行います。別名に「社内システムエンジニア（主にシステムの設計に従事するもの）」が含まれます</td><td className="border border-slate-200 px-3 py-2 text-right">2.24倍</td><td className="border border-slate-200 px-3 py-2 text-right">35.3万円</td></tr>
+                <tr className="bg-slate-50"><td className="border border-slate-200 px-3 py-2">（参考）プログラマー</td><td className="border border-slate-200 px-3 py-2">SEが作成した詳細設計にもとづいてプログラムを作成し、単体テストやデバッグを行います</td><td className="border border-slate-200 px-3 py-2 text-right">0.98倍</td><td className="border border-slate-200 px-3 py-2 text-right">33.9万円</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-slate-500 mt-2">出典：厚生労働省 職業情報提供サイト（job tag）各職業ページの「どんな仕事？」「ハローワーク求人統計データ」（令和7年度・全国、2026年12月10日確認）。求人の数値は職業分類ごとの値のため、ソフトウェア開発技術者（WEB・オープン系）に属する上の4職業は同じ値です。</p>
+          <p className="text-slate-600 leading-relaxed mt-4">
+            ハローワークの求人では、組込み・IoTのSEの有効求人倍率が4.26倍と最も高く、プログラマー（0.98倍）の約4.3倍です（当サイト算出）。ただし、ハローワークの求人は民間の転職サイトの求人とは母集団が異なるため、転職市場全体の倍率を示すものではありません。目安としてご覧ください。
           </p>
         </section>
 
@@ -232,6 +270,7 @@ export default function SePage() {
             <li>IPA「ソフトウェア開発データ白書2018-2019」：https://www.ipa.go.jp/archive/publish/wp-sd/sd2018.html</li>
             <li>厚生労働省「令和7年賃金構造基本統計調査」（職種）第1表：https://www.e-stat.go.jp/stat-search/files?stat_infid=000040421116</li>
             <li>IPA「応用情報技術者試験」：https://www.ipa.go.jp/shiken/kubun/ap.html</li>
+            <li>厚生労働省 職業情報提供サイト（job tag）システムエンジニア（受託開発）：https://shigoto.mhlw.go.jp/User/Occupation/Detail/312（Webサービス開発 /314・組込み、IoT /315・パッケージソフト /316・スマホアプリ /317・基盤システム /318・プログラマー /313、確認日：2026年12月10日）</li>
           </ul>
         </section>
 
