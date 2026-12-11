@@ -8,19 +8,17 @@ export const metadata: Metadata = {
   alternates: { canonical: "/review/recruit-it/" },
   title: "リクルートエージェントITの評判・口コミ｜30代40代エンジニアレビュー",
   description:
-    "リクルートエージェントITの評判を30代・40代エンジニア目線で解説します。全職種で公開求人約82万件（公式）という求人数の多さと、対応が事務的・サポート期間が短いといったデメリットを口コミ傾向と実データで検証します。",
+    "リクルートエージェントITの評判を30代・40代エンジニア目線で解説します。全職種で公開求人約82万件（公式）という求人数の多さと、使う際の注意点を公式の公開データで整理します。",
 };
 
 const PAGE_TITLE = "リクルートエージェントITの評判・口コミ｜30代40代エンジニアレビュー";
 const PAGE_DESC =
-  "リクルートエージェントITの評判を30代・40代エンジニア目線で解説します。全職種で公開求人約82万件（公式）という求人数の多さと、対応が事務的・サポート期間が短いといったデメリットを口コミ傾向と実データで検証します。";
+  "リクルートエージェントITの評判を30代・40代エンジニア目線で解説します。全職種で公開求人約82万件（公式）という求人数の多さと、使う際の注意点を公式の公開データで整理します。";
 
 const toc = [
   { id: "summary", label: "リクルートエージェントITはこのような方向け" },
   { id: "basic", label: "基本データ表（2026年6月時点）" },
   { id: "strengths", label: "特徴・強み" },
-  { id: "good", label: "良い評判の傾向" },
-  { id: "bad", label: "悪い評判の傾向" },
   { id: "countermeasure", label: "デメリットへの対処法" },
   { id: "midcareer", label: "30代・40代エンジニアの活用戦略" },
   { id: "checklist", label: "向いている人／向いていない人" },
@@ -38,20 +36,8 @@ const basicData: [string, string][] = [
   ["対応エリア", "全国（47都道府県）"],
   ["得意領域", "国内最大級の求人数／大手〜スタートアップまで網羅"],
   ["年収アップ実績", "統一された公式アップ率は未確認（断定せず）"],
-  ["サポート期間", "原則3か月程度（口コミによる）"],
+  ["サポート期間", "公式トップ・ご利用ガイドに期間の記載なし（2026年12月11日確認）"],
   ["料金", "求職者は完全無料"],
-];
-
-const goodPoints = [
-  "求人数が多く選択肢が広いという声",
-  "非公開求人が充実しているという声",
-  "書類添削・面接対策が丁寧で実用的だったという声",
-];
-
-const badPoints = [
-  "対応が事務的に感じられる場合があるという声",
-  "連絡頻度が高いと感じる声",
-  "サポート期間が3か月程度と短く感じるという声",
 ];
 
 const suitedFor = [
@@ -63,7 +49,6 @@ const suitedFor = [
 
 const notSuitedFor = [
   "じっくり時間をかけて伴走サポートを受けたい人",
-  "事務的な対応が苦手で、密な関係性を重視する人",
   "年収1,000万超のハイクラス専任支援を最優先したい人",
   "Web系スタートアップ特化の濃い情報だけが欲しい人",
 ];
@@ -83,7 +68,7 @@ const steps = [
   },
   {
     title: "4. 書類添削・面接対策・選考",
-    body: "豊富な選考データを踏まえた書類添削・面接対策を受けられます。サポート期間が限られるため、対策は早めに依頼してください。",
+    body: "豊富な選考データを踏まえた書類添削・面接対策を受けられます。対策は早めに依頼すると、選考に余裕を持てます。",
   },
   {
     title: "5. 内定・条件交渉・入社",
@@ -122,16 +107,8 @@ const faqs = [
     a: "はい。求人数が非常に多いため、40代でもPM・PL経験や特定業界の知見があれば紹介につながりやすい傾向があります。ハイクラス帯を厚く狙う場合はビズリーチとの併用も有効です。",
   },
   {
-    q: "サポート期間が短いと聞きましたが本当ですか？",
-    a: "口コミプラットフォームでは「サポート期間が3か月程度で短い」という声が見られます。期間内に集中して動けるよう、初回面談で活動スケジュールを共有し、書類添削・面接対策を早めに依頼するのがおすすめです。",
-  },
-  {
-    q: "対応が事務的という評判は本当ですか？",
-    a: "利用者数が多いぶん、対応が事務的に感じられる場合があるという声があります。担当との相性が合わない場合は、担当変更を申し出ることが可能です。",
-  },
-  {
-    q: "連絡がしつこい・多いと感じたときは？",
-    a: "連絡頻度が高いという声があります。希望する連絡手段（メール中心など）と頻度を初回に伝えておくと、過度な連絡を抑えられます。",
+    q: "サポート期間に決まりはありますか？",
+    a: "公式トップとご利用ガイドでは、サポート期間の記載を確認できませんでした（2026年12月11日確認）。期間を気にする場合は、初回面談で担当者に確かめてください。",
   },
   {
     q: "他のエージェントと併用できますか？",
@@ -174,13 +151,13 @@ export default function RecruitItReview() {
         <h1 className="text-2xl md:text-3xl font-bold text-slate-800 mb-4">
           リクルートエージェントITの評判・口コミ【30代・40代エンジニア向けレビュー】
         </h1>
-        <p className="text-slate-500 text-sm mb-2">最終更新: 2026年11月 | 国内最大級の求人数をエンジニア視点で実データ検証</p>
+        <p className="text-slate-500 text-sm mb-2">最終更新: 2026年12月11日 | 国内最大級の求人数をエンジニア視点で実データ検証</p>
         <p className="text-slate-600 text-sm leading-relaxed mb-4">
-          リクルートエージェントITは、株式会社リクルートが運営する総合型転職エージェントのIT領域支援です。本記事では「求人数の多さ」という評判の実態と、30代・40代のミドルエンジニアが使う場合の戦略を、口コミの傾向と公開データから整理します。
+          リクルートエージェントITは、株式会社リクルートが運営する総合型転職エージェントのIT領域支援です。本記事では「求人数の多さ」という評判の実態と、30代・40代のミドルエンジニアが使う場合の戦略を、公開データから整理します。
         </p>
         <DataNote
           surveyedAt="2026年11月"
-          sources={["リクルートエージェント公式トップ（求人数・2026年11月19日確認）", "Qiita Job Change等の口コミメディア集計"]}
+          sources={["リクルートエージェント公式トップ（求人数・2026年11月19日確認）"]}
         />
 
         {/* 要点 */}
@@ -194,7 +171,6 @@ export default function RecruitItReview() {
             <ul className="text-sm text-blue-900 space-y-1">
               <li>・全職種で公開求人約82万件・非公開求人約24万件（公式・2026年9月29日時点）と母数の大きさが最大の強みです</li>
               <li>・非IT企業のDX・社内SEなど、IT特化エージェントでは出会いにくい求人にもアクセスできます</li>
-              <li>・一方で対応が事務的に感じる声や、サポート期間が約3か月と短いという声もあります</li>
             </ul>
           </div>
         </section>
@@ -246,7 +222,7 @@ export default function RecruitItReview() {
             <div className="bg-petrol-soft rounded-lg p-5">
               <h3 className="font-bold text-blue-800 mb-2">2. 非公開求人が豊富</h3>
               <p className="text-sm text-petrol-deep leading-relaxed">
-                公式トップで約24万件の非公開求人があると案内されており、一般には出回らない好条件のポジションにアクセスできる可能性があります。口コミでも「非公開求人が充実している」という声が見られます。
+                公式トップで約24万件の非公開求人があると案内されており、一般には出回らない好条件のポジションにアクセスできる可能性があります。
               </p>
             </div>
             <div className="bg-petrol-soft rounded-lg p-5">
@@ -258,42 +234,10 @@ export default function RecruitItReview() {
             <div className="bg-petrol-soft rounded-lg p-5">
               <h3 className="font-bold text-blue-800 mb-2">4. 書類添削・面接対策が丁寧</h3>
               <p className="text-sm text-petrol-deep leading-relaxed">
-                長年蓄積された選考データを背景に、書類添削や面接対策が実用的だと評価される傾向があります。豊富な企業データを踏まえた対策を受けられる点は、選考通過率を高める助けになります。
+                長年蓄積された選考データを背景に、書類添削や面接対策の支援を受けられます。
               </p>
             </div>
           </div>
-        </section>
-
-        {/* 良い評判 */}
-        <section id="good" className="mb-10 scroll-mt-20">
-          <h2 className="text-xl font-bold text-slate-800 mb-4">良い評判の傾向</h2>
-          <p className="text-sm text-slate-600 mb-4 leading-relaxed">
-            Qiita Job Change等の口コミプラットフォームでは、次のような評価の声が見られます（個別の口コミ原文ではなく傾向の要約です）。
-          </p>
-          <ul className="space-y-2">
-            {goodPoints.map((p, i) => (
-              <li key={i} className="flex items-start gap-2 text-sm text-slate-700 border border-green-200 rounded-lg px-4 py-3">
-                <span className="text-green-600 shrink-0 font-bold">良</span>
-                {p}
-              </li>
-            ))}
-          </ul>
-        </section>
-
-        {/* 悪い評判 */}
-        <section id="bad" className="mb-10 scroll-mt-20">
-          <h2 className="text-xl font-bold text-slate-800 mb-4">悪い評判の傾向</h2>
-          <p className="text-sm text-slate-600 mb-4 leading-relaxed">
-            一方で、口コミメディアでは以下のような注意点も指摘されています。公平性のため、デメリットも具体的に整理します。
-          </p>
-          <ul className="space-y-2">
-            {badPoints.map((p, i) => (
-              <li key={i} className="flex items-start gap-2 text-sm text-slate-700 border border-red-200 rounded-lg px-4 py-3">
-                <span className="text-red-500 shrink-0 font-bold">注</span>
-                {p}
-              </li>
-            ))}
-          </ul>
         </section>
 
         {/* 対処法 */}
@@ -301,15 +245,15 @@ export default function RecruitItReview() {
           <h2 className="text-xl font-bold text-slate-800 mb-4">デメリットへの対処法</h2>
           <div className="space-y-4">
             <div className="border border-slate-200 rounded-lg p-5">
-              <h3 className="font-bold text-slate-800 mb-2">対応が事務的 → 担当変更も選択肢に</h3>
+              <h3 className="font-bold text-slate-800 mb-2">担当者と合わない → 担当変更も選択肢に</h3>
               <p className="text-sm text-slate-600 leading-relaxed">
-                対応が事務的に感じる場合は、遠慮なく担当変更を申し出てください。利用者数が多い大手だからこそ担当の幅も広く、相性の良いアドバイザーに当たる確率を上げられます。
+                担当者との相性が合わないと感じる場合は、担当変更を申し出ることも選択肢です。
               </p>
             </div>
             <div className="border border-slate-200 rounded-lg p-5">
-              <h3 className="font-bold text-slate-800 mb-2">サポート期間が短い → 初動を早く設計する</h3>
+              <h3 className="font-bold text-slate-800 mb-2">選考対策は早めに → 初動を早く設計する</h3>
               <p className="text-sm text-slate-600 leading-relaxed">
-                サポート期間が約3か月とされるため、登録直後に活動スケジュールを共有し、書類添削・面接対策を早めに依頼することが重要です。
+                登録直後に活動スケジュールを共有し、書類添削・面接対策を早めに依頼することが重要です。
                 <Link href="/knowledge/timeline/" className="text-petrol hover:underline">転職スケジュールの組み方</Link>
                 も参考にしてください。
               </p>
@@ -410,7 +354,7 @@ export default function RecruitItReview() {
         <section id="sources" className="mb-10 scroll-mt-20">
           <h2 className="text-xl font-bold text-slate-800 mb-4">評判・口コミの参照元</h2>
           <p className="text-sm text-slate-600 mb-4 leading-relaxed">
-            本記事の「良い評判・悪い評判の傾向」は、以下の口コミ・評判メディアの公開情報を参照し、傾向として要約したものです（原文・スコアの転載は行っていません）。最終確認日：2026年7月17日。
+            リクルートエージェントITの口コミ・評判は、次の第三者の口コミ・評判メディアでご確認いただけます。当サイトでは各サイトの件数・点数を確認できていないため、口コミの要約は掲載していません。
           </p>
           <ul className="space-y-2 text-sm">
             <li className="border border-slate-200 rounded-lg px-4 py-3">
