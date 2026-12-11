@@ -69,7 +69,7 @@ const faqs = [
   },
   {
     q: "横浜・神奈川のITエンジニアの年収はどのくらいですか？",
-    a: "エリア単位の確定した平均値の断定は避けます。参考として、レバテックが公表する正社員SEの年代別平均年収は20代約378万円・30代約499万円・40代約618万円・50代約685万円（2025年・全国ベース）です。東京企業にリモート勤務する場合は東京水準の提示を受けられる可能性もあり、最終的な額はスキル・ポジションで変わります。",
+    a: "厚生労働省「令和7年賃金構造基本統計調査」の都道府県別・職種別の表から当サイトが算出した年収の目安は、神奈川のソフトウェア作成者が約600万円（平均38.5歳・全国約579万円）、システムコンサルタント・設計者が約981万円（平均41.4歳・全国約889万円）です。あくまで平均値で、最終的な額はスキル・ポジション・企業規模で変わります。年代別では、レバテックが公表する正社員SEの平均年収が20代約378万円・30代約499万円・40代約618万円・50代約685万円（2025年・全国ベース）です。",
   },
   {
     q: "横浜在住で東京の企業にリモート勤務できますか？",
@@ -134,10 +134,10 @@ export default function YokohamaAreaPage() {
 
       <article className="max-w-4xl mx-auto px-4 py-10">
         <h1 className="text-2xl md:text-3xl font-bold text-slate-800 mb-4">
-          横浜・神奈川のIT転職事情【2026年】エリア特徴と年収
+          横浜・神奈川のITエンジニア転職事情【2026年】エリア特徴と年収
         </h1>
         <p className="text-slate-500 text-sm mb-6">
-          最終更新: 2026年6月 | 横浜・神奈川エリアのITエンジニア転職ガイド
+          最終更新: 2026年12月 | 横浜・神奈川エリアのITエンジニア転職ガイド
         </p>
 
         <section className="mb-8">
@@ -147,8 +147,9 @@ export default function YokohamaAreaPage() {
         </section>
 
         <DataNote
-          surveyedAt="2026年6月"
+          surveyedAt="2026年12月"
           sources={[
+            "厚生労働省「令和7年賃金構造基本統計調査」都道府県別第3表（職種（特掲）・産業計・男女計）",
             "レバテック公表の年代別平均年収（2025年）",
             "経済産業省「IT人材需給に関する調査」（2019年公表の試算）",
             "各社公式サイト・会社概要",
@@ -161,6 +162,8 @@ export default function YokohamaAreaPage() {
               横浜・神奈川のIT転職市場の特徴
             </h2>
             <ul className="space-y-2 text-sm text-blue-900 leading-relaxed">
+              <li>・<strong>ITエンジニアの就業者数は東京に次ぐ全国2位です</strong>。令和7年賃金構造基本統計調査では、神奈川で働くシステムコンサルタント・設計者、ソフトウェア作成者、その他の情報処理・通信技術者は合計約10.6万人（推計）で、大阪（約9.8万人）・愛知（約6.3万人）を上回ります。</li>
+              <li>・<strong>年収の目安は全国平均と同等かやや上です</strong>。ソフトウェア作成者は約600万円（全国約579万円）、システムコンサルタント・設計者は約981万円（全国約889万円）です（当サイト算出・<a href="#salary" className="underline">詳細</a>）。</li>
               <li>・<strong>東京通勤圏と県内拠点の両方を選べます</strong>。みなとみらいなど横浜内のIT拠点と、東京企業へのリモート／通勤を組み合わせて選べます。</li>
               <li>・<strong>製造×ITの領域に強みがあります</strong>。自動車・電機など製造業の拠点が多く、組込み・制御・データ活用の求人を探しやすくなります。</li>
               <li>・<strong>職住近接とQOLを重視する層に向きます</strong>。都心の通勤ラッシュを避けつつ、首都圏の求人にアクセスできます。</li>
@@ -263,7 +266,39 @@ export default function YokohamaAreaPage() {
         <section id="salary" className="mb-10 scroll-mt-20">
           <h2 className="text-xl font-bold text-slate-800 mb-4">年収の考え方（年代別データ）</h2>
           <p className="text-slate-600 leading-relaxed mb-4">
-            「神奈川のITエンジニアの平均年収は◯◯万円」という断定は行いません。エリア単位の確定統計が乏しく、職種・スキル・企業規模で大きく振れるためです。年代別の参考データを起点に自分の現在地を把握してください。
+            厚生労働省の賃金構造基本統計調査には、都道府県別・職種別の賃金の表があります。当サイトでは令和7年調査の都道府県別第3表（一般労働者・産業計・男女計）から、IT関連の3職種について神奈川・東京・全国の値を抜き出し、年収の目安を算出しました。
+          </p>
+          <div className="overflow-x-auto mb-2">
+            <table className="w-full text-sm border-collapse min-w-[640px]">
+              <thead>
+                <tr className="bg-slate-100">
+                  <th className="text-left px-3 py-3 border border-slate-200 font-medium">職種</th>
+                  <th className="text-left px-3 py-3 border border-slate-200 font-medium">地域</th>
+                  <th className="text-left px-3 py-3 border border-slate-200 font-medium">平均年齢</th>
+                  <th className="text-left px-3 py-3 border border-slate-200 font-medium">月給（きまって支給する現金給与額）</th>
+                  <th className="text-left px-3 py-3 border border-slate-200 font-medium">年間賞与等</th>
+                  <th className="text-left px-3 py-3 border border-slate-200 font-medium">年収の目安</th>
+                  <th className="text-left px-3 py-3 border border-slate-200 font-medium">労働者数（推計）</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr className="bg-blue-50"><td className="px-3 py-2 border border-slate-200" rowSpan={3}>ソフトウェア作成者</td><td className="px-3 py-2 border border-slate-200 font-bold">神奈川</td><td className="px-3 py-2 border border-slate-200">38.5歳</td><td className="px-3 py-2 border border-slate-200">40.35万円</td><td className="px-3 py-2 border border-slate-200">116.01万円</td><td className="px-3 py-2 border border-slate-200 font-bold text-petrol">約600万円</td><td className="px-3 py-2 border border-slate-200">約5.6万人</td></tr>
+                <tr><td className="px-3 py-2 border border-slate-200">東京</td><td className="px-3 py-2 border border-slate-200">36.1歳</td><td className="px-3 py-2 border border-slate-200">40.22万円</td><td className="px-3 py-2 border border-slate-200">109.79万円</td><td className="px-3 py-2 border border-slate-200">約592万円</td><td className="px-3 py-2 border border-slate-200">約48.6万人</td></tr>
+                <tr><td className="px-3 py-2 border border-slate-200">全国</td><td className="px-3 py-2 border border-slate-200">37.1歳</td><td className="px-3 py-2 border border-slate-200">39.08万円</td><td className="px-3 py-2 border border-slate-200">109.51万円</td><td className="px-3 py-2 border border-slate-200">約579万円</td><td className="px-3 py-2 border border-slate-200">約81.8万人</td></tr>
+                <tr className="bg-blue-50"><td className="px-3 py-2 border border-slate-200" rowSpan={3}>システムコンサルタント・設計者</td><td className="px-3 py-2 border border-slate-200 font-bold">神奈川</td><td className="px-3 py-2 border border-slate-200">41.4歳</td><td className="px-3 py-2 border border-slate-200">57.37万円</td><td className="px-3 py-2 border border-slate-200">292.78万円</td><td className="px-3 py-2 border border-slate-200 font-bold text-petrol">約981万円</td><td className="px-3 py-2 border border-slate-200">約3.1万人</td></tr>
+                <tr><td className="px-3 py-2 border border-slate-200">東京</td><td className="px-3 py-2 border border-slate-200">35.7歳</td><td className="px-3 py-2 border border-slate-200">58.31万円</td><td className="px-3 py-2 border border-slate-200">253.09万円</td><td className="px-3 py-2 border border-slate-200">約953万円</td><td className="px-3 py-2 border border-slate-200">約9.4万人</td></tr>
+                <tr><td className="px-3 py-2 border border-slate-200">全国</td><td className="px-3 py-2 border border-slate-200">38.3歳</td><td className="px-3 py-2 border border-slate-200">54.21万円</td><td className="px-3 py-2 border border-slate-200">238.52万円</td><td className="px-3 py-2 border border-slate-200">約889万円</td><td className="px-3 py-2 border border-slate-200">約17.4万人</td></tr>
+                <tr className="bg-blue-50"><td className="px-3 py-2 border border-slate-200" rowSpan={3}>その他の情報処理・通信技術者</td><td className="px-3 py-2 border border-slate-200 font-bold">神奈川</td><td className="px-3 py-2 border border-slate-200">41.8歳</td><td className="px-3 py-2 border border-slate-200">41.34万円</td><td className="px-3 py-2 border border-slate-200">109.80万円</td><td className="px-3 py-2 border border-slate-200 font-bold text-petrol">約606万円</td><td className="px-3 py-2 border border-slate-200">約1.9万人</td></tr>
+                <tr><td className="px-3 py-2 border border-slate-200">東京</td><td className="px-3 py-2 border border-slate-200">42.7歳</td><td className="px-3 py-2 border border-slate-200">45.92万円</td><td className="px-3 py-2 border border-slate-200">102.91万円</td><td className="px-3 py-2 border border-slate-200">約654万円</td><td className="px-3 py-2 border border-slate-200">約8.9万人</td></tr>
+                <tr><td className="px-3 py-2 border border-slate-200">全国</td><td className="px-3 py-2 border border-slate-200">42.2歳</td><td className="px-3 py-2 border border-slate-200">41.58万円</td><td className="px-3 py-2 border border-slate-200">110.80万円</td><td className="px-3 py-2 border border-slate-200">約610万円</td><td className="px-3 py-2 border border-slate-200">約21.5万人</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-slate-500 mb-4">
+            出典: 厚生労働省「令和7年賃金構造基本統計調査」都道府県別第3表 都道府県、職種（特掲）、性別きまって支給する現金給与額、所定内給与額及び年間賞与その他特別給与額（産業計）（e-Stat 統計表ID 000040421195・000040421196、2026年12月11日取得）。年収の目安は「きまって支給する現金給与額×12＋年間賞与その他特別給与額」で当サイトが算出しました。きまって支給する現金給与額には残業代などの超過労働給与を含みます。労働者数は調査結果からの推計値（十人単位）で、神奈川に所在する事業所で働く人の数です。
+          </p>
+          <p className="text-slate-600 leading-relaxed mb-4">
+            3職種の合計は神奈川が約10.6万人で、東京（約66.9万人）に次いで全国2位です（大阪約9.8万人、愛知約6.3万人。全国約120.7万人のうち約8.7%）。ソフトウェア作成者の年収の目安は神奈川と東京でほぼ同じ水準で、システムコンサルタント・設計者は神奈川の方が平均年齢が高く、賞与も多くなっています。ただし、これは平均値です。職種・スキル・企業規模で個人差が大きいため、自分の現在地の把握には次の年代別データもあわせてご覧ください。
           </p>
           <div className="overflow-x-auto">
             <table className="w-full text-sm border-collapse min-w-[480px]">
