@@ -6,14 +6,14 @@ import DataNote from "@/components/DataNote";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/knowledge/inexperienced-30s/" },
-  title: "30代未経験からのIT転職【現実的な入り口と学習ロードマップ】",
+  title: "30代未経験からのIT転職【30代前半・後半の年収データと現実的な入り口・学習ロードマップ】",
   description:
-    "30代未経験からのIT転職を現実目線で解説します。テスター・サポート・SESなど現実的な入り口、6か月学習ロードマップ、paizaスキルチェックの活用、年収の現実と注意点を実践的にまとめました。",
+    "30代未経験からのIT転職を解説します。令和7年賃金構造基本統計調査から算出した30〜34歳・35〜39歳のIT職種の年収目安（企業規模別）、テスター・SESなど現実的な入り口、6か月の学習ロードマップをまとめました。",
 };
 
-const TITLE = "30代未経験からのIT転職【現実的な入り口と学習ロードマップ】";
+const TITLE = "30代未経験からのIT転職【30代前半・後半の年収データと現実的な入り口・学習ロードマップ】";
 const DESC =
-  "30代未経験からのIT転職を現実目線で解説します。テスター・サポート・SESなど現実的な入り口、6か月学習ロードマップ、paizaスキルチェックの活用、年収の現実と注意点を実践的にまとめました。";
+  "30代未経験からのIT転職を解説します。令和7年賃金構造基本統計調査から算出した30〜34歳・35〜39歳のIT職種の年収目安（企業規模別）、テスター・SESなど現実的な入り口、6か月の学習ロードマップをまとめました。";
 
 const toc = [
   { id: "conclusion", label: "30代未経験の現実的な進め方" },
@@ -23,6 +23,7 @@ const toc = [
   { id: "paiza", label: "paizaスキルチェックの活用" },
   { id: "portfolio", label: "ポートフォリオの最低ライン" },
   { id: "salary", label: "年収の現実と『投資期間』の考え方" },
+  { id: "age-data", label: "30代前半・後半のIT職種の年収目安（公的統計）" },
   { id: "mistakes", label: "避けるべき3つの失敗" },
   { id: "mid", label: "30代前半と後半で戦略は変わる" },
   { id: "faq", label: "よくある質問" },
@@ -57,6 +58,14 @@ const faqs = [
     q: "SES企業への入社は選択肢になりますか？",
     a: "最初の足場としては有効な選択肢です。SESは未経験採用枠が多く、実務経験を積む場として機能します。ただし配属案件によって経験の質に差が出る（いわゆる案件ガチャ）ため、1〜2年で実務経験を作ったら、自社開発や希望領域への転職を計画的に検討することをおすすめします。",
   },
+  {
+    q: "35歳から未経験でエンジニアに転職するのは遅いですか？",
+    a: "不可能ではありませんが、30代前半より選択肢は狭まる傾向があります。令和7年賃金構造基本統計調査では、ソフトウェア作成者として働く35〜39歳は約9.2万人、年収目安は約636万円（当サイト算出）で、35歳以降もこの職種で働く人は多くいます。ただし、これは経験者を含む在職者の平均です。35歳以降の未経験転職では、前職の業務知識とITを組み合わせられる社内SE・DX推進・業界特化の職種を軸に検討することをおすすめします。",
+  },
+  {
+    q: "SIerの経験があり、30代でITコンサルタントを目指す場合も同じ進め方ですか？",
+    a: "異なります。SIerで設計や顧客折衝の経験がある方は未経験者ではなく、経験者としての転職になります。賃金構造基本統計調査の「システムコンサルタント・設計者」は30〜34歳の年収目安が約866万円（当サイト算出）で、ソフトウェア作成者より高い水準です。本記事の学習ロードマップよりも、これまでの上流工程の実績を職務経歴書で示すことが重要です。",
+  },
 ];
 
 export default function Inexperienced30sPage() {
@@ -87,7 +96,7 @@ export default function Inexperienced30sPage() {
 
       <article className="max-w-4xl mx-auto px-4 py-10">
         <h1 className="text-2xl md:text-3xl font-bold text-slate-800 mb-4">{TITLE}</h1>
-        <p className="text-slate-500 text-sm mb-4">最終更新: 2026年6月 | 30代未経験からのIT転職ロードマップ</p>
+        <p className="text-slate-500 text-sm mb-4">最終更新: 2026年12月 | 30代未経験からのIT転職ロードマップ</p>
 
         <p className="text-slate-600 leading-relaxed mb-2">
           「30代・未経験からITエンジニアは無理なのでは」と不安に思う方は多いですが、可能です。ただし大切なのは、『いきなり自社開発を狙う』のではなく、テスター・サポート・SESといった現実的な入り口から実務経験を作ることです。本記事では、入り口の選び方・6か月の学習ロードマップ・paizaスキルチェックの活用まで、30代に最適化した道筋を解説します。
@@ -98,6 +107,7 @@ export default function Inexperienced30sPage() {
           sources={[
             "経済産業省「IT人材需給に関する調査」（2019年公表）",
             "厚生労働省 job tag",
+            "厚生労働省「令和7年賃金構造基本統計調査」職種（小分類）第5表（e-Stat 000040421120・2026年12月12日取得）",
             "paiza転職（2026年時点・二次情報）",
           ]}
         />
@@ -107,7 +117,7 @@ export default function Inexperienced30sPage() {
           <div className="bg-petrol-soft border-l-4 border-petrol-deep rounded-r-xl p-6">
             <h2 className="text-lg font-bold text-slate-900 mb-2">【直答】30代未経験からITエンジニアに転職できる？</h2>
             <p className="text-sm leading-7 text-slate-700 mb-3"><strong>可能です。現実的な入り口で実務経験を作り、2ステップでキャリアアップするのが成功率の高い代表的な方法です。</strong></p>
-            <ul className="text-sm leading-7 text-slate-700 space-y-1.5"><li>・入り口はテスター（QA）／サポート／SESが現実的です（未経験枠が多い）</li><li>・学習は「1言語をポートフォリオまで」＋paizaスキルチェックで実力を可視化します</li><li>・最初の1〜2年は「投資期間」と割り切り、年収より実務経験を優先します</li></ul>
+            <ul className="text-sm leading-7 text-slate-700 space-y-1.5"><li>・入り口はテスター（QA）／サポート／SESが現実的です（未経験枠が多い）</li><li>・学習は「1言語をポートフォリオまで」＋paizaスキルチェックで実力を可視化します</li><li>・最初の1〜2年は「投資期間」と割り切り、年収より実務経験を優先します</li><li>・ソフトウェア作成者の年収目安は30〜34歳で約560万円、35〜39歳で約636万円です（令和7年賃金構造基本統計調査から当サイト算出・経験者を含む平均）</li></ul>
           </div>
         </section>
 
@@ -295,6 +305,51 @@ export default function Inexperienced30sPage() {
             <p className="text-sm text-slate-600 leading-relaxed mb-3">
               職種全体で見れば、システムエンジニア（受託開発）の平均年収は約578.5万円・平均年齢37.1歳（厚生労働省 job tag／令和7年賃金構造基本統計調査ベース）という水準です。未経験で入った直後はこの平均を下回ることが多いですが、実務経験を積みスキルを伸ばせば、平均水準への到達は現実的な目標になります。
             </p>
+          </div>
+
+          <h3 id="age-data" className="text-lg font-bold text-slate-800 mt-8 mb-3 scroll-mt-20">30代前半・後半のIT職種の年収目安（公的統計・企業規模別）</h3>
+          <p className="text-slate-600 leading-relaxed mb-4">
+            当サイトでは、令和7年賃金構造基本統計調査の職種（小分類）・年齢階級別の表から、IT職種の30代の年収目安を算出しました。年収目安は「きまって支給する現金給与額×12か月＋年間賞与その他特別給与額」です（当サイト算出。ソフトウェア作成者の全年齢では578.5万円となり、job tag の公表値と一致します）。
+          </p>
+          <div className="overflow-x-auto mb-4">
+            <table className="w-full text-sm border border-slate-200">
+              <thead className="bg-slate-100">
+                <tr>
+                  <th className="border border-slate-200 px-3 py-2 text-left">職種・企業規模</th>
+                  <th className="border border-slate-200 px-3 py-2">25〜29歳</th>
+                  <th className="border border-slate-200 px-3 py-2">30〜34歳</th>
+                  <th className="border border-slate-200 px-3 py-2">35〜39歳</th>
+                  <th className="border border-slate-200 px-3 py-2">40〜44歳</th>
+                </tr>
+              </thead>
+              <tbody>
+                {[
+                  ["ソフトウェア作成者（企業規模計）", "約485万円", "約560万円", "約636万円", "約686万円"],
+                  ["　うち従業員10〜99人の企業", "約433万円", "約499万円", "約580万円", "約581万円"],
+                  ["　うち従業員1,000人以上の企業", "約540万円", "約636万円", "約710万円", "約746万円"],
+                  ["その他の情報処理・通信技術者（企業規模計）", "約453万円", "約549万円", "約604万円", "約681万円"],
+                  ["システムコンサルタント・設計者（企業規模計）", "約642万円", "約866万円", "約968万円", "約1,189万円"],
+                  ["参考：ソフトウェア作成者の平均勤続年数", "3.7年", "6.1年", "9.2年", "14.0年"],
+                ].map((row) => (
+                  <tr key={row[0]}>
+                    {row.map((c, j) => (
+                      <td key={j} className={`border border-slate-200 px-3 py-2 ${j === 0 ? "text-left" : "text-center"}`}>{c}</td>
+                    ))}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <div className="bg-slate-50 border border-slate-200 rounded-xl p-6 mb-4">
+            <ul className="text-sm text-slate-600 leading-relaxed space-y-2">
+              <li>・ソフトウェア作成者の労働者数は、30〜34歳が約12.9万人、35〜39歳が約9.2万人です（同調査の推計労働者数）。30代はこの職種の中心層の一つです。</li>
+              <li>・30〜34歳の平均勤続年数は6.1年です。表の金額は経験を積んだ人を含む平均であり、未経験で入社した直後の年収ではありません。未経験の初年度は、同年代の平均を下回る前提で計画することをおすすめします。</li>
+              <li>・同じ30〜34歳でも、従業員10〜99人の企業（約499万円）と1,000人以上の企業（約636万円）では約137万円の差があります。未経験の入り口になりやすいSESや中小企業から、経験を積んで規模の大きい企業へ移ると、この差を埋められる可能性があります。</li>
+              <li>・35〜39歳の目安（約636万円）は30〜34歳（約560万円）より約76万円高く、35歳以降も年齢とともに上がる傾向です。ただし、これは在職者の平均であり、35歳以降の未経験採用が容易であることを示すものではありません。</li>
+              <li>・SIerで設計や顧客折衝の経験がある方は、システムコンサルタント・設計者（30〜34歳 約866万円）の区分が近い職種です。開発経験のある方がITコンサルタントを目指す場合は、未経験からの転職とは別の進め方になります。</li>
+            </ul>
+          </div>
+          <div className="bg-slate-50 border border-slate-200 rounded-xl p-6">
             <p className="text-sm text-slate-600 leading-relaxed">
               30代の年収相場やキャリア設計は<Link href="/knowledge/salary-30s/" className="text-petrol hover:underline">30代エンジニアの年収相場</Link>、長期のキャリア設計は<Link href="/knowledge/career-plan/" className="text-petrol hover:underline">キャリアプラン設計</Link>で扱っています。
             </p>
