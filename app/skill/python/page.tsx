@@ -26,7 +26,7 @@ const toc = [
 const faqs = [
   {
     q: "Pythonエンジニアの平均年収はどのくらいですか？",
-    a: "言語単独の公的平均値は公表が限られますが、求人ボックス「給料ナビ」では正社員のAIエンジニアの平均年収が約571万円、ソフトウェアエンジニアが約511万円と試算されています（掲載求人からの独自集計値）。年代別では、レバテック公表の正社員SE平均年収（30代約499万円・40代約618万円／2025年）が参考になります。Web系かAI/MLかで分布が大きく変わるため、レンジで捉えるのが現実的です。",
+    a: "正社員の言語単独の公的平均値は公表が限られますが、求人ボックス「給料ナビ」では正社員のAIエンジニアの平均年収が約571万円、ソフトウェアエンジニアが約511万円と試算されています（掲載求人からの独自集計値）。年代別では、レバテック公表の正社員SE平均年収（30代約499万円・40代約618万円／2025年）が参考になります。Web系かAI/MLかで分布が大きく変わるため、レンジで捉えるのが現実的です。フリーランス案件では、フリーランスHubでPythonの月額単価の相場が79万円と表示されています（2026年12月12日確認）。ただし月額単価は経費・社会保険料を含む売上で、正社員の年収とはそのまま比較できません。",
   },
   {
     q: "PythonのAI/ML分野の将来性はどうですか？",
@@ -89,7 +89,7 @@ export default function PythonSkillPage() {
           Pythonエンジニアの転職ガイド｜AI・データ分析の年収と将来性
         </h1>
         <p className="text-slate-500 text-sm mb-6">
-          最終更新: 2026年7月 | AI/ML時代のPythonエンジニア転職をミドル層向けに解説
+          最終更新: 2026年12月 | AI/ML時代のPythonエンジニア転職をミドル層向けに解説
         </p>
 
         {/* 直答box (柱3/skill転職意図) */}
@@ -100,6 +100,7 @@ export default function PythonSkillPage() {
             <li>・<strong>難易度</strong>：Web系Pythonの実務経験があれば転職機会は多い傾向にあります。AI/ML領域は専門性で差がつきます。</li>
             <li>・<strong>未経験／転向</strong>：Django/FastAPIでバックエンド実績→NumPy/Pandas/scikit-learn＋統計→データパイプライン/MLOpsの順で橋渡しします。</li>
             <li>・<strong>年代別</strong>：レバテック公表のSE年収で30代約499万円・40代約618万円が目安です（Python特化ではなくSE全般の参考値）。</li>
+            <li>・<strong>フリーランス案件</strong>：フリーランスHubではPython案件32,931件・月額単価の相場79万円と表示されています（2026年12月12日確認）。件数はJava・PHPに次ぐ3位、相場は比較した6言語の中位です（下表）。</li>
             <li>・<strong>進め方</strong>：Web・データ双方に強いエージェントを併用し、求人票で使用領域（Web/データ/ML）と年収を確認します。</li>
           </ul>
         </div>
@@ -120,6 +121,7 @@ export default function PythonSkillPage() {
             "求人ボックス 給料ナビ",
             "レバテック公表の年代別平均年収（2025年）",
             "経済産業省 IT人材需給に関する調査（2019年公表）",
+            "フリーランスHub 言語別の案件一覧（Python・Java・TypeScript・Go・PHP・Ruby／2026年12月12日確認）",
           ]}
         />
 
@@ -184,6 +186,53 @@ export default function PythonSkillPage() {
           </div>
           <p className="text-xs text-slate-500 leading-relaxed">
             ※ 求人ボックスの値は掲載求人からの試算で、職種ラベルベースのためPython専任の数値ではありません。レバテックの年代別平均はSE全般の値です。AI/MLエンジニアやデータサイエンティストは求人ごとの年収幅が大きいため、具体的なレンジはエージェントで確認してください。
+          </p>
+          <h3 id="freelance" className="text-lg font-bold text-slate-800 mt-8 mb-3">フリーランス案件で見るPythonの需要と単価（他言語との比較）</h3>
+          <p className="text-sm text-slate-600 leading-relaxed mb-4">
+            言語ごとの需要を同じ基準で比べるため、フリーランス案件の検索サイト「フリーランスHub」の言語別ページに表示されている案件数・月額単価の相場・リモート案件の割合を、2026年12月12日に当サイトで確認して並べました（値は同サイト調べ・2026年12月）。
+          </p>
+          <div className="overflow-x-auto mb-4">
+            <table className="w-full text-sm border-collapse">
+              <thead>
+                <tr className="bg-slate-100 text-left">
+                  <th className="p-2 border-b-2 border-slate-300">言語</th>
+                  <th className="p-2 border-b-2 border-slate-300">掲載案件数</th>
+                  <th className="p-2 border-b-2 border-slate-300">月額単価の相場</th>
+                  <th className="p-2 border-b-2 border-slate-300">リモート案件の割合</th>
+                  <th className="p-2 border-b-2 border-slate-300">東京都の案件の割合</th>
+                </tr>
+              </thead>
+              <tbody>
+                {[
+                  ["Python", "32,931件", "79万円", "60.1%", "約75%"],
+                  ["Java", "76,222件", "70万円", "49.8%", "約74%"],
+                  ["PHP", "36,978件", "72万円", "53.6%", "約80%"],
+                  ["TypeScript", "27,983件", "80万円", "72.0%", "約75%"],
+                  ["Ruby", "14,230件", "81万円", "60.5%", "約81%"],
+                  ["Go", "11,890件", "84万円", "69.9%", "約78%"],
+                ].map(([lang, n, price, remote, tokyo], i) => (
+                  <tr key={i} className={i === 0 ? "bg-petrol-soft font-medium" : "border-b border-slate-200"}>
+                    <td className="p-2">{lang}</td>
+                    <td className="p-2">{n}</td>
+                    <td className="p-2">{price}</td>
+                    <td className="p-2">{remote}</td>
+                    <td className="p-2">{tokyo}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <ul className="text-sm text-slate-700 leading-7 space-y-1.5 mb-4">
+            <li>・Pythonの案件数はJava・PHPに次ぐ3位で、月額単価の相場（79万円）はJava（70万円）・PHP（72万円）より高く、Go（84万円）・Ruby（81万円）・TypeScript（80万円）よりやや低い位置です。</li>
+            <li>・Python案件の職種別件数は、バックエンドエンジニア6,123件・サーバーサイドエンジニア4,478件・フロントエンドエンジニア3,001件・PM 2,368件・データサイエンティスト1,545件・AIエンジニア1,241件の順です。件数ではWeb開発の案件がデータ・AI系より多くなっています。</li>
+            <li>・職種別の平均単価では、機械学習エンジニア94万円・AIエンジニア91.4万円と、相場（79万円）より高い値が表示されています。業界別の案件数はサービス12,699件・AI 7,972件・機械4,002件の順です。</li>
+            <li>・都道府県別では東京都24,659件・大阪府1,870件・神奈川県1,403件・愛知県583件・福岡県506件で、東京都が全体の約75%を占めます。</li>
+          </ul>
+          <p className="text-xs text-slate-500 leading-relaxed mb-2">
+            ※ 東京都の割合は各言語ページの都道府県別案件数を掲載案件数で割った当サイトの計算です。案件は複数の言語に重複して登録されているため、言語間の件数の合計に意味はありません。
+          </p>
+          <p className="text-xs text-slate-500 leading-relaxed">
+            ※ 月額単価は業務委託の売上で、経費・社会保険料・稼働しない期間を含みません。12倍した額を正社員の年収と比べることはできません。フリーランスエージェントの比較は<Link href="/compare/freelance-agents/" className="text-petrol underline">フリーランスエージェント比較</Link>、言語別の正社員の年収は<Link href="/salary/skill-ranking/" className="text-petrol underline">プログラミング言語別 年収ランキング</Link>をご覧ください。
           </p>
         </section>
 
