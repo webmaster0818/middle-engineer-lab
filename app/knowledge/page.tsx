@@ -18,6 +18,7 @@ const knowledgeCategories = [
     items: [
       { name: "自己PRの書き方・例文", href: "/knowledge/self-pr/", desc: "Before/Afterと職種別例文で、評価される自己PRの作り方を解説します。" },
       { name: "志望動機の作り方", href: "/knowledge/motivation-letter/", desc: "企業が転職者を採用する理由の公的調査と、情報通信業の転職者が勤め先を選んだ理由（当サイト集計）、組み立ての手順を整理します。" },
+      { name: "Webデザイナーの志望動機", href: "/knowledge/web-designer-motivation/", desc: "厚生労働省 job tag のタスク実施率とスキルの数値をもとに、前職の経験を志望動機の材料に対応させた表（当サイト作成）、有効求人倍率0.11倍などの求人統計、前職別の作成例3件を整理します。" },
       { name: "スキルシートの書き方", href: "/knowledge/skill-sheet/", desc: "職務経歴書との違いと記入例を、SES・フリーランス向けに解説します。" },
       { name: "経歴の空白期間の説明方法", href: "/knowledge/career-gap/", desc: "ブランクを不利にしない理由別の説明の型と例文です。" },
       { name: "転職回数が多い場合の対策", href: "/knowledge/job-change-count/", desc: "一貫性の軸の作り方で回数の多さをカバーします。" },
@@ -28,6 +29,7 @@ const knowledgeCategories = [
       { name: "LinkedIn活用術", href: "/knowledge/linkedin/", desc: "スカウトを呼び込むプロフィールの整え方です。" },
       { name: "サイドプロジェクトの活かし方", href: "/knowledge/side-project/", desc: "個人開発を職務経歴で強みに変えます。" },
       { name: "エンジニアの履歴書テンプレート", href: "/knowledge/rirekisho-template/", desc: "厚生労働省履歴書様式例の13欄と旧JIS様式との違いを集計し、各欄の書き方と資格の正式名称を整理します。" },
+      { name: "履歴書の職歴欄の派遣の書き方", href: "/knowledge/rirekisho-haken/", desc: "派遣元と派遣先の書き分けを労働者派遣法で確認し、登録型・無期雇用派遣・紹介予定派遣・派遣先が複数ある場合の記入例と比較表を掲載します。IT職の派遣で無期雇用が占める割合も当サイトで計算しています。" },
       { name: "履歴書の封筒の書き方", href: "/knowledge/rirekisho-envelope/", desc: "ハローワークの「応募書類の作り方」と日本郵便の料金表で、角形2号の表面・裏面の書き方と料金を確認し、書類の枚数別の重さと料金区分を当サイトで計算しました。" },
       { name: "職歴ロンダリングとは", href: "/knowledge/career-history-falsification/", desc: "法令用語ではないことをe-Govで確認し、モデル就業規則の懲戒事由・判決2件・入社手続きで前職の情報が記載される書類の一覧から、経歴詐称のリスクと正しい説明方法を整理します。" },
     ],
@@ -37,6 +39,7 @@ const knowledgeCategories = [
     intro: "技術・行動・実技まで、面接形式ごとの準備ポイントです。",
     items: [
       { name: "面接の逆質問", href: "/knowledge/reverse-questions/", desc: "ミドル層向けに、評価される逆質問の例文とNG例を紹介します。" },
+      { name: "面接の一人称（わたし・わたくし）", href: "/knowledge/interview-first-person/", desc: "文化審議会答申「敬語の指針」で面接にふさわしい一人称を確認し、御社・貴社、現職の上司や家族の呼び方を場面別の比較表に整理しました。令和7年度の国語に関する世論調査の数値も掲載しています。" },
       { name: "外資系IT企業の面接対策", href: "/knowledge/foreign-interview/", desc: "選考フローと各ラウンドの想定問答を解説します。" },
       { name: "英語面接の準備", href: "/knowledge/english-interview/", desc: "フレーズ例と想定問答で英語面接を乗り切ります。" },
       { name: "技術面接対策ガイド", href: "/knowledge/tech-interview/", desc: "よく聞かれる質問と回答の組み立て方です。" },
@@ -45,7 +48,9 @@ const knowledgeCategories = [
       { name: "転職の適性検査とは", href: "/knowledge/aptitude-test/", desc: "SPI3（中途向けSPI３-G）・玉手箱Ⅲ・GAB・CABの測定内容と所要時間、SPI3の受検方式を公式情報で比較し、当サイト掲載96社の選考フローで適性検査の記載がある20社を集計しました。" },
       { name: "システムデザイン面接", href: "/knowledge/system-design/", desc: "設計力を問う面接の進め方と頻出論点です。" },
       { name: "Web面接の対策", href: "/knowledge/web-interview/", desc: "Zoom・Teams・Meetの公式の推奨帯域と動作環境を比較し、通信速度の目安や画面共有・トラブル時の備えを整理しました。" },
+      { name: "面接に遅刻しそうなとき", href: "/knowledge/interview-late/", desc: "遅刻しそうなときの連絡手順と、鉄道9社のWeb遅延証明書の発行条件・掲載期間を比較しました。国土交通省の令和6年度データから、東京圏46路線で朝に10分を超える遅延が出た平日の割合も計算しています。" },
       { name: "面接で座右の銘・最近読んだ本を聞かれたら", href: "/knowledge/interview-motto-books/", desc: "厚生労働省が就職差別につながるおそれがあるとする14事項と労働局の不適切な質問例を対応表にし、令和6年度の854件の内訳、聞かれた場合の対応と相談先を整理しました。" },
+      { name: "面接結果が来ないとき", href: "/knowledge/interview-result-waiting/", desc: "職業安定法施行規則でハローワーク紹介の求人者に課された採否の通知と、応募者本人への通知の定めが見当たらないことを確かめ、直接応募・ハローワーク・転職エージェント別の問い合わせ先と文例を整理しました。" },
     ],
   },
   {
