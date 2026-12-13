@@ -4,9 +4,9 @@ import Breadcrumb from "@/components/Breadcrumb";
 import ArticleJsonLd from "@/components/ArticleJsonLd";
 import DataNote from "@/components/DataNote";
 
-const TITLE = "UNIXの歴史｜誕生からBSD・Linux・macOSまでの年表と、UNIX認証・POSIXの現状【2026年】";
+const TITLE = "UNIXの歴史と名前の由来｜誕生からBSD・Linux・macOSまでの年表、UNIX認証・POSIXの現状【2026年】";
 const DESCRIPTION =
-  "UNIXは1969年にベル研究所で生まれたOSです。開発者の論文にもとづく年表、BSD・Linuxの系譜、UNIX認証製品一覧の当サイト集計、検証用Macで確かめたPOSIXの版を一次情報で整理します。";
+  "UNIXは1969年にベル研究所で生まれたOSです。名前はMulticsをもじったものです。開発者の論文にもとづく年表と名前の由来、BSD・Linuxの系譜、UNIX認証製品一覧の当サイト集計、検証用Macで確かめたPOSIXの版を一次情報で整理します。";
 const URL = "/knowledge/unix-history/";
 
 export const metadata: Metadata = {
@@ -18,6 +18,7 @@ export const metadata: Metadata = {
 const toc = [
   { id: "timeline", label: "UNIXの歴史年表（1969年〜2026年）" },
   { id: "origin", label: "ベル研究所での誕生（1969〜1974年）" },
+  { id: "name", label: "UNIXという名前の由来（一次資料の記載）" },
   { id: "family", label: "BSDとLinuxの系譜" },
   { id: "certification", label: "UNIX認証とPOSIXの現状（当サイト集計）" },
   { id: "mac", label: "macOSでUNIXの名残を確かめる（当サイト実行結果）" },
@@ -33,7 +34,7 @@ const faqs = [
   },
   {
     q: "UNIXという名前の由来は何ですか？",
-    a: "Ritchie氏の論文によると、1970年に入ってしばらくしてからBrian Kernighan氏が「Unix」という名前を提案しました。ベル研究所が以前に参加していたOS開発プロジェクト「Multics」をもじった名前です。",
+    a: "Ritchie氏の論文によると、1970年に入ってしばらくしてからBrian Kernighan氏が「Unix」という名前を提案しました。ベル研究所が以前に参加していたOS開発プロジェクト「Multics（Multiplexed Information and Computing Service）」をもじった名前で、論文では「いささか意地の悪いしゃれ」と書かれています。Multicsの関係者が運営する記録サイトMulticiansは、「Multicsが多数持っていたものを1つだけ持つ」という冗談の意味を紹介しています。なお、「UNICS」という綴りを経たという説は、当サイトが確認したRitchie氏の論文には書かれていません。",
   },
   {
     q: "UNIXとLinuxの違いは何ですか？",
@@ -109,9 +110,9 @@ export default function UnixHistoryKnowledgePage() {
 
       <article className="max-w-4xl mx-auto px-4 py-10">
         <h1 className="text-2xl md:text-3xl font-bold text-slate-800 mb-4">
-          UNIXの歴史｜誕生からBSD・Linux・macOSまでの年表と、UNIX認証・POSIXの現状
+          UNIXの歴史と名前の由来｜誕生からBSD・Linux・macOSまでの年表、UNIX認証・POSIXの現状
         </h1>
-        <p className="text-slate-500 text-sm mb-6">最終更新: 2026年11月27日 | 公式資料の確認日: 2026年11月27日</p>
+        <p className="text-slate-500 text-sm mb-6">最終更新: 2026年12月13日 | 公式資料の確認日: 2026年11月27日（名前の由来は2026年12月13日）</p>
 
         <section className="max-w-3xl mx-auto px-4 pt-2 pb-4">
           <div className="bg-petrol-soft border-l-4 border-petrol-deep rounded-r-xl p-6">
@@ -120,6 +121,7 @@ export default function UnixHistoryKnowledgePage() {
               <strong>UNIXは、1969年に米国のベル研究所でKen Thompson氏とDennis Ritchie氏らが開発を始めたオペレーティングシステムです。1973年にカーネルがC言語で書き直され、その後BSDなどの派生や、互換を目指すLinuxが生まれました（開発者の論文と各プロジェクトの公式資料による）。</strong>
             </p>
             <ul className="text-sm leading-7 text-slate-700 space-y-1.5">
+              <li>・<strong>名前の由来：</strong>1970年にBrian Kernighan氏が、ベル研究所が撤退したOS開発プロジェクト「Multics」をもじって「Unix」と名付けました（Ritchie氏の論文による。詳しくは<a href="#name" className="text-blue-600 hover:underline">名前の由来</a>）</li>
               <li>・1969年にPDP-7で開発が始まり、1971年2月にPDP-11版が稼働、1972年にパイプ、1973年夏にC言語での書き直しが行われました</li>
               <li>・「UNIX」は商標で、The Open Groupの認証を受けた製品だけが名乗れます。2026年11月27日時点の登録製品一覧に表示されたのは、4つの規格で計8件でした（当サイト集計）</li>
               <li>・当サイトの検証用Mac（macOS 26.5.2）では、POSIX.1-2001に対応する値が返りました。最新のPOSIX.1-2024の値ではありません</li>
@@ -189,6 +191,41 @@ export default function UnixHistoryKnowledgePage() {
           <p className="text-slate-600 leading-relaxed">
             Ritchie氏とThompson氏の論文「The UNIX Time-Sharing System」は、1973年10月の学会発表を経て、1974年7月にCommunications of the ACMに掲載されました。Nokia Bell Labsが公開している電子版は1978年のBell System Technical Journal掲載の改訂版で、Unixを「最低40,000ドルのハードウェアで動き、主要なシステムソフトウェアに費やした工数は2人年未満」と説明しています。
           </p>
+        </section>
+
+        <section id="name" className="mb-12 scroll-mt-20">
+          <h2 className="text-xl font-bold text-slate-800 mb-4">UNIXという名前の由来（一次資料の記載）</h2>
+          <p className="text-slate-600 leading-relaxed mb-4">
+            結論として、「Unix」という名前は、1970年にBrian Kernighan氏が、ベル研究所がそれまで参加していたOS開発プロジェクト「Multics」をもじって提案したものです。検索で見かける説明には出典の示されないものもあるため、当サイトでは2026年12月13日に一次資料と関係者の記録を読み直し、書かれている内容を次の表に整理しました。
+          </p>
+          <div className="overflow-x-auto">
+            <table className="w-full text-sm border border-slate-200">
+              <thead className="bg-slate-50">
+                <tr>
+                  <th className="border border-slate-200 px-3 py-2 text-left">資料</th>
+                  <th className="border border-slate-200 px-3 py-2 text-left">名前について書かれていること（原文と当サイト訳）</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td className="border border-slate-200 px-3 py-2">Dennis M. Ritchie「The Evolution of the Unix Time-sharing System」（開発者本人の論文）</td>
+                  <td className="border border-slate-200 px-3 py-2">“it was not until well into 1970 that Brian Kernighan suggested the name ‘Unix,’ in a somewhat treacherous pun on ‘Multics’”＝1970年に入ってしばらくしてから、Kernighan氏が「Multics」に対するいささか意地の悪いしゃれとして「Unix」という名前を提案した</td>
+                </tr>
+                <tr>
+                  <td className="border border-slate-200 px-3 py-2">Multicians「General Information」（Multics関係者による記録サイト）</td>
+                  <td className="border border-slate-200 px-3 py-2">Multicsは「Multiplexed Information and Computing Service」の略で、1965年に始まったタイムシェアリングOS。“Multiplexed”は、ハードウェアとソフトウェアを多くの利用者で共有する設計を指す</td>
+                </tr>
+                <tr>
+                  <td className="border border-slate-200 px-3 py-2">Multicians「Unix and Multics」</td>
+                  <td className="border border-slate-200 px-3 py-2">ベル研究所は1969年3月にMulticsから撤退した。UnixはKernighan氏が付けたMulticsにちなむ冗談の名前で、“One of whatever Multics was many of”（Multicsが多数持っていたものを1つだけ持つもの）と説明されている</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-slate-600 leading-relaxed mt-4">
+            つまり、「Multi（多数）」に対して「Uni（単一）」と付けた言葉遊びで、大規模で複雑なMulticsに対し、小さく簡素なシステムであることを表した名前と読み取れます。なお、最初は「UNICS」と綴られ後に「UNIX」になったという説明も広く見られますが、上記のRitchie氏の論文には「UNICS」という綴りは出てこないため、当サイトでは確認できた事実として扱っていません。大文字の「UNIX」は現在、The Open Groupが管理する商標として使われています（<a href="#certification" className="text-blue-600 hover:underline">UNIX認証とPOSIXの現状</a>）。
+          </p>
+          <p className="text-xs text-slate-500 mt-2">原文の引用は各資料の公開ページ（2026年12月13日確認）によります。日本語訳は当サイトによるものです。</p>
         </section>
 
         <section id="family" className="mb-12 scroll-mt-20">
@@ -334,6 +371,8 @@ export default function UnixHistoryKnowledgePage() {
             <li>The Open Group Base Specifications Issue 8（POSIX.1-2024）：https://pubs.opengroup.org/onlinepubs/9799919799/</li>
             <li>同 unistd.h（Issue 8）：https://pubs.opengroup.org/onlinepubs/9799919799/basedefs/unistd.h.html</li>
             <li>The Open Group Base Specifications Issue 6 unistd.h：https://pubs.opengroup.org/onlinepubs/009695399/basedefs/unistd.h.html</li>
+            <li>Multicians「General Information」：https://multicians.org/general.html</li>
+            <li>Multicians「Unix and Multics」：https://multicians.org/unix.html</li>
             <li>FreeBSD「About FreeBSD」：https://www.freebsd.org/about/</li>
             <li>FreeBSD ハンドブック「Introduction」（A Brief History of FreeBSD）：https://docs.freebsd.org/en/books/handbook/introduction/</li>
             <li>FreeBSD「Release Information」：https://www.freebsd.org/releases/</li>
