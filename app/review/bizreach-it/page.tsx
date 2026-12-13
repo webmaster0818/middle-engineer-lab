@@ -8,21 +8,19 @@ export const metadata: Metadata = {
   alternates: { canonical: "/review/bizreach-it/" },
   title: "ビズリーチのエンジニア評判・口コミ｜有料プランと無料の使い方",
   description:
-    "ビズリーチのエンジニア向け評判を30代・40代目線で解説します。有料プラン（Web決済5,478円/月・2022年11月改定）の要否と、無料会員でできる範囲を整理します。ハイクラス・スカウト型の実態を口コミ傾向と実データで検証します。",
+    "ビズリーチのエンジニア向け評判を30代・40代目線で解説します。有料プラン（Web決済5,478円/月・2022年11月改定）の要否と、無料会員でできる範囲を整理します。ハイクラス・スカウト型の特徴を公式の公開データで整理します。",
 };
 
 const PAGE_TITLE = "ビズリーチのエンジニア評判・口コミ｜有料プランと無料の使い方";
 const PAGE_DESC =
-  "ビズリーチのエンジニア向け評判を30代・40代目線で解説します。有料プラン（Web決済5,478円/月・2022年11月改定）の要否と、無料会員でできる範囲を整理します。ハイクラス・スカウト型の実態を口コミ傾向と実データで検証します。";
+  "ビズリーチのエンジニア向け評判を30代・40代目線で解説します。有料プラン（Web決済5,478円/月・2022年11月改定）の要否と、無料会員でできる範囲を整理します。ハイクラス・スカウト型の特徴を公式の公開データで整理します。";
 
 const toc = [
   { id: "summary", label: "ビズリーチ（エンジニア）はこのような方向け" },
   { id: "basic", label: "基本データ表（2026年11月15日更新）" },
   { id: "pricing", label: "有料プランと無料会員の違い（実情版）" },
   { id: "strengths", label: "特徴・強み" },
-  { id: "good", label: "良い評判の傾向" },
-  { id: "bad", label: "悪い評判の傾向" },
-  { id: "countermeasure", label: "デメリットへの対処法" },
+  { id: "countermeasure", label: "使うときの注意点と対処法" },
   { id: "midcareer", label: "30代・40代エンジニアの活用戦略" },
   { id: "checklist", label: "向いている人／向いていない人" },
   { id: "flow", label: "登録から内定までの5ステップ" },
@@ -39,18 +37,6 @@ const basicData: [string, string][] = [
   ["ハイクラス定義", "年収750万円以上（二次情報）"],
   ["得意領域", "ハイクラスIT・外資・管理職／年収1,000万円以上の求人が5割以上（2026年1月末時点・公式トップ）"],
   ["料金", "無料会員あり／有料プランはWeb決済5,478円/月（2022年11月改定・二次）"],
-];
-
-const goodPoints = [
-  "高年収・ハイクラス求人が豊富だという声",
-  "スカウト経由でキャリアアップにつながったという声",
-  "市場価値を客観的に把握できるという声",
-];
-
-const badPoints = [
-  "スカウトの質にばらつきがあるという声",
-  "経歴次第ではスカウトが届きにくいという声",
-  "有料プラン前提に感じる、という不満の声",
 ];
 
 const suitedFor = [
@@ -130,7 +116,7 @@ const faqs = [
   },
   {
     q: "スカウトが来ないときはどうすればいい？",
-    a: "経歴次第ではスカウトが届きにくいという声があります。職務経歴書に使用技術・マネジメント経験・プロジェクト規模・成果を具体的に追記すると改善が期待できます。それでも届きにくい場合は、現時点ではエージェント型サービスの併用が向いている可能性があります。",
+    a: "スカウトは登録した職務経歴をもとに送られます。職務経歴書に使用技術・マネジメント経験・プロジェクト規模・成果を具体的に追記してください。それでも届きにくい場合は、現時点ではエージェント型サービスの併用が向いている可能性があります。",
   },
   {
     q: "ヘッドハンターとは何ですか？",
@@ -173,13 +159,13 @@ export default function BizreachItReview() {
         <h1 className="text-2xl md:text-3xl font-bold text-slate-800 mb-4">
           ビズリーチのエンジニア評判・口コミ【有料プランと無料の使い方を解説】
         </h1>
-        <p className="text-slate-500 text-sm mb-2">最終更新: 2026年11月15日 | ハイクラス・スカウト型の実態と料金を30代40代視点で検証</p>
+        <p className="text-slate-500 text-sm mb-2">最終更新: 2026年12月13日 | ハイクラス・スカウト型の実態と料金を30代40代視点で検証</p>
         <p className="text-slate-600 text-sm leading-relaxed mb-4">
-          ビズリーチは、株式会社ビズリーチ（ビジョナルグループ・東証プライム上場）が運営するハイクラス向けスカウト型転職サービスです。本記事では「有料プラン前提では？」という疑問に率直に答えつつ、無料会員でできる範囲と、30代・40代エンジニアにとっての向き不向きを口コミの傾向と公開データから整理します。
+          ビズリーチは、株式会社ビズリーチ（ビジョナルグループ・東証プライム上場）が運営するハイクラス向けスカウト型転職サービスです。本記事では「有料プラン前提では？」という疑問に率直に答えつつ、無料会員でできる範囲と、30代・40代エンジニアにとっての向き不向きを公開データから整理します。
         </p>
         <DataNote
           surveyedAt="2026年11月15日"
-          sources={["ビズリーチ公式トップ（導入企業数・ヘッドハンター数・年収1,000万円以上の求人の割合、2026年11月15日確認）", "ミライトーチ・morejob等の口コミメディア集計（料金は二次情報、2022年11月改定）"]}
+          sources={["ビズリーチ公式トップ（導入企業数・ヘッドハンター数・年収1,000万円以上の求人の割合、2026年11月15日確認）", "有料プランの料金は二次情報（2022年11月改定）"]}
         />
 
         {/* 要点 */}
@@ -237,7 +223,7 @@ export default function BizreachItReview() {
           <h2 className="text-xl font-bold text-slate-800 mb-4">有料プランと無料会員の違い（実情版）</h2>
           <div className="bg-amber-50 border border-amber-200 rounded-xl p-6 mb-4">
             <p className="text-sm text-amber-900 leading-relaxed">
-              ビズリーチは口コミで「有料プラン前提では」という不満も見られるサービスです。費用が発生する点を踏まえ、当サイトとしては
+              ビズリーチには無料会員と有料プランがあります。有料プランは費用が発生するため、当サイトとしては
               <span className="font-bold">「まず無料会員で登録し、自分宛のスカウト状況を見てから有料の要否を判断する」</span>
               ことをおすすめします。
             </p>
@@ -302,58 +288,26 @@ export default function BizreachItReview() {
           </div>
         </section>
 
-        {/* 良い評判 */}
-        <section id="good" className="mb-10 scroll-mt-20">
-          <h2 className="text-xl font-bold text-slate-800 mb-4">良い評判の傾向</h2>
-          <p className="text-sm text-slate-600 mb-4 leading-relaxed">
-            ミライトーチ・morejob等の口コミプラットフォームでは、次のような評価の声が見られます（個別の口コミ原文ではなく傾向の要約です）。
-          </p>
-          <ul className="space-y-2">
-            {goodPoints.map((p, i) => (
-              <li key={i} className="flex items-start gap-2 text-sm text-slate-700 border border-green-200 rounded-lg px-4 py-3">
-                <span className="text-green-600 shrink-0 font-bold">良</span>
-                {p}
-              </li>
-            ))}
-          </ul>
-        </section>
-
-        {/* 悪い評判 */}
-        <section id="bad" className="mb-10 scroll-mt-20">
-          <h2 className="text-xl font-bold text-slate-800 mb-4">悪い評判の傾向</h2>
-          <p className="text-sm text-slate-600 mb-4 leading-relaxed">
-            一方で、口コミメディアでは以下のような注意点も指摘されています。公平性のため、デメリットも具体的に整理します。
-          </p>
-          <ul className="space-y-2">
-            {badPoints.map((p, i) => (
-              <li key={i} className="flex items-start gap-2 text-sm text-slate-700 border border-red-200 rounded-lg px-4 py-3">
-                <span className="text-red-500 shrink-0 font-bold">注</span>
-                {p}
-              </li>
-            ))}
-          </ul>
-        </section>
-
         {/* 対処法 */}
         <section id="countermeasure" className="mb-10 scroll-mt-20">
-          <h2 className="text-xl font-bold text-slate-800 mb-4">デメリットへの対処法</h2>
+          <h2 className="text-xl font-bold text-slate-800 mb-4">使うときの注意点と対処法</h2>
           <div className="space-y-4">
             <div className="border border-slate-200 rounded-lg p-5">
-              <h3 className="font-bold text-slate-800 mb-2">スカウトの質にばらつき → スカウト元を見極める</h3>
+              <h3 className="font-bold text-slate-800 mb-2">ヘッドハンターのスカウト → スカウト元を見極める</h3>
               <p className="text-sm text-slate-600 leading-relaxed">
                 ヘッドハンター経由のスカウトは、送り主の実績やIT領域での強みを確認してから返信してください。企業発の本気度が高いスカウトを優先することで、ミスマッチを減らせます。
               </p>
             </div>
             <div className="border border-slate-200 rounded-lg p-5">
-              <h3 className="font-bold text-slate-800 mb-2">スカウトが来にくい → 職務経歴を具体化する</h3>
+              <h3 className="font-bold text-slate-800 mb-2">スカウトを増やしたい → 職務経歴を具体化する</h3>
               <p className="text-sm text-slate-600 leading-relaxed">
-                使用技術・マネジメント経験・プロジェクト規模・成果を具体的に書くとスカウト率が上がります。
+                使用技術・マネジメント経験・プロジェクト規模・成果を具体的に書くと、スカウトする側が経歴を判断しやすくなります。
                 <Link href="/knowledge/scout/" className="text-petrol hover:underline">スカウトを増やす書き方</Link>
                 も参考にしてください。
               </p>
             </div>
             <div className="border border-slate-200 rounded-lg p-5">
-              <h3 className="font-bold text-slate-800 mb-2">有料前提に感じる → 無料運用＋他社併用</h3>
+              <h3 className="font-bold text-slate-800 mb-2">費用を抑えたい → 無料運用＋他社併用</h3>
               <p className="text-sm text-slate-600 leading-relaxed">
                 費用負担を抑えたい場合は無料会員で運用し、求人母数は無料で使える
                 <Link href="/review/recruit-it/" className="text-petrol hover:underline">リクルートエージェントIT</Link>
@@ -444,7 +398,7 @@ export default function BizreachItReview() {
         <section id="sources" className="mb-10 scroll-mt-20">
           <h2 className="text-xl font-bold text-slate-800 mb-4">評判・口コミの参照元</h2>
           <p className="text-sm text-slate-600 mb-4 leading-relaxed">
-            本記事の「良い評判／悪い評判の傾向」は、以下の口コミ・評判メディアで公開されているビズリーチの情報を参照し、傾向として要約したものです（原文・スコアの転載ではありません）。各リンクは2026年7月17日時点で実在を確認しています。
+            ビズリーチの口コミ・評判は、次の第三者の口コミ・評判メディアでご確認いただけます。当サイトでは各サイトの件数・点数を確認できていないため、口コミの要約は掲載していません。
           </p>
           <ul className="space-y-2 text-sm text-slate-600">
             <li>
