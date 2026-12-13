@@ -26,7 +26,7 @@ const toc = [
 const faqs = [
   {
     q: "QiitaとZennはどちらを使えばいいですか？",
-    a: "目的によります。Qiitaは日本最大級の技術記事プラットフォームで読者母数が大きく、SEO流入も期待できます。Zennはエンジニア向けに設計が洗練され、Markdownの執筆体験やGitHub連携、本（Book）の販売機能が特徴です。『広く読まれたいならQiita寄り、エンジニア読者に質で評価されたいならZenn寄り』が一つの目安です。両方にクロス投稿する人もいますが、まずは続けやすい方を一つ選ぶのが現実的です。",
+    a: "目的によります。Qiitaは公式に月間600万人以上の訪問（2021年2月時点）と記載されている技術記事プラットフォームで、読者母数が大きくSEO流入も期待できます。Zennはエンジニア向けに設計が洗練され、Markdownの執筆体験やGitHub連携、本（Book）の販売機能が特徴です。『広く読まれたいならQiita寄り、エンジニア読者に質で評価されたいならZenn寄り』が一つの目安です。両方にクロス投稿する人もいますが、まずは続けやすい方を一つ選ぶのが現実的です。",
   },
   {
     q: "noteは技術ブログに向いていますか？",
@@ -90,7 +90,7 @@ export default function TechBlogPage() {
           技術ブログの始め方｜Qiita・Zenn・noteの選び方と評価軸
         </h1>
         <p className="text-slate-500 text-sm mb-6">
-          最終更新: 2026年6月 | プラットフォーム選定と評価メカニズムの深掘り
+          最終更新: 2026年12月 | プラットフォーム選定と評価メカニズムの深掘り
         </p>
 
         {/* 直答box (P6-C2) */}
@@ -102,6 +102,7 @@ export default function TechBlogPage() {
               <li>・コードを読まずとも、技術理解度・言語化能力・継続性が記事から伝わります。</li>
               <li>・30-40代は入門記事の量産より、設計判断・トラブル対応・技術選定を深く掘った1本が評価されます。</li>
               <li>・まずQiitaかZennのどちらか1つに絞って続けることをおすすめします。炎上・不正確な記事はマイナスになり得るため注意します。</li>
+              <li>・有料コンテンツの手取りは、1,000円×100件でZenn 86,450円・note（クレジットカード決済）85,230円と差は小さく（2026年12月13日の公式手数料で当サイト算出）、選ぶ基準は収益より執筆環境と読者層です。</li>
             </ul>
           </div>
         </section>
@@ -115,7 +116,7 @@ export default function TechBlogPage() {
           </p>
         </section>
 
-        <DataNote surveyedAt="2026年6月" sources={["各IT転職エージェント公開情報"]} />
+        <DataNote surveyedAt="2026年12月" sources={["各IT転職エージェント公開情報", "Qiita・Zenn・note 各公式（規模・手数料）"]} />
 
         <nav className="bg-slate-50 border border-slate-200 rounded-xl p-5 mb-10">
           <p className="font-bold text-slate-700 mb-3 text-sm">目次</p>
@@ -164,7 +165,7 @@ export default function TechBlogPage() {
                   ["SEO流入", "強め（ドメイン力）", "強化傾向", "テーマ次第", "自分のSEO力に依存"],
                   ["読者層", "幅広いエンジニア", "エンジニア寄り", "幅広い一般＋エンジニア", "自分で集客"],
                   ["コード表示", "得意", "得意（執筆体験良）", "やや弱め", "自由（自分で構築）"],
-                  ["収益化", "限定的", "Book販売・バッジ等", "有料記事・サポート", "広告・自由"],
+                  ["収益化", "公式 About に販売機能の記載なし", "本の販売・有料バッジ", "有料記事・チップ（サポート）", "広告・自由"],
                   ["転職での見られ方", "技術記事として標準的", "質重視で好印象になりやすい傾向", "キャリア・組織論向き", "資産性・本気度の訴求"],
                 ].map((row, i) => (
                   <tr key={i} className={i % 2 ? "bg-slate-50" : ""}>
@@ -177,6 +178,47 @@ export default function TechBlogPage() {
             </table>
           </div>
           <p className="text-xs text-slate-500">※ 各プラットフォームの規模・機能は時期により変動します。本表は傾向の整理であり、最新仕様は各公式サイトをご確認ください。</p>
+
+          <h3 className="text-lg font-bold text-slate-800 mt-8 mb-3">公式の数字で見る比較：規模・収益化の仕組み・手数料（2026年12月13日確認）</h3>
+          <p className="text-slate-600 leading-relaxed mb-4">
+            上の表の「読者母数」「収益化」を、各サービスの公式ページに記載された数字で確認しました。手取り額は、公式の計算式に当サイトが同じ条件（1,000円のコンテンツが100件売れ、まとめて1回振り込む場合）を当てはめて算出しています。
+          </p>
+          <div className="overflow-x-auto mb-4">
+            <table className="w-full text-sm border-collapse">
+              <thead>
+                <tr className="bg-slate-100 text-slate-700">
+                  <th className="border border-slate-200 px-3 py-2 text-left">項目</th>
+                  <th className="border border-slate-200 px-3 py-2 text-left">Qiita</th>
+                  <th className="border border-slate-200 px-3 py-2 text-left">Zenn</th>
+                  <th className="border border-slate-200 px-3 py-2 text-left">note</th>
+                </tr>
+              </thead>
+              <tbody className="text-slate-600">
+                {[
+                  ["公式が示す規模", "月間600万人以上が訪問（2021年2月時点・公式 About）", "公式 About に利用者数の記載なし", "（本表では手数料のみ確認）"],
+                  ["有料で売れるもの", "公式 About に販売機能の記載なし", "本（価格0円〜5,000円・一部チャプターの無料公開も可）", "有料記事・有料マガジン・メンバーシップなど"],
+                  ["読者からの応援", "—", "有料のバッジ（著者に分配金。現金またはAmazonギフトカードで受け取り）", "チップ（サポート）"],
+                  ["決済まわりの手数料", "—", "決済手数料 3.6%（Stripe に準拠）", "事務手数料：クレジットカード5%・PayPay 7%・Amazon Pay 7%・PayPal 6.5%・noteポイント10%・携帯キャリア決済15%"],
+                  ["プラットフォーム利用料", "—", "（販売価格−決済手数料）の10%", "（売上−事務手数料）の10%（定期購読マガジンは20%）"],
+                  ["振込手数料", "—", "振込申請1回につき350円", "振込1回につき270円"],
+                  ["1,000円×100件の手取り（当サイト算出）", "—", "86,450円（1件868円×100件−350円。公式の計算例と同じ）", "85,230円（クレジットカード決済の場合。1件855円×100件−270円）"],
+                  ["執筆環境", "ブラウザのエディタ", "ブラウザのエディタに加え、GitHubリポジトリと連携してローカルのエディタで執筆可能（Zenn CLI）", "ブラウザのエディタ"],
+                ].map((row, i) => (
+                  <tr key={i} className={i % 2 ? "bg-slate-50" : ""}>
+                    {row.map((cell, j) => (
+                      <td key={j} className={`border border-slate-200 px-3 py-2 ${j === 0 ? "font-medium text-slate-700" : ""}`}>{cell}</td>
+                    ))}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="text-sm text-slate-600 leading-relaxed mb-2">
+            1,000円の有料コンテンツで比べると、Zennとnote（クレジットカード決済）の手取りの差は1件あたり13円で、収益面での差はわずかです。noteは読者の決済手段によって事務手数料が変わり、携帯キャリア決済では15%かかります。転職での評価を目的とする場合は、手数料よりも、コードの表示や執筆環境、読者層の違いで選ぶ方が実務的です。
+          </p>
+          <p className="text-xs text-slate-500">
+            出典：<a href="https://qiita.com/about" target="_blank" rel="noopener noreferrer" className="underline">Qiita About</a>、<a href="https://zenn.dev/about" target="_blank" rel="noopener noreferrer" className="underline">Zennとは</a>、Zenn よくある質問（<a href="https://zenn.dev/faq/sales" target="_blank" rel="noopener noreferrer" className="underline">販売や振込の手数料は？</a>・<a href="https://zenn.dev/faq/badges" target="_blank" rel="noopener noreferrer" className="underline">有料のバッジとは？</a>・<a href="https://zenn.dev/faq/connect-to-github" target="_blank" rel="noopener noreferrer" className="underline">GitHubリポジトリとの連携とは？</a>）、<a href="https://www.help-note.com/hc/ja/articles/360011358873" target="_blank" rel="noopener noreferrer" className="underline">note ヘルプ「コンテンツを販売する際に引かれる手数料」</a>（いずれも2026年12月13日閲覧）。Qiitaの訪問者数は公式に記載された2021年2月時点の値で、現在の値ではありません。手数料は改定される場合があるため、販売前に各公式でご確認ください。
+          </p>
         </section>
 
         {/* 3. 目的別 */}
