@@ -146,6 +146,7 @@ const faqs = [
 const related = [
   { name: "レバテックキャリアの評判（IT特化）", href: "/review/levtech/" },
   { name: "ユニゾンキャリアの評判（IT/Web特化）", href: "/review/unison-career/" },
+  { name: "キッカケエージェントの評判（IT経験者向け）", href: "/review/kikkake-agent/" },
   { name: "テックゲートエキスパートの評判（ハイクラス・コンサル）", href: "/review/techgate-expert/" },
   { name: "マイナビIT AGENTの評判", href: "/review/mynavi-it/" },
   { name: "転職サービス評判一覧（ハブ）", href: "/review/" },

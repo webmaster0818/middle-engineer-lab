@@ -44,6 +44,7 @@ const categories = [
       { slug: "techgate-expert", name: "テックゲートエキスパート", desc: "株式会社セルバ運営。ハイクラスSE・ITコンサルへのキャリアアップを支援" },
       { slug: "edb-agent", name: "EDBエージェント", desc: "エンジニアデータバンク運営。実務経験者のアドバイザーとOB/OG面談" },
       { slug: "techgo", name: "テックゴー（TechGo）", desc: "MyVision運営のIT特化エージェント。模擬面接を何度も実施し、年収交渉を支援" },
+      { slug: "kikkake-agent", name: "キッカケエージェント", desc: "エンジニア経験者向けのIT特化エージェント。応募数を絞る厳選マッチング（未経験は対象外）" },
     ],
   },
   {
@@ -100,6 +101,13 @@ const categories = [
     items: [
       { slug: "axis-consulting", name: "アクシスコンサルティング（AXIS Agent）", desc: "コンサル業界特化。ポストコンサル・CxO層の転職支援" },
       { slug: "meiko-career", name: "明光キャリアパートナーズ（STRATEGY CAREER）", desc: "東証プライム明光ネットワークジャパン（明光義塾）グループ。M&A・コンサル等のハイキャリアとエンジニア転職に対応" },
+    ],
+  },
+  {
+    name: "プログラミングスクール（未経験からのキャリアチェンジ）",
+    intro: "未経験からエンジニアを目指す、またはリスキリングでプログラミングを学ぶ層向けです。転職エージェントではなく有料の学習サービスである点に注意が必要です。",
+    items: [
+      { slug: "samurai-engineer", name: "侍エンジニア（SAMURAI ENGINEER）", desc: "マンツーマン専門のスクール。給付金対象講座・50歳以上は全コース5%OFF" },
     ],
   },
 ];
