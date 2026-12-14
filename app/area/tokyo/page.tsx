@@ -70,7 +70,7 @@ const faqs = [
   },
   {
     q: "東京のITエンジニアの年収はどのくらいですか？",
-    a: "エリア単位の確定した平均値を断定することは避けますが、参考としてレバテックが公表する正社員SEの年代別平均年収は、20代約378万円・30代約499万円・40代約618万円・50代約685万円（2025年）です。東京は高年収求人の比率が高いとされますが、最終的な提示額はスキル・経験・ポジションによって大きく異なります。",
+    a: "厚生労働省「令和7年賃金構造基本統計調査」の都道府県別・職種別の表から当サイトが算出した東京の年収の目安は、ソフトウェア作成者が約592万円（全国約579万円）、システムコンサルタント・設計者が約953万円（全国約889万円）、その他の情報処理・通信技術者が約654万円（全国約610万円）です。いずれも平均値で、最終的な提示額はスキル・経験・ポジションによって大きく異なります。",
   },
   {
     q: "地方在住でも東京の企業に転職できますか？",
@@ -117,7 +117,7 @@ export default function TokyoAreaPage() {
   return (
     <>
       <ArticleJsonLd
-        title="東京のIT転職事情【2026年】エリア特徴・年収・エージェント"
+        title="東京のITエンジニア転職事情【2026年】年収の統計・エリア特徴・エージェント"
         description="東京のITエンジニア転職を30代・40代向けに解説します。主要エリアのIT企業集積、リモート併用の働き方、年代別年収の考え方、対応エージェントの選び方をまとめました。"
         url="/area/tokyo/"
       />
@@ -135,10 +135,10 @@ export default function TokyoAreaPage() {
 
       <article className="max-w-4xl mx-auto px-4 py-10">
         <h1 className="text-2xl md:text-3xl font-bold text-slate-800 mb-4">
-          東京のIT転職事情【2026年】エリア特徴・年収・エージェント
+          東京のITエンジニア転職事情【2026年】年収の統計・エリア特徴・エージェント
         </h1>
         <p className="text-slate-500 text-sm mb-6">
-          最終更新: 2026年6月 | 東京エリアのITエンジニア転職ガイド
+          最終更新: 2026年12月14日 | 東京エリアのITエンジニア転職ガイド
         </p>
 
         <section className="mb-8">
@@ -148,8 +148,9 @@ export default function TokyoAreaPage() {
         </section>
 
         <DataNote
-          surveyedAt="2026年6月"
+          surveyedAt="2026年12月"
           sources={[
+            "厚生労働省「令和7年賃金構造基本統計調査」都道府県別第3表（職種（特掲）・産業計・男女計）",
             "レバテック公表の年代別平均年収（2025年）",
             "経済産業省「IT人材需給に関する調査」（2019年公表の試算）",
             "各社公式サイト・会社概要",
@@ -164,10 +165,10 @@ export default function TokyoAreaPage() {
             </h2>
             <ul className="space-y-2 text-sm text-blue-900 leading-relaxed">
               <li>
-                ・<strong>求人の選択肢が国内最大級です</strong>。企業タイプ（自社開発・受託・SIer・外資・スタートアップ）と技術領域の幅が広く、希望条件に合う求人を探しやすくなります。
+                ・<strong>全国のITエンジニアの55.4%が東京で働いています</strong>。令和7年賃金構造基本統計調査では、IT関連3職種（システムコンサルタント・設計者、ソフトウェア作成者、その他の情報処理・通信技術者）の労働者数（推計）は東京が約66.9万人で、全国約120.7万人の55.4%を占めます（当サイト算出・<a href="#salary" className="underline">年収の統計</a>）。企業タイプ（自社開発・受託・SIer・外資・スタートアップ）の幅も広く、求人の選択肢は国内最大です。
               </li>
               <li>
-                ・<strong>高年収求人の比率が高い</strong>とされ、年収交渉やキャリアアップの選択肢を取りやすくなります。一方で競争も激しくなっています。
+                ・<strong>年収の目安は全国平均より高い一方、職種によって差があります</strong>。システムコンサルタント・設計者は約953万円（全国約889万円・47都道府県で2位）ですが、ソフトウェア作成者は約592万円（全国約579万円・同8位）で、全国平均との差は約14万円です。東京で年収を上げるには、勤務地よりも職種・役割の選び方が大きく影響します。
               </li>
               <li>
                 ・<strong>リモート・ハイブリッドの求人も探せます</strong>が、運用は企業差が大きいため面談での確認が前提です。地方在住からの応募もしやすくなっています。
@@ -289,7 +290,44 @@ export default function TokyoAreaPage() {
             年収の考え方（年代別データ）
           </h2>
           <p className="text-slate-600 leading-relaxed mb-4">
-            「東京のITエンジニアの平均年収は◯◯万円」という断定はしません。エリア単位の確定した統計が乏しく、職種・スキル・企業規模で大きく振れるためです。代わりに、年代別の参考データを起点に自分の現在地を捉えることをおすすめします。
+            厚生労働省の賃金構造基本統計調査には、都道府県別・職種別の賃金の表があります。当サイトでは令和7年調査の都道府県別第3表（一般労働者・産業計・男女計）から、IT関連の3職種について東京と全国、主要な府県の値を抜き出し、年収の目安と労働者数を比較しました。
+          </p>
+          <div className="overflow-x-auto mb-2">
+            <table className="w-full text-sm border-collapse min-w-[640px]">
+              <thead>
+                <tr className="bg-slate-100">
+                  <th className="text-left px-3 py-3 border border-slate-200 font-medium">地域</th>
+                  <th className="text-left px-3 py-3 border border-slate-200 font-medium">ソフトウェア作成者</th>
+                  <th className="text-left px-3 py-3 border border-slate-200 font-medium">システムコンサルタント・設計者</th>
+                  <th className="text-left px-3 py-3 border border-slate-200 font-medium">その他の情報処理・通信技術者</th>
+                  <th className="text-left px-3 py-3 border border-slate-200 font-medium">3職種の労働者数（推計）</th>
+                </tr>
+              </thead>
+              <tbody>
+                {[
+                  { area: "東京", sw: "約592万円（36.1歳）", sc: "約953万円（35.7歳）", ot: "約654万円（42.7歳）", n: "約66.9万人（全国の55.4%）", hl: true },
+                  { area: "全国", sw: "約579万円（37.1歳）", sc: "約889万円（38.3歳）", ot: "約610万円（42.2歳）", n: "約120.7万人" },
+                  { area: "神奈川", href: "/area/yokohama/", sw: "約600万円（38.5歳）", sc: "約981万円（41.4歳）", ot: "約606万円（41.8歳）", n: "約10.6万人" },
+                  { area: "大阪", href: "/area/osaka/", sw: "約552万円（36.6歳）", sc: "約713万円（39.5歳）", ot: "約584万円（42.3歳）", n: "約9.8万人" },
+                  { area: "愛知", href: "/area/nagoya/", sw: "約614万円（39.1歳）", sc: "約723万円（36.6歳）", ot: "約624万円（40.7歳）", n: "約6.3万人" },
+                  { area: "福岡", href: "/area/fukuoka/", sw: "約517万円（37.9歳）", sc: "約781万円（45.5歳）", ot: "約559万円（42.1歳）", n: "約2.7万人" },
+                ].map((r, i) => (
+                  <tr key={i} className={r.hl ? "bg-blue-50" : i % 2 === 0 ? "bg-white" : "bg-slate-50"}>
+                    <td className="px-3 py-2 border border-slate-200 font-bold">{r.href ? <Link href={r.href} className="text-petrol hover:underline">{r.area}</Link> : r.area}</td>
+                    <td className={`px-3 py-2 border border-slate-200${r.hl ? " font-bold text-petrol" : ""}`}>{r.sw}</td>
+                    <td className={`px-3 py-2 border border-slate-200${r.hl ? " font-bold text-petrol" : ""}`}>{r.sc}</td>
+                    <td className={`px-3 py-2 border border-slate-200${r.hl ? " font-bold text-petrol" : ""}`}>{r.ot}</td>
+                    <td className="px-3 py-2 border border-slate-200">{r.n}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-slate-500 mb-4">
+            出典: 厚生労働省「令和7年賃金構造基本統計調査」都道府県別第3表 都道府県、職種（特掲）、性別きまって支給する現金給与額、所定内給与額及び年間賞与その他特別給与額（産業計）（e-Stat 統計表ID 000040421195〜000040421198、2026年12月14日取得）。年収の目安は「きまって支給する現金給与額×12＋年間賞与その他特別給与額」で当サイトが算出しました（括弧内は平均年齢）。きまって支給する現金給与額には残業代などの超過労働給与を含みます。労働者数は調査結果からの推計値（十人単位）で、各都道府県に所在する事業所で働く人の数です。東京の内訳は、ソフトウェア作成者 約48.6万人・システムコンサルタント・設計者 約9.4万人・その他の情報処理・通信技術者 約8.9万人です。
+          </p>
+          <p className="text-slate-600 leading-relaxed mb-4">
+            東京の特徴は、年収の高さよりも働き手と求人の集中度にあります。ソフトウェア作成者は全国の約59.4%が東京で働いていますが、年収の目安は47都道府県で8位で、愛知（約614万円）や神奈川（約600万円）を下回ります。一方、システムコンサルタント・設計者は東京が約953万円で神奈川に次ぐ2位、平均年齢は35.7歳と全国（38.3歳）より若くなっています。上流工程・設計の職種に就くと、東京の年収水準の高さを活かしやすいといえます。なお、これは平均値です。スキル・企業規模による個人差が大きいため、自分の現在地の把握には次の年代別データもあわせてご覧ください。
           </p>
           <div className="overflow-x-auto">
             <table className="w-full text-sm border-collapse min-w-[480px]">
@@ -312,7 +350,7 @@ export default function TokyoAreaPage() {
             出典: レバテック公表の年代別平均年収（2025年）。全国ベースの参考値で、東京限定の数値ではありません。
           </p>
           <p className="text-slate-600 leading-relaxed mt-4">
-            東京は高年収求人の比率が高いとされるため、上記より高い提示を受けられる可能性があります。年収アップを狙うなら、複数エージェントで求人を比較し、現在の市場価値を把握したうえで交渉することが効果的です。詳しくは
+            上の統計のとおり、東京では職種によって全国平均との差が異なります。年収アップを狙うなら、複数エージェントで求人を比較し、現在の市場価値を把握したうえで交渉することが効果的です。詳しくは
             <Link href="/knowledge/salary-change/" className="text-petrol hover:underline">転職で年収は上がる？</Link>
             も参照してください。
           </p>
