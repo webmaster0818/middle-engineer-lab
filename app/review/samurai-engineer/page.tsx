@@ -6,7 +6,7 @@ import DataNote from "@/components/DataNote";
 
 const TITLE = "侍エンジニアの評判・特徴は？30代40代のリスキリング目線で料金・給付金を検証【2026年12月】";
 const DESCRIPTION =
-  "マンツーマン専門のプログラミングスクール「侍エンジニア（SAMURAI ENGINEER）」を、30代・40代の未経験からのキャリアチェンジ・リスキリングの目線で整理します。料金（税込）、専門実践教育訓練給付金、50歳以上の5%OFF、転職保証コースの条件、返金規定、向く人・向かない人を公式情報（2026年12月14日確認）で解説します。";
+  "マンツーマン専門のプログラミングスクール「侍エンジニア」を、30代・40代の未経験からのキャリアチェンジの目線で整理。料金（税込）、専門実践教育訓練給付金、50歳以上の5%OFF、転職保証コースの条件、返金規定、向く人・向かない人を公式情報（2026年12月14日確認）で解説します。";
 const URL = "/review/samurai-engineer/";
 const OFFICIAL_URL = "https://www.sejuku.net/";
 const COURSE_URL = "https://lp.sejuku.net/web-job-change_ss/";
