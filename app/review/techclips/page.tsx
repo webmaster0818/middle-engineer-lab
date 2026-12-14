@@ -503,9 +503,11 @@ export default function TechClipsReview() {
           <p className="text-blue-100 text-sm mb-4">
             自社開発企業への高年収転職を、エンジニア視点のエージェントに相談してみませんか？
           </p>
-          <a href="https://tech-clips.com/" target="_blank" rel="nofollow noopener" className="inline-block bg-white text-petrol-deep font-bold py-3 px-8 rounded-lg hover:bg-petrol-soft transition-colors">
-            無料カウンセリングを予約する
+          <a href="https://px.a8.net/svt/ejp?a8mat=4BIQI9+GB1IC2+3SWM+5YRHE" target="_blank" rel="nofollow sponsored noopener" className="inline-block bg-white text-petrol-deep font-bold py-3 px-8 rounded-lg hover:bg-petrol-soft transition-colors">
+            TechClipsエージェント公式サイトで無料相談する
           </a>
+          <span dangerouslySetInnerHTML={{ __html: '<img border="0" width="1" height="1" src="https://www14.a8.net/0.gif?a8mat=4BIQI9+GB1IC2+3SWM+5YRHE" alt="">' }} />
+          <p className="text-blue-100 text-xs mt-2">PR</p>
         </section>
 
         {/* 関連記事 */}
