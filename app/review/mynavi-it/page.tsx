@@ -8,20 +8,18 @@ export const metadata: Metadata = {
   alternates: { canonical: "/review/mynavi-it/" },
   title: "マイナビIT AGENTの評判・口コミ｜30代40代エンジニアレビュー",
   description:
-    "マイナビIT AGENTの評判を30代・40代エンジニア目線で解説します。手厚いサポート、IT業界に詳しい担当者という強みと、ハイクラス・地方求人が手薄なデメリットを口コミ傾向と実データで検証します。",
+    "マイナビIT AGENTの評判を30代・40代エンジニア目線で解説します。手厚いサポート、IT業界に詳しい担当者という強みと、ハイクラス・地方求人が手薄な点を、公式の公表値とあわせて整理します。",
 };
 
 const PAGE_TITLE = "マイナビIT AGENTの評判・口コミ｜30代40代エンジニアレビュー";
 const PAGE_DESC =
-  "マイナビIT AGENTの評判を30代・40代エンジニア目線で解説します。手厚いサポート、IT業界に詳しい担当者という強みと、ハイクラス・地方求人が手薄なデメリットを口コミ傾向と実データで検証します。";
+  "マイナビIT AGENTの評判を30代・40代エンジニア目線で解説します。手厚いサポート、IT業界に詳しい担当者という強みと、ハイクラス・地方求人が手薄な点を、公式の公表値とあわせて整理します。";
 
 const toc = [
   { id: "summary", label: "マイナビIT AGENTはこのような方向け" },
   { id: "basic", label: "基本データ表（2026年6月時点）" },
   { id: "strengths", label: "特徴・強み" },
-  { id: "good", label: "良い評判の傾向" },
-  { id: "bad", label: "悪い評判の傾向" },
-  { id: "countermeasure", label: "デメリットへの対処法" },
+  { id: "countermeasure", label: "使うときの注意点と対処法" },
   { id: "midcareer", label: "30代・40代エンジニアの活用戦略" },
   { id: "checklist", label: "向いている人／向いていない人" },
   { id: "flow", label: "登録から内定までの5ステップ" },
@@ -35,21 +33,9 @@ const basicData: [string, string][] = [
   ["公開求人数", "総数の公式値は非公表（断定不可）"],
   ["対応エリア", "全国（首都圏・関西・名古屋・福岡が中心）"],
   ["得意領域", "20〜30代若手層／書類添削・面接対策の手厚さ"],
-  ["実績（二次情報）", "転職後定着率97.5%・年収アップ率73.7%（転職メディア集計値）"],
+  ["実績（公式公表値）", "IT・Webエンジニアの3か月以内の入社決定率84.6%・転職後90日の定着率99.2%（2023年10月1日〜2024年9月30日にマイナビの人材紹介サービスで入社した方が対象）"],
   ["サポート体制", "IT専門のキャリアアドバイザーによる個別支援"],
   ["料金", "求職者は完全無料"],
-];
-
-const goodPoints = [
-  "サポートが手厚く、初めての転職でも安心して進められたという声",
-  "担当者がIT業界の事情に詳しく、職種理解のうえで提案してくれるという声",
-  "書類添削・面接対策が丁寧で選考通過につながったという声",
-];
-
-const badPoints = [
-  "連絡（電話・メール）の頻度が多いと感じる声",
-  "経歴や希望によっては紹介求人数が少ない場合があるという声",
-  "ハイクラス求人や地方求人が手薄で、選択肢が限られたという声",
 ];
 
 const suitedFor = [
@@ -117,15 +103,15 @@ const faqs = [
   },
   {
     q: "40代でも利用できますか？",
-    a: "登録自体は可能ですが、マイナビIT AGENTは20〜30代の若手層に強みがあるとされ、口コミでもハイクラス・地方求人が手薄という声が見られます。40代の方はリクルートエージェントIT（求人数）やビズリーチ（ハイクラス）など他社との併用を検討すると選択肢が広がります。",
+    a: "登録自体は可能ですが、マイナビIT AGENTは20〜30代の若手層に強みがあるとされています。40代の方はリクルートエージェントIT（求人数）やビズリーチ（ハイクラス）など他社との併用を検討すると選択肢が広がります。",
   },
   {
     q: "連絡がしつこいと聞きましたが本当ですか？",
-    a: "口コミプラットフォームでは「連絡の頻度が多い」という声が見られます。希望する連絡手段（メール中心など）と頻度を初回面談で明確に伝えておくと、ストレスを減らせます。",
+    a: "連絡の手段や頻度は担当者と相談できます。希望する連絡手段（メール中心など）と頻度を初回面談で明確に伝えておくと、ストレスを減らせます。",
   },
   {
     q: "紹介求人が少ないことはありますか？",
-    a: "経歴や希望条件によっては紹介求人数が少ない場合があるという声があります。希望条件を一部緩める、または求人数の多い総合型エージェントを併用することで対処できます。",
+    a: "紹介される求人数は、経歴や希望条件によって変わります。希望条件を一部緩める、または求人数の多い総合型エージェントを併用することで対処できます。",
   },
   {
     q: "対応エリアはどこですか？",
@@ -137,7 +123,7 @@ const faqs = [
   },
   {
     q: "面接対策はどの程度受けられますか？",
-    a: "企業ごとの選考傾向を踏まえた面接準備や、書類添削を受けられます。マイナビIT AGENTは書類添削・面接対策の手厚さが評価される傾向があり、初めての転職でも準備を整えやすいのが特徴です。",
+    a: "企業ごとの選考傾向を踏まえた面接準備や、書類添削を受けられます。公式サイトでは、面接日程の調整や給与などの条件交渉の代行、夜間・土曜の面談にも対応すると案内されています（2026年12月14日確認）。",
   },
 ];
 
@@ -162,13 +148,13 @@ export default function MynaviItReview() {
         <h1 className="text-2xl md:text-3xl font-bold text-slate-800 mb-4">
           マイナビIT AGENTの評判・口コミ【30代・40代エンジニア向けレビュー】
         </h1>
-        <p className="text-slate-500 text-sm mb-2">最終更新: 2026年6月 | 手厚いサポートと若手層への強みを実データで検証</p>
+        <p className="text-slate-500 text-sm mb-2">最終更新: 2026年12月14日 | 手厚いサポートと若手層への強みを実データで検証</p>
         <p className="text-slate-600 text-sm leading-relaxed mb-4">
-          マイナビIT AGENTは、株式会社マイナビが運営するIT・Webエンジニア専門の転職エージェントです。本記事では「手厚いサポート」という評判の実態と、30代・40代のミドルエンジニアが使う場合の向き不向きを、口コミの傾向と公開データから整理します。
+          マイナビIT AGENTは、株式会社マイナビが運営するIT・Webエンジニア専門の転職エージェントです。本記事では「手厚いサポート」という評判の実態と、30代・40代のミドルエンジニアが使う場合の向き不向きを、公式の公表値と公開データから整理します。
         </p>
         <DataNote
           surveyedAt="2026年6月"
-          sources={["マイナビ公式", "Qiita Job Change", "OUTSIDEMAGAZINE等の口コミメディア集計"]}
+          sources={["マイナビ転職ITエージェント公式（入社決定率・定着率・サポート内容、2026年12月14日確認）"]}
         />
 
         {/* 要点 */}
@@ -181,7 +167,7 @@ export default function MynaviItReview() {
             </p>
             <ul className="text-sm text-blue-900 space-y-1">
               <li>・書類添削・面接対策の手厚さが強みです。初めての転職でも準備を整えやすくなります</li>
-              <li>・担当者がIT業界に詳しく、職種理解のうえで提案を受けられる傾向があります</li>
+              <li>・IT専門のキャリアアドバイザーが担当し、夜間・土曜の面談にも対応しています（公式）</li>
               <li>・一方でハイクラス求人・地方求人は手薄です。40代や年収800万円超を狙う場合は他社との併用をおすすめします</li>
             </ul>
           </div>
@@ -217,7 +203,7 @@ export default function MynaviItReview() {
             </table>
           </div>
           <p className="text-xs text-slate-400 mt-2">
-            ※実績値（定着率・年収アップ率）は転職メディアの集計による二次情報です。公開求人総数の公式値は非公表のため、本記事では断定していません。
+            ※実績値（入社決定率・定着率）はマイナビ転職ITエージェント公式の公表値です（2026年12月14日確認）。公開求人総数の公式値は非公表のため、本記事では断定していません。
           </p>
         </section>
 
@@ -228,7 +214,7 @@ export default function MynaviItReview() {
             <div className="bg-petrol-soft rounded-lg p-5">
               <h3 className="font-bold text-blue-800 mb-2">1. 書類添削・面接対策の手厚さ</h3>
               <p className="text-sm text-petrol-deep leading-relaxed">
-                マイナビIT AGENTは、職務経歴書の添削や企業ごとの面接対策など、選考通過に直結する伴走サポートが手厚いと評価される傾向があります。Qiita Job ChangeやOUTSIDEMAGAZINE等の口コミメディアでも「初めての転職でも安心だった」という声が見られ、転職活動の進め方そのものに不安がある層に適したサービスです。
+                マイナビIT AGENTは、職務経歴書の添削や企業ごとの面接対策など、選考に向けた伴走サポートを受けられます。公式サイトでは、面接日程の調整や給与などの条件交渉も代行すると案内されており（2026年12月14日確認）、転職活動の進め方そのものに不安がある層に適したサービスです。
               </p>
             </div>
             <div className="bg-petrol-soft rounded-lg p-5">
@@ -240,7 +226,7 @@ export default function MynaviItReview() {
             <div className="bg-petrol-soft rounded-lg p-5">
               <h3 className="font-bold text-blue-800 mb-2">3. 20〜30代若手層への強み</h3>
               <p className="text-sm text-petrol-deep leading-relaxed">
-                マイナビは新卒・若手領域で長年の実績を持つブランドで、IT AGENTでも20〜30代の若手エンジニアの転職支援に強みがあるとされています。転職メディアの集計では転職後定着率97.5%・年収アップ率73.7%という二次情報もあり、ミスマッチの少ない提案が期待できます。
+                マイナビは新卒・若手領域で長年の実績を持つブランドで、IT AGENTでも20〜30代の若手エンジニアの転職支援に強みがあるとされています。公式は、IT・Webエンジニアの転職後90日の定着率を99.2%と公表しています（2023年10月〜2024年9月の入社者・2026年12月14日確認）。
               </p>
             </div>
             <div className="bg-petrol-soft rounded-lg p-5">
@@ -252,50 +238,18 @@ export default function MynaviItReview() {
           </div>
         </section>
 
-        {/* 良い評判 */}
-        <section id="good" className="mb-10 scroll-mt-20">
-          <h2 className="text-xl font-bold text-slate-800 mb-4">良い評判の傾向</h2>
-          <p className="text-sm text-slate-600 mb-4 leading-relaxed">
-            Qiita Job Change・OUTSIDEMAGAZINE等の口コミプラットフォームでは、次のような評価の声が見られます（個別の口コミ原文ではなく傾向の要約です）。
-          </p>
-          <ul className="space-y-2">
-            {goodPoints.map((p, i) => (
-              <li key={i} className="flex items-start gap-2 text-sm text-slate-700 border border-green-200 rounded-lg px-4 py-3">
-                <span className="text-green-600 shrink-0 font-bold">良</span>
-                {p}
-              </li>
-            ))}
-          </ul>
-        </section>
-
-        {/* 悪い評判 */}
-        <section id="bad" className="mb-10 scroll-mt-20">
-          <h2 className="text-xl font-bold text-slate-800 mb-4">悪い評判の傾向</h2>
-          <p className="text-sm text-slate-600 mb-4 leading-relaxed">
-            一方で、口コミメディアでは以下のような注意点も指摘されています。公平性のため、デメリットも具体的に整理します。
-          </p>
-          <ul className="space-y-2">
-            {badPoints.map((p, i) => (
-              <li key={i} className="flex items-start gap-2 text-sm text-slate-700 border border-red-200 rounded-lg px-4 py-3">
-                <span className="text-red-500 shrink-0 font-bold">注</span>
-                {p}
-              </li>
-            ))}
-          </ul>
-        </section>
-
         {/* 対処法 */}
         <section id="countermeasure" className="mb-10 scroll-mt-20">
-          <h2 className="text-xl font-bold text-slate-800 mb-4">デメリットへの対処法</h2>
+          <h2 className="text-xl font-bold text-slate-800 mb-4">使うときの注意点と対処法</h2>
           <div className="space-y-4">
             <div className="border border-slate-200 rounded-lg p-5">
-              <h3 className="font-bold text-slate-800 mb-2">連絡頻度が多い → 連絡ルールを最初に決める</h3>
+              <h3 className="font-bold text-slate-800 mb-2">連絡の手段・頻度 → 最初に希望を伝える</h3>
               <p className="text-sm text-slate-600 leading-relaxed">
-                初回面談で「連絡はメール中心」「電話は平日19時以降」など希望を明確に伝えてください。連絡手段と頻度を最初に合意しておくことで、しつこさのストレスは大きく軽減できます。
+                初回面談で「連絡はメール中心」「電話は平日19時以降」など希望を明確に伝えてください。連絡手段と頻度を最初に合意しておくと、仕事と並行して進めやすくなります。
               </p>
             </div>
             <div className="border border-slate-200 rounded-lg p-5">
-              <h3 className="font-bold text-slate-800 mb-2">紹介求人が少ない → 総合型を併用する</h3>
+              <h3 className="font-bold text-slate-800 mb-2">紹介の幅を広げたい → 総合型を併用する</h3>
               <p className="text-sm text-slate-600 leading-relaxed">
                 求人数を最大化したい場合は、求人母数の大きい
                 <Link href="/review/recruit-it/" className="text-petrol hover:underline">リクルートエージェントIT</Link>
@@ -327,7 +281,7 @@ export default function MynaviItReview() {
             </p>
             <p>
               <span className="font-bold text-slate-800">30代後半〜40代は「併用前提」が現実的です。</span>
-              口コミでもハイクラス・地方求人の手薄さが指摘されており、この層が単独で使うと選択肢が物足りなくなる可能性があります。同公表値では40代の正社員SE平均年収は約618万円、年収1,000万円以上の割合は40代で12.67%とされ、ハイクラス帯を狙うなら
+              ハイクラス・地方求人を中心とするサービスではないため、この層が単独で使うと選択肢が物足りなくなる可能性があります。同公表値では40代の正社員SE平均年収は約618万円、年収1,000万円以上の割合は40代で12.67%とされ、ハイクラス帯を狙うなら
               <Link href="/review/bizreach-it/" className="text-petrol hover:underline">ビズリーチ</Link>
               や求人数の多い
               <Link href="/review/recruit-it/" className="text-petrol hover:underline">リクルートエージェントIT</Link>
@@ -417,9 +371,9 @@ export default function MynaviItReview() {
 
         {/* 評判・口コミの参照元 */}
         <section id="sources" className="mb-10 scroll-mt-20">
-          <h2 className="text-lg font-bold text-slate-800 mb-3">評判・口コミの参照元</h2>
+          <h2 className="text-lg font-bold text-slate-800 mb-3">参照元</h2>
           <p className="text-sm text-slate-600 mb-3 leading-relaxed">
-            本記事の評判・口コミは、以下の公式情報および口コミ・評判メディアで公開されている内容の傾向を参照し、当サイトが要約したものです（原文・スコアの転載ではありません）。各リンクは外部サイトへ移動します。
+            本記事の実績値・サービス内容は公式情報に基づきます。口コミメディアの評判は件数や点数を確認できないため、要約は掲載していません。各リンクは外部サイトへ移動します。
           </p>
           <div className="bg-slate-50 border border-slate-200 rounded-xl p-5">
             <ul className="space-y-2 text-sm text-slate-600">
@@ -440,7 +394,7 @@ export default function MynaviItReview() {
               </li>
             </ul>
             <p className="text-xs text-slate-400 mt-3">
-              ※リンク先の内容・URLは変更される場合があります。参照確認日：2026年7月17日。
+              ※リンク先の内容・URLは変更される場合があります。参照確認日：2026年7月17日（公式は2026年12月14日に再確認）。
             </p>
           </div>
         </section>
