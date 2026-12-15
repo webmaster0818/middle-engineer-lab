@@ -46,7 +46,7 @@ const basicData: [string, string][] = [
 const goodReviews = [
   {
     title: "求人量が多く選択肢が広い",
-    body: "studio-taleやbest-w等の口コミプラットフォームでは、紹介される求人・検索できる求人の量が多く、選択肢が広がったという傾向の声が見られます。dodaは国内最大級の求人数を強みとしており、幅広く見たい人と相性が良いといえます。",
+    body: "ベストワークやHonNe等の口コミ・評判メディアでは、紹介される求人・検索できる求人の量が多く、選択肢が広がったという傾向の声が見られます。dodaは国内最大級の求人数を強みとしており、幅広く見たい人と相性が良いといえます。",
   },
   {
     title: "好条件・希望に合う求人が見つかりやすい",
@@ -54,7 +54,7 @@ const goodReviews = [
   },
   {
     title: "2名体制でサポートを受けられる場合がある",
-    body: "studio-tale等では、キャリアアドバイザーと採用プロジェクト担当の2名体制でサポートを受けられたという傾向の声が見られます（案件・時期による）。求人紹介と企業情報の両面から支援を受けられる点がメリットとされています。",
+    body: "HonNe等では、転職希望者を支援するキャリアアドバイザーと、企業と連絡を取る採用プロジェクト担当に分かれてサポートを受けられる点が紹介されています（案件・時期による）。求人紹介と企業情報の両面から支援を受けられる点がメリットとされています。",
   },
 ];
 
@@ -71,7 +71,7 @@ const badReviews = [
   },
   {
     title: "IT専門性がやや低いとの声",
-    body: "freeconsul等では、IT特化エージェントと比べると技術的な踏み込みが浅いと感じたという傾向の声が見られます。総合型ならではの特性です。",
+    body: "freeconsulやベストワーク等では、担当者の業界・技術の知識が不足していると感じたという声が紹介されています。総合型ならではの特性です。",
     cope: "技術の深い相談はIT特化のレバテックキャリアやGeeklyを併用します。dodaは求人数・全国対応・スカウトの広さを活かす役割と割り切ると使い分けやすくなります。",
   },
 ];
@@ -198,7 +198,7 @@ export default function DodaItReview() {
           doda(IT特化)の評判・口コミ【30代・40代エンジニア向け】
         </h1>
         <p className="text-slate-500 text-sm mb-6">
-          最終更新: 2026年11月16日 ｜ 国内最大級の総合型サービスの実力を口コミの傾向と公開データで検証
+          最終更新: 2026年12月15日 ｜ 国内最大級の総合型サービスの実力を口コミの傾向と公開データで検証
         </p>
         <p className="text-slate-600 text-sm leading-relaxed mb-4">
           doda（IT・エンジニア）はパーソルキャリアが運営する国内最大級の総合型転職サービスで、検索・エージェント・スカウトをまとめて使えるのが特徴です。本記事では「評判・口コミ」を口コミプラットフォームの傾向と公表データに基づいて、30代・40代エンジニアの視点で整理します。架空の体験談は掲載せず、出典のある情報のみを扱います。
@@ -208,7 +208,6 @@ export default function DodaItReview() {
           sources={[
             "doda（パーソルキャリア）公式",
             "決定年収レポート（2025年5月公表）",
-            "studio-tale",
             "best-w",
             "freeconsul",
             "HonNe",
@@ -482,12 +481,9 @@ export default function DodaItReview() {
         <section id="sources" className="mb-10 scroll-mt-20">
           <h2 className="text-xl font-bold text-slate-800 mb-4">評判・口コミの参照元</h2>
           <p className="text-sm text-slate-600 mb-4 leading-relaxed">
-            本記事の「良い評判／悪い評判の傾向」は、以下の口コミ・評判メディアで公開されているdoda（デューダ）の情報を参照し、傾向として要約したものです（原文・スコアの転載ではありません）。各リンクは2026年7月17日時点で実在を確認しています。
+            本記事の「良い評判／悪い評判の傾向」は、以下の口コミ・評判メディアで公開されているdoda（デューダ）の情報を参照し、傾向として要約したものです（原文・スコアの転載ではありません）。各リンクは2026年12月15日に再確認し、該当する記述があることを確かめています（当初参照していた studio-tale のページは12月15日に取得できなかったため、参照元から外しました）。
           </p>
           <ul className="space-y-2 text-sm text-slate-600">
-            <li>
-              <a href="https://studio-tale.co.jp/career-stories/guide/doda-review-and-features/" target="_blank" rel="nofollow noopener" className="text-petrol-deep underline hover:text-petrol">studio-tale（dodaの評判・特徴の解説ページ）</a>
-            </li>
             <li>
               <a href="https://www.best-w.com/reputations/10" target="_blank" rel="nofollow noopener" className="text-petrol-deep underline hover:text-petrol">ベストワーク（dodaエージェントサービスの口コミページ）</a>
             </li>
