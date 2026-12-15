@@ -6,9 +6,9 @@ import DataNote from "@/components/DataNote";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/company/google/" },
-  title: "Googleエンジニアの年収とレベル｜L3 約1,571万〜L6 約4,105万円（levels.fyi）・転職の選考【2026年】",
+  title: "グーグル（Google）日本の年収｜エンジニアはL3 約1,633万〜L6 約4,171万円・転職難易度と選考【2026年12月】",
   description:
-    "Google合同会社（日本法人）へのエンジニア転職を、公式採用情報とlevels.fyi・OpenWork等の集計値をもとに解説します。年収レンジ・選考フロー・面接の特徴・30代40代の現実までまとめました。",
+    "グーグル日本法人のエンジニアの年収を、レベル別の給与内訳（基本給・株式・賞与）で解説します。L3 約1,633万円、L4 約2,288万円、L5 約3,258万円、L6 約4,171万円です（levels.fyi・2026年11月26日更新）。株式の付与で年収が変わる仕組み、転職難易度、選考フローもまとめました。",
 };
 
 const toc = [
@@ -19,7 +19,7 @@ const toc = [
   { id: "salary", label: "年収データ（出典明記）" },
   { id: "flow", label: "選考フロー" },
   { id: "interview", label: "面接で重視される点" },
-  { id: "review", label: "口コミ傾向" },
+  { id: "review", label: "口コミサイトの集計値" },
   { id: "midage", label: "30代・40代から見たGoogle" },
   { id: "agents", label: "おすすめエージェント" },
   { id: "faq", label: "よくある質問" },
@@ -36,10 +36,11 @@ const basicData: [string, string][] = [
 ];
 
 const salaryRows: [string, string][] = [
-  ["L3（SWE II・若手）", "総報酬 中央値 約1,571万円（基本給約1,238万＋株式約206万＋賞与約128万／9件）"],
-  ["L4（SWE III）", "総報酬 中央値 約2,266万円（基本給約1,448万＋株式約603万＋賞与約216万／23件）"],
-  ["L5（Senior SWE）", "総報酬 中央値 約3,040万円（基本給約1,732万＋株式約1,092万＋賞与約216万／15件）"],
-  ["L6（Staff SWE）", "総報酬 中央値 約4,105万円（基本給約2,000万＋株式約1,659万＋賞与約446万／5件）"],
+  ["L3（SWE II・入口のレベル）", "平均 約1,633万円（基本給 約1,208万＋株式 約259万＋賞与等 約167万／7件）"],
+  ["L4（SWE III）", "平均 約2,288万円（基本給 約1,475万＋株式 約611万＋賞与等 約202万／24件）"],
+  ["L5（Senior SWE）", "平均 約3,258万円（基本給 約1,807万＋株式 約1,198万＋賞与等 約253万／13件）"],
+  ["L6（Staff SWE）", "平均 約4,171万円（基本給 約2,032万＋株式 約1,686万＋賞与等 約453万／5件）"],
+  ["L7（Senior Staff SWE）", "平均 約5,131万円（基本給 約1,858万＋株式 約2,766万＋賞与等 約507万／2件）"],
 ];
 
 const faqs = [
@@ -53,7 +54,15 @@ const faqs = [
   },
   {
     q: "ソフトウェアエンジニアの年収はどのくらいですか？",
-    a: "Google日本法人は有価証券報告書を公表していないため平均年収の一次情報はありません。levels.fyi（2026年10月15日時点）の日本拠点ソフトウェアエンジニアの総報酬は中央値で約2,560万円、L3で約1,571万円、L6で約4,105万円です。RSU（株式報酬）の比率が高く、株価や成績で大きく変動する点に注意が必要です。",
+    a: "Google日本法人は有価証券報告書を公表していないため、平均年収の一次情報はありません。levels.fyi（2026年11月26日更新・ユーザー投稿集計）では、日本拠点のソフトウェアエンジニアの総報酬は中央値が約2,196万円、平均が約2,471万円です。レベル別の平均はL3で約1,633万円、L4で約2,288万円、L5で約3,258万円、L6で約4,171万円です。株式報酬の比率が高く、株価や付与額で大きく変動する点に注意が必要です。",
+  },
+  {
+    q: "グーグルの初任給はいくらですか？",
+    a: "公式に公表された初任給の金額は確認できませんでした。参考になるのは、levels.fyiでエンジニアの入口のレベルとされるL3の集計値です。日本拠点の平均は総報酬が約1,633万円、このうち基本給が約1,208万円（月あたり約101万円・当サイト計算）です。投稿は7件と少なく、新卒だけの値ではないため、目安としてご覧ください。",
+  },
+  {
+    q: "グーグルの年収は毎年上がりますか？",
+    a: "昇給額は公表されていません。注意したいのは株式報酬です。levels.fyiによると、Googleの主な株式の権利確定は4年間で38%・32%・20%・10%と、後半ほど少なくなる設計です。追加の付与や昇格がなければ、3年目以降は入社時の株式による収入が減ります。オファーを比較するときは、1年目の総額だけでなく4年分を年ごとに計算することをおすすめします。",
   },
   {
     q: "選考フローはどうなっていますか？",
@@ -69,7 +78,7 @@ const faqs = [
   },
   {
     q: "ワークライフバランスはどうですか？",
-    a: "OpenWorkの集計では月間平均残業が約16時間（業界平均より少なめ）と公開されており、フレックスや在宅、福利厚生の充実を評価する声が見られます。一方でチームや時期による差はあるため、面接の逆質問で配属チームの実態を確認することをおすすめします。",
+    a: "OpenWorkの社員クチコミ集計（2026年7月25日参照）では、月間の平均残業時間は約16時間とされています。投稿者の回答による値で、チームや時期による差があるため、面接の逆質問で配属チームの実態を確認することをおすすめします。",
   },
   {
     q: "応募ルートは何が一般的ですか？",
@@ -79,7 +88,7 @@ const faqs = [
 
 const sources = [
   "Google Careers 採用プロセス（公式）",
-  "levels.fyi（2026年10月15日時点・ユーザー投稿集計）",
+  "levels.fyi（2026年11月26日更新分・12月15日取得・ユーザー投稿集計）",
   "OpenWork グーグル合同会社（社員クチコミ集計）",
 ];
 
@@ -97,8 +106,8 @@ export default function GoogleCompanyPage() {
   return (
     <>
       <ArticleJsonLd
-        title="Google Japan エンジニア転職ガイド【2026年版】"
-        description="Google合同会社（日本法人）へのエンジニア転職を、公式採用情報とlevels.fyi・OpenWork等の集計値をもとに解説します。年収レンジ・選考フロー・面接の特徴・30代40代の現実までまとめました。"
+        title="グーグル（Google）日本法人の年収と転職｜エンジニアのレベル別給料・難易度・選考"
+        description="グーグル日本法人のエンジニアの年収を、レベル別の給与内訳（基本給・株式・賞与）で解説します。L3 約1,633万円、L4 約2,288万円、L5 約3,258万円、L6 約4,171万円です（levels.fyi・2026年11月26日更新）。株式の付与で年収が変わる仕組み、転職難易度、選考フローもまとめました。"
         url="/company/google/"
       />
       <script
@@ -115,17 +124,17 @@ export default function GoogleCompanyPage() {
 
       <article className="max-w-4xl mx-auto px-4 py-10">
         <h1 className="text-2xl md:text-3xl font-bold text-slate-800 mb-4">
-          Google Japan（Google合同会社）エンジニア転職ガイド【2026年版】
+          グーグル（Google）日本法人の年収と転職｜エンジニアのレベル別給料・難易度・選考
         </h1>
         <p className="text-slate-500 text-sm mb-6">
-          最終更新: 2026年11月11日 ｜ 公式採用情報＋levels.fyi・OpenWork集計値で読み解く外資ITトップ企業
+          最終更新: 2026年12月15日 ｜ 公式採用情報＋levels.fyi・OpenWork集計値で読み解く外資ITトップ企業
         </p>
 
         {/* 直答box (P0/company年収) */}
         <div className="bg-petrol-soft border-l-4 border-petrol-deep rounded-r-xl p-6 mb-6">
           <h2 className="text-lg font-bold text-slate-900 mb-2">【直答】Google（グーグル）日本法人の年収は？</h2>
-          <p className="text-sm leading-7 text-slate-700 mb-3"><strong>Google日本法人は有価証券報告書を公表しておらず公式の平均年収は非公表です。levels.fyi（2026年10月15日時点）のソフトウェアエンジニア総報酬は中央値 約2,560万円が目安です。</strong></p>
-          <ul className="text-sm leading-7 text-slate-700 space-y-1.5"><li>・総報酬の中央値 約2,560万円です（levels.fyi・2026年10月15日時点、日本拠点SWE集計・レベル別52件）。L3 約1,571万円、L4 約2,266万円、L5 約3,040万円、L6 約4,105万円です。</li><li>・会社全体の平均年収 約1,719万円、開発職 約2,151万円です（OpenWork・社員クチコミ集計）。</li><li>・いずれもユーザー投稿ベースの集計値です。RSU（株式報酬）比率が高く、株価・付与額・入社時期で実受取額は大きく変動します。</li></ul>
+          <p className="text-sm leading-7 text-slate-700 mb-3"><strong>Google日本法人は有価証券報告書を公表しておらず公式の平均年収は非公表です。levels.fyi（2026年11月26日更新）のソフトウェアエンジニアの総報酬は、中央値 約2,196万円・平均 約2,471万円が目安です。</strong></p>
+          <ul className="text-sm leading-7 text-slate-700 space-y-1.5"><li>・エンジニアの給料はレベルで決まります。平均は<strong>L3 約1,633万円、L4 約2,288万円、L5 約3,258万円、L6 約4,171万円</strong>です（levels.fyi・日本拠点の投稿51件をレベル別に集計した値）。</li><li>・このうち基本給はL3で約1,208万円、L6で約2,032万円です。上のレベルほど株式の割合が大きくなり、L6では総報酬の約4割を占めます。</li><li>・会社全体の平均年収 約1,719万円、開発職 約2,151万円です（OpenWork・社員クチコミ集計）。</li><li>・いずれもユーザー投稿ベースの集計値です。RSU（株式報酬）比率が高く、株価・付与額・入社時期で実受取額は大きく変動します。</li></ul>
         </div>
 
         <p className="text-slate-700 leading-relaxed mb-6">
@@ -137,7 +146,7 @@ export default function GoogleCompanyPage() {
           年収は有価証券報告書のような一次情報が存在しないため、出典・時点・変動が大きい旨を必ず添えて記載しています。
         </p>
 
-        <DataNote surveyedAt="2026年10月" sources={sources} />
+        <DataNote surveyedAt="2026年12月" sources={sources} />
 
         {/* 目次 */}
         <nav className="bg-slate-50 border border-slate-200 rounded-xl p-5 mb-10">
@@ -249,7 +258,7 @@ export default function GoogleCompanyPage() {
           </p>
           <ul className="space-y-2 text-sm text-slate-700 mb-5">
             <li>
-              ・<strong>levels.fyi（2026年10月15日時点・日本拠点のソフトウェアエンジニア集計）</strong>：総報酬の中央値 約2,560万円、L3 約1,571万円、L6 約4,105万円です。基本給＋RSU＋ボーナスの合計値です。
+              ・<strong>levels.fyi（2026年11月26日更新・日本拠点のソフトウェアエンジニア集計）</strong>：総報酬の中央値 約2,196万円、平均 約2,471万円です。基本給・1年目に権利が確定する株式・賞与・入社一時金の合計値です。
             </li>
             <li>
               ・<strong>OpenWork（旧Vorkers・グーグル合同会社の社員クチコミ集計）</strong>：会社全体の平均年収 約1,719万円、開発職 約2,151万円という集計値が公開されています。
@@ -274,8 +283,23 @@ export default function GoogleCompanyPage() {
             </table>
           </div>
           <p className="text-xs text-slate-400 mt-2">
-            出典：levels.fyi（2026年10月15日時点・ユーザー投稿集計・1ドル=158.493円換算）。RSUの株価変動・付与額・入社時期で実受取額は大きく動きます。等級の呼称・境界は公式に公開されたものではなく目安です。
+            出典：levels.fyi（2026年11月26日更新分を12月15日に取得・ユーザー投稿集計・同サイトの1ドル=161.039円換算）。万円未満を四捨五入しているため、内訳の合計は総額と一致しない場合があります。直近12か月の投稿は3件のみで、L6は5件、L7は2件と少ないため幅を持ってご覧ください。前回（2026年10月15日取得）の中央値は約2,560万円でした。投稿の構成と集計対象が変わると数値も動くため、差をそのまま年収の増減とは読めません。RSUの株価変動・付与額・入社時期で実受取額は大きく動きます。等級の呼称・境界は公式に公開されたものではなく目安です。
           </p>
+
+          <h3 className="text-lg font-bold text-slate-800 mt-8 mb-3">株式報酬は4年間で減っていく設計です</h3>
+          <p className="text-slate-700 text-sm leading-relaxed mb-3">
+            levels.fyiによると、Googleの主な株式の権利確定は<strong>1年目38%・2年目32%・3年目20%・4年目10%</strong>です。上の表の株式は1年目の金額のため、4年間ずっと同じ年収が続くわけではありません。L5の平均値で、追加の付与・昇給・株価の変動がないと仮定して当サイトが試算すると、次のとおりです。
+          </p>
+          <div className="overflow-x-auto mb-2">
+            <table className="w-full text-sm border-collapse min-w-[480px]">
+              <thead><tr className="bg-slate-100">{["", "1年目", "2年目", "3年目", "4年目"].map((h) => (<th key={h} className="text-left px-3 py-2 border border-slate-200 font-medium">{h}</th>))}</tr></thead>
+              <tbody>
+                <tr><td className="px-3 py-2 border border-slate-200">株式（L5）</td><td className="px-3 py-2 border border-slate-200">約1,198万円</td><td className="px-3 py-2 border border-slate-200">約1,009万円</td><td className="px-3 py-2 border border-slate-200">約631万円</td><td className="px-3 py-2 border border-slate-200">約315万円</td></tr>
+                <tr className="bg-slate-50"><td className="px-3 py-2 border border-slate-200">総報酬（L5）</td><td className="px-3 py-2 border border-slate-200">約3,258万円</td><td className="px-3 py-2 border border-slate-200">約3,069万円</td><td className="px-3 py-2 border border-slate-200">約2,691万円</td><td className="px-3 py-2 border border-slate-200">約2,375万円</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-slate-500 mb-4">※当サイトの試算です。表の平均値には在籍者の年収も含まれるため、厳密な付与総額ではありません。実際には毎年の追加付与や昇給があり得ます。オファーの際は、適用される権利確定のスケジュールをリクルーターにご確認ください。</p>
 
           {/* 外資IT3社 年収横断比較（levels.fyi日本拠点・2026年10月15日時点） */}
           <h3 className="text-lg font-bold text-slate-800 mt-8 mb-3">外資IT3社の年収を横断比較（levels.fyi・日本拠点SWE）</h3>
@@ -308,7 +332,7 @@ export default function GoogleCompanyPage() {
             </table>
           </div>
           <p className="text-xs text-slate-400 mt-2">
-            出典：levels.fyi 各社「Japan」ロケーションのSoftware Engineer/SDE集計（2026年10月15日時点・ユーザー投稿ベースの中央値）。Amazonは基本給比率が高くRSUは4年バックローデッド、Google/Microsoftは株式（RSU）比率が高いなど、同じ総報酬でも内訳の構造が異なります。いずれも実受取額は株価・付与額・入社時期で変動します。
+            出典：levels.fyi 各社「Japan」ロケーションのSoftware Engineer/SDE集計（2026年10月15日時点・ユーザー投稿ベースの中央値）。Amazonは基本給比率が高くRSUは4年バックローデッド、Google/Microsoftは株式（RSU）比率が高いなど、同じ総報酬でも内訳の構造が異なります。いずれも実受取額は株価・付与額・入社時期で変動します。3社を同じ日の値で比べるため、この表だけは10月15日時点の値を載せています（Googleの最新値は上の表をご覧ください）。
           </p>
 
           <p className="text-slate-600 text-sm mt-4">
@@ -359,29 +383,15 @@ export default function GoogleCompanyPage() {
 
         {/* 口コミ */}
         <section id="review" className="mb-12 scroll-mt-20">
-          <h2 className="text-xl font-bold text-slate-800 mb-4">口コミサイトでの評判傾向</h2>
+          <h2 className="text-xl font-bold text-slate-800 mb-4">口コミサイト（OpenWork）の集計値</h2>
           <p className="text-slate-700 text-sm leading-relaxed mb-3">
-            OpenWork（グーグル合同会社）の社員クチコミ集計では、次のような傾向が見られます（原文転載ではなく出典に基づく傾向要約です）。
+            OpenWork（グーグル合同会社）の社員クチコミ集計で、数値として確認できた項目は次のとおりです。口コミ本文の傾向は、件数を示せる形で確認できていないため掲載していません。
           </p>
-          <div className="grid md:grid-cols-2 gap-4">
-            <div className="border border-emerald-200 bg-emerald-50 rounded-lg p-5">
-              <h3 className="font-bold text-emerald-800 text-sm mb-2">良い評判の傾向</h3>
-              <ul className="space-y-1 text-sm text-emerald-900">
-                <li>・月間平均残業が約16時間と少なめという集計値</li>
-                <li>・フレックス・在宅・福利厚生の充実を評価する声</li>
-                <li>・優秀な同僚と働ける刺激的な環境という声</li>
-              </ul>
-            </div>
-            <div className="border border-amber-200 bg-amber-50 rounded-lg p-5">
-              <h3 className="font-bold text-amber-800 text-sm mb-2">気になる点の傾向</h3>
-              <ul className="space-y-1 text-sm text-amber-900">
-                <li>・成長を求めて3〜5年で次へ移る人も多く、人材の流動性が高いとの声があります</li>
-                <li>・組織変更・プロダクト方針変更の影響を受けることがあります</li>
-                <li>・成果へのプレッシャーはチーム差が大きいとの声があります</li>
-              </ul>
-            </div>
-          </div>
-          <p className="text-xs text-slate-400 mt-2">出典：OpenWork グーグル合同会社（社員クチコミ集計・2026年7月25日時点参照）。</p>
+          <ul className="space-y-1 text-sm text-slate-700">
+            <li>・月間の平均残業時間：約16時間</li>
+            <li>・回答者の平均年収：会社全体 約1,719万円、開発職 約2,151万円</li>
+          </ul>
+          <p className="text-xs text-slate-500 mt-2">出典：OpenWork グーグル合同会社（社員クチコミ集計・2026年7月25日参照）。投稿者の回答による値です。</p>
         </section>
 
         {/* 30-40代視点 */}

@@ -6,16 +6,16 @@ import DataNote from "@/components/DataNote";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/area/fukuoka/" },
-  title: "福岡のIT転職事情【2026年】スタートアップとリモート移住の選択肢",
+  title: "福岡のIT転職｜エンジニアの年収目安は約517万〜781万円・移住とエージェント4社【2026年】",
   description:
-    "福岡のIT・Webエンジニア転職を解説します。スタートアップ支援で知られる都市の特徴、働き方の選択肢、年代別年収の考え方、エリア対応エージェント、移住の進め方を30代・40代向けに整理します。",
+    "福岡のIT転職を、厚生労働省の統計から解説します。福岡県の年収目安はソフトウェア作成者が約517万円、システムコンサルタント・設計者が約781万円です。東京・大阪・熊本との比較、働き方、移住の進め方、対応エージェント4社を整理しました。",
 };
 
 const toc = [
   { id: "conclusion", label: "福岡IT転職市場の特徴" },
   { id: "market", label: "福岡のIT企業集積と特徴" },
   { id: "workstyle", label: "働き方の選択肢（移住×リモート含む）" },
-  { id: "salary", label: "年収の考え方（年代別データ）" },
+  { id: "salary", label: "福岡のITエンジニアの年収（統計データ）" },
   { id: "agents", label: "福岡エリアに対応するエージェント" },
   { id: "howto", label: "転職・移住の進め方" },
   { id: "fit", label: "福岡転職が向いている人・向いていない人" },
@@ -73,7 +73,7 @@ const agents = [
 const faqs = [
   {
     q: "福岡のITエンジニアの年収はどのくらいですか？",
-    a: "福岡エリア限定の公的平均年収データは限られます。参考値として、レバテックが公表する正社員SEの年代別平均年収（2025年・全国）では30代で約499万円、40代で約618万円とされています。福岡は住居費を抑えやすいエリアのため、同じ額面でも可処分所得に差が出やすい点を踏まえて考えるのが現実的です。",
+    a: "厚生労働省「令和7年賃金構造基本統計調査」の都道府県別・職種別の表から当サイトが算出した福岡県の年収の目安は、ソフトウェア作成者が約517万円（全国約579万円・47都道府県で25位）、システムコンサルタント・設計者が約781万円（全国約889万円・11位）、その他の情報処理・通信技術者が約559万円（全国約610万円・23位）です。福岡市だけの値は公表されていません。いずれも平均値で、提示額はスキルや経験によって異なります。",
   },
   {
     q: "福岡がスタートアップに前向きな都市と言われるのはなぜですか？",
@@ -115,8 +115,8 @@ export default function FukuokaAreaPage() {
   return (
     <>
       <ArticleJsonLd
-        title="福岡のIT転職事情【2026年】スタートアップとリモート移住の選択肢"
-        description="福岡のIT・Webエンジニア転職を解説します。スタートアップ支援で知られる都市の特徴、働き方の選択肢、年代別年収の考え方、エリア対応エージェント、移住の進め方を紹介します。"
+        title="福岡のIT転職｜エンジニアの年収目安は約517万〜781万円・移住とエージェント4社【2026年】"
+        description="福岡のIT転職を、厚生労働省の統計から解説します。職種別の年収を東京・大阪・熊本と比較し、働き方、移住の進め方、対応エージェントを整理しました。"
         url="/area/fukuoka/"
       />
       <script
@@ -133,10 +133,10 @@ export default function FukuokaAreaPage() {
 
       <article className="max-w-4xl mx-auto px-4 py-10">
         <h1 className="text-2xl md:text-3xl font-bold text-slate-800 mb-4">
-          福岡のIT転職事情【2026年】スタートアップとリモート移住の選択肢
+          福岡のIT転職｜エンジニアの年収目安は約517万〜781万円・移住とエージェント4社【2026年】
         </h1>
         <p className="text-slate-500 text-sm mb-6">
-          最終更新: 2026年6月 | 福岡エリアのIT転職ガイド
+          最終更新: 2026年12月15日 | 福岡エリアのIT転職ガイド
         </p>
 
         <section className="mb-8">
@@ -146,8 +146,9 @@ export default function FukuokaAreaPage() {
         </section>
 
         <DataNote
-          surveyedAt="2026年6月"
+          surveyedAt="2026年12月"
           sources={[
+            "厚生労働省「令和7年賃金構造基本統計調査」都道府県別第3表（職種（特掲）・産業計・男女計）",
             "レバテック公表の年代別平均年収（2025年）",
             "経済産業省 IT人材需給に関する調査（2019年3月公表）",
             "各エージェント公式・転職メディア集計",
@@ -162,6 +163,8 @@ export default function FukuokaAreaPage() {
               福岡のIT転職は「スタートアップ・自社開発を志向するエンジニア」と「生活コストを抑えてQOLを上げたい移住希望者」の双方に選択肢が広い市場です。地元のWeb/スタートアップ求人と、首都圏のフルリモート求人を組み合わせて考えると、年収と働き方のバランスを取りやすくなります。
             </p>
             <ul className="text-sm text-blue-900 space-y-1.5">
+              <li>・<strong>福岡県の年収目安は、ソフトウェア作成者が約517万円、システムコンサルタント・設計者が約781万円</strong>です（令和7年賃金構造基本統計調査から当サイト算出・<a href="#salary" className="underline">年収の統計</a>）</li>
+              <li>・IT関連3職種の働き手は約2.7万人で、全国5位の規模です</li>
               <li>・スタートアップ支援で知られ、Web/自社開発のコミュニティが活発です</li>
               <li>・住居費を抑えやすく、可処分所得の観点で移住先としての利点があります</li>
               <li>・首都圏フルリモート求人を併用すれば年収水準の選択肢が広がります</li>
@@ -248,9 +251,49 @@ export default function FukuokaAreaPage() {
 
         {/* 年収 */}
         <section id="salary" className="mb-10 scroll-mt-20">
-          <h2 className="text-xl font-bold text-slate-800 mb-4">年収の考え方（年代別データ）</h2>
+          <h2 className="text-xl font-bold text-slate-800 mb-4">福岡のITエンジニアの年収（統計データ）</h2>
           <p className="text-slate-600 leading-relaxed mb-4">
-            福岡エリア固有の平均年収を断定できる公的データは限られます。ここでは、レバテックが公表する正社員SEの年代別平均年収（2025年・全国）を参考値として示します。エリア・領域・スキルによって実際の提示額は上下する点に留意してください。
+            厚生労働省の賃金構造基本統計調査には、都道府県別・職種別の賃金の表があります。当サイトでは令和7年調査の都道府県別第3表から、IT関連の3職種について福岡県と全国、主要な都府県の値を抜き出し、年収の目安を算出しました。福岡市だけの値は公表されていないため、福岡県の値です。
+          </p>
+          <div className="overflow-x-auto mb-2">
+            <table className="w-full text-sm border-collapse min-w-[640px]">
+              <thead>
+                <tr className="bg-slate-100">
+                  <th className="text-left px-3 py-3 border border-slate-200 font-medium">地域</th>
+                  <th className="text-left px-3 py-3 border border-slate-200 font-medium">ソフトウェア作成者</th>
+                  <th className="text-left px-3 py-3 border border-slate-200 font-medium">システムコンサルタント・設計者</th>
+                  <th className="text-left px-3 py-3 border border-slate-200 font-medium">その他の情報処理・通信技術者</th>
+                  <th className="text-left px-3 py-3 border border-slate-200 font-medium">3職種の労働者数（推計）</th>
+                </tr>
+              </thead>
+              <tbody>
+                {([
+                  { area: "福岡", hl: true, sw: "約517万円（37.9歳）", sc: "約781万円（45.5歳）", ot: "約559万円（42.1歳）", n: "約2.7万人（全国の2.2%）" },
+                  { area: "全国", sw: "約579万円（37.1歳）", sc: "約889万円（38.3歳）", ot: "約610万円（42.2歳）", n: "約120.7万人" },
+                  { area: "東京", href: "/area/tokyo/", sw: "約592万円（36.1歳）", sc: "約953万円（35.7歳）", ot: "約654万円（42.7歳）", n: "約66.9万人（全国の55.4%）" },
+                  { area: "大阪", href: "/area/osaka/", sw: "約552万円（36.6歳）", sc: "約713万円（39.5歳）", ot: "約584万円（42.3歳）", n: "約9.8万人（全国の8.1%）" },
+                  { area: "愛知", href: "/area/nagoya/", sw: "約614万円（39.1歳）", sc: "約723万円（36.6歳）", ot: "約624万円（40.7歳）", n: "約6.3万人（全国の5.2%）" },
+                  { area: "熊本", href: "/area/kumamoto/", sw: "約618万円（40.2歳）", sc: "約718万円（50.5歳）", ot: "約509万円（45.0歳）", n: "約0.4万人（全国の0.3%）" },
+                ] as { area: string; href?: string; hl?: boolean; sw: string; sc: string; ot: string; n: string }[]).map((r, i) => (
+                  <tr key={i} className={r.hl ? "bg-blue-50" : i % 2 === 0 ? "bg-white" : "bg-slate-50"}>
+                    <td className="px-3 py-2 border border-slate-200 font-bold">{r.href ? <Link href={r.href} className="text-petrol hover:underline">{r.area}</Link> : r.area}</td>
+                    <td className="px-3 py-2 border border-slate-200">{r.sw}</td>
+                    <td className="px-3 py-2 border border-slate-200">{r.sc}</td>
+                    <td className="px-3 py-2 border border-slate-200">{r.ot}</td>
+                    <td className="px-3 py-2 border border-slate-200">{r.n}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-slate-500 mb-4">
+            出典: 厚生労働省「令和7年賃金構造基本統計調査」都道府県別第3表（一般労働者・産業計・男女計／e-Stat 統計表ID 000040421195〜000040421198、2026年12月14日取得）。年収の目安は「きまって支給する現金給与額×12＋年間賞与その他特別給与額」で当サイトが算出しました（括弧内は平均年齢）。きまって支給する現金給与額には残業代などの超過労働給与を含みます。労働者数は調査結果からの推計値で、労働者数の少ない県は値が振れやすい点にご注意ください。
+          </p>
+          <p className="text-slate-600 leading-relaxed mb-4">
+            福岡は、<strong>職種によって全国との差が大きく異なります</strong>。ソフトウェア作成者は約517万円で47都道府県中25位と、東京（約592万円）より約75万円低い水準です。システムコンサルタント・設計者は約781万円で11位ですが、平均年齢が45.5歳と全国（38.3歳）より高く、経験を積んだ層の値である点に注意が必要です。
+          </p>
+          <p className="text-slate-600 leading-relaxed mb-4">
+            IT関連3職種の働き手は約2.7万人で、東京・神奈川・大阪・愛知に次ぐ全国5位です。移住を検討する場合、東京との差の約75万円（ソフトウェア作成者の平均値どうしの比較）を、家賃などの支出の差と比べることが1つの判断材料になります。以下は、年代別の水準を確認するための全国の参考値（レバテック公表・2025年）です。
           </p>
           <div className="overflow-x-auto mb-3">
             <table className="w-full text-sm border-collapse min-w-[560px]">
