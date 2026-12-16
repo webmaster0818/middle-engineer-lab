@@ -19,7 +19,7 @@ const toc = [
   { id: "salary", label: "年収データ（出典明記）" },
   { id: "flow", label: "選考フロー" },
   { id: "interview", label: "面接で重視される点（OLP）" },
-  { id: "review", label: "口コミ傾向" },
+  { id: "review", label: "AWSの評判（評点と件数）" },
   { id: "midage", label: "30代・40代から見たAmazon" },
   { id: "agents", label: "おすすめエージェント" },
   { id: "faq", label: "よくある質問" },
@@ -69,7 +69,7 @@ const faqs = [
   },
   {
     q: "ワークライフバランスはどうですか？",
-    a: "OpenWorkの口コミでは「有給消化率が高い」「働きやすい」という声がある一方、職種・部署・時期（大型イベント前など）で負荷が変わるとの指摘もあります。配属チームの実態を面接の逆質問で確認するのがおすすめです。",
+    a: "AWSジャパンについては、OpenWorkの集計値で月間残業時間20.1時間・有給休暇消化率77.6%です（回答者366人・2026年11月26日確認）。投稿の集計値で、会社の公表値ではありません。配属チームの実態を面接の逆質問で確認するのがおすすめです。",
   },
   {
     q: "英語は必須ですか？",
@@ -81,7 +81,7 @@ const sources = [
   "AWS 採用プロセスのサポート（公式）",
   "Amazon Our Leadership Principles（公式）",
   "levels.fyi（2026年10月15日時点・ユーザー投稿集計）",
-  "OpenWork アマゾンジャパン／AWSジャパン（社員クチコミ集計）",
+  "OpenWork アマゾン ウェブ サービス ジャパン合同会社（2026年11月26日確認）",
 ];
 
 export default function AmazonCompanyPage() {
@@ -342,29 +342,32 @@ export default function AmazonCompanyPage() {
 
         {/* 口コミ */}
         <section id="review" className="mb-12 scroll-mt-20">
-          <h2 className="text-xl font-bold text-slate-800 mb-4">口コミサイトでの評判傾向</h2>
+          <h2 className="text-xl font-bold text-slate-800 mb-4">AWSの評判：口コミサイトの評点と件数</h2>
           <p className="text-slate-700 text-sm leading-relaxed mb-3">
-            OpenWork（アマゾンジャパン／AWSジャパン）の社員クチコミ集計では、次の傾向が見られます（出典に基づく傾向要約です）。
+            AWSジャパン（アマゾン ウェブ サービス ジャパン合同会社）のOpenWorkでの社員による会社評価スコアは<strong>4.46</strong>です（回答者366人・社員クチコミ1,733件・2026年11月26日確認）。同ページの集計値では、月間残業時間は20.1時間、有給休暇消化率は77.6%です。評価項目では待遇と法令順守が高く、人材の長期育成が最も低い結果でした。
           </p>
-          <div className="grid md:grid-cols-2 gap-4">
-            <div className="border border-emerald-200 bg-emerald-50 rounded-lg p-5">
-              <h3 className="font-bold text-emerald-800 text-sm mb-2">良い評判の傾向</h3>
-              <ul className="space-y-1 text-sm text-emerald-900">
-                <li>・有給消化率が高く福利厚生が充実しているという声</li>
-                <li>・優秀な同僚が多く成長機会があるという声</li>
-                <li>・残業を強制されにくい部署もあるという声</li>
-              </ul>
-            </div>
-            <div className="border border-amber-200 bg-amber-50 rounded-lg p-5">
-              <h3 className="font-bold text-amber-800 text-sm mb-2">気になる点の傾向</h3>
-              <ul className="space-y-1 text-sm text-amber-900">
-                <li>・職種・部署で負荷の差が大きいとの指摘</li>
-                <li>・成果・目標（クォータ等）へのプレッシャーを指摘する声</li>
-                <li>・タスク管理次第で繁忙度が変わるという声</li>
-              </ul>
-            </div>
+          <div className="bg-slate-50 rounded-xl border border-slate-200 overflow-hidden mb-3">
+            <table className="w-full text-sm">
+              <tbody>
+                {[
+                  ["法令順守意識", "4.8（5点満点）"],
+                  ["待遇面の満足度", "4.7（5点満点）"],
+                  ["社員の士気", "4.5（5点満点）"],
+                  ["風通しの良さ", "4.4（5点満点）"],
+                  ["人事評価の適正感", "4.4（5点満点）"],
+                  ["20代成長環境", "4.1（5点満点）"],
+                  ["社員の相互尊重", "3.9（5点満点）"],
+                  ["人材の長期育成", "3.1（5点満点）"],
+                ].map(([label, value], i) => (
+                  <tr key={label} className={i % 2 === 0 ? "bg-white" : "bg-slate-50"}>
+                    <th className="px-4 py-3 text-left font-medium text-slate-700 w-1/3 border-b border-slate-200 align-top">{label}</th>
+                    <td className="px-4 py-3 text-slate-600 border-b border-slate-200">{value}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
           </div>
-          <p className="text-xs text-slate-400 mt-2">出典：OpenWork アマゾンジャパン合同会社／AWSジャパン合同会社（社員クチコミ集計・2026年7月25日時点参照）。</p>
+          <p className="text-xs text-slate-400 mt-2">出典：OpenWork アマゾン ウェブ サービス ジャパン合同会社（2026年11月26日確認）。投稿者の主観にもとづく集計です。アマゾンジャパン合同会社（リテール部門など）の評点は当サイトで確認できていないため、掲載していません。職種別の情報は<Link href="/company/aws-japan/" className="underline">AWSジャパンのページ</Link>で整理しています。</p>
         </section>
 
         {/* 30-40代視点 */}

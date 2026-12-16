@@ -6,9 +6,9 @@ import DataNote from "@/components/DataNote";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/skill/data-scientist/" },
-  title: "データサイエンティスト転職の進め方｜年収・未経験ルート【2026年】",
+  title: "データサイエンティストの年収と転職【2026年12月】doda588万円・job tag611.9万円",
   description:
-    "データサイエンティストの転職市場を2026年6月時点の公的データで整理します。厚労省job tagの平均年収611.9万円、求められる経験レベル、求人の探し方、エンジニアからの転向・未経験参入ルートまで実務目線で解説します。",
+    "データサイエンティストの平均年収は、doda 2026年版で588万円（前年539万円）、厚生労働省 job tagで611.9万円です。2つの公表値の違い、求められる経験、エンジニアからの転向や未経験からの入り方、求人の探し方を出典つきで解説します。",
 };
 
 const toc = [
@@ -35,7 +35,7 @@ const skillTable = [
 const faqs = [
   {
     q: "データサイエンティストの平均年収は？",
-    a: "厚生労働省 job tagの「データサイエンティスト」職業区分では平均年収611.9万円・平均年齢43.9歳（令和7年賃金構造基本統計調査の結果を加工）と公表されています。年代別の目安としては、レバテック公表の正社員SE年収（2025年）で20代約378万円・30代約499万円・40代約618万円が参考になります。外資系ITやAIスタートアップなど、データ活用が事業の中核の企業ではこれより高い水準も見られます。",
+    a: "doda「平均年収ランキング2026」では588万円（前年539万円・2026年12月14日発表）です。厚生労働省 job tagの「データサイエンティスト」職業区分では平均年収611.9万円・平均年齢43.9歳（令和7年賃金構造基本統計調査の結果を加工）と公表されています。年代別の目安としては、レバテック公表の正社員SE年収（2025年）で20代約378万円・30代約499万円・40代約618万円が参考になります。外資系ITやAIスタートアップなど、データ活用が事業の中核の企業ではこれより高い水準も見られます。",
   },
   {
     q: "未経験からデータサイエンティストになれる？",
@@ -77,8 +77,8 @@ export default function DataScientistPage() {
   return (
     <>
       <ArticleJsonLd
-        title="データサイエンティスト転職の進め方｜年収・未経験ルート【2026年】"
-        description="データサイエンティストの転職市場を2026年6月時点の公的データで整理します。厚労省job tagの平均年収611.9万円、求められる経験レベル、求人の探し方、エンジニアからの転向・未経験参入ルートまで実務目線で解説します。"
+        title="データサイエンティストの年収と転職【2026年12月】doda588万円・job tag611.9万円"
+        description="データサイエンティストの平均年収は、doda 2026年版で588万円（前年539万円）、厚生労働省 job tagで611.9万円です。2つの公表値の違い、求められる経験、エンジニアからの転向や未経験からの入り方、求人の探し方を出典つきで解説します。"
         url="/skill/data-scientist/"
       />
       <script
@@ -95,20 +95,36 @@ export default function DataScientistPage() {
 
       <article className="max-w-4xl mx-auto px-4 py-10">
         <h1 className="text-2xl md:text-3xl font-bold text-slate-800 mb-4">
-          データサイエンティスト転職の進め方｜年収・未経験ルート【2026年】
+          データサイエンティストの年収と転職の進め方【2026年12月】
         </h1>
         <p className="text-slate-500 text-sm mb-6">
-          最終更新: 2026年6月 | データサイエンティストの転職市場を公的データと年代別データで整理
+          最終更新: 2026年12月 | データサイエンティストの転職市場を公的データと年代別データで整理
         </p>
 
         <DataNote
-          surveyedAt="2026年6月"
+          surveyedAt="2026年12月16日（doda）／2026年6月（その他）"
           sources={[
             "厚生労働省 job tag「データサイエンティスト」（令和7年賃金構造基本統計調査の結果を加工）",
+            "パーソルキャリア doda 平均年収ランキング2026（2026年12月14日発表）",
             "レバテック公表 年代別平均年収（2025年）",
             "経済産業省「IT人材需給に関する調査」（2019年3月公表）",
           ]}
         />
+
+        <div className="bg-petrol-soft border-l-4 border-petrol-deep rounded-r-xl p-6 mb-6">
+          <h2 className="text-lg font-bold text-slate-900 mb-2">【直答】データサイエンティストの年収は？</h2>
+          <p className="text-sm leading-7 text-slate-700 mb-3">
+            <strong>公表値では588万〜636万円が目安です。</strong>調査の対象が異なるため、3つを並べて確認してください。
+          </p>
+          <ul className="text-sm leading-7 text-slate-700 space-y-1.5">
+            <li>・doda「データサイエンティスト」（技術系 IT/通信）：588万円。前年の539万円から49万円増えました。</li>
+            <li>・doda「データアナリスト／データサイエンティスト」（企画／管理系）：636万円。前年は607万円です。</li>
+            <li>・厚生労働省 job tag：611.9万円（平均年齢43.9歳・令和7年賃金構造基本統計調査の結果を加工）。</li>
+          </ul>
+          <p className="text-xs text-slate-500 mt-2">
+            出典：パーソルキャリア「<a href="https://www.persol-career.co.jp/newsroom/news/research/2026/20261214_2402/" target="_blank" rel="noopener noreferrer" className="underline">平均年収ランキング2026</a>」（2026年12月14日発表・対象2025年9月〜2026年8月）、厚生労働省 job tag。企画側でデータ活用を担う職種のほうが、技術側より48万円高い結果でした。
+          </p>
+        </div>
 
         {/* 目次 */}
         <nav className="bg-slate-50 border border-slate-200 rounded-xl p-5 mb-10">

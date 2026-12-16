@@ -4,9 +4,9 @@ import Breadcrumb from "@/components/Breadcrumb";
 import ArticleJsonLd from "@/components/ArticleJsonLd";
 import DataNote from "@/components/DataNote";
 
-const PAGE_TITLE = "ITエンジニア職種別 年収ランキング【2026年・公表値準拠】PM・データサイエンティスト・SEまで比較";
+const PAGE_TITLE = "ITエンジニア職種別 年収ランキング【2026年12月発表の最新版】PM726万円・SEまで比較";
 const PAGE_DESC =
-  "ITエンジニアの職種別の平均年収を、doda平均年収ランキング2025と求人ボックス給料ナビ（2026年6月時点）の公表値だけで比較します。プロジェクトマネージャー・データサイエンティスト・インフラ・フロントエンド・SE/PGなど、職種で年収がどう変わるかが出典を明記して分かる年収データベースです。";
+  "ITエンジニアの平均年収を職種別に比較します。doda「平均年収ランキング2026」（2026年12月発表）ではPM726万円、プリセールス698万円、データサイエンティスト588万円です。求人ボックス給料ナビの値も並べ、出典によって差が出る理由を説明します。";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/salary/job-type-salary/" },
@@ -14,21 +14,21 @@ export const metadata: Metadata = {
   description: PAGE_DESC,
 };
 
-// doda「平均年収ランキング2025」技術系です（IT/通信）。対象期間2024年9月〜2025年8月末です。
-// 出典: パーソルキャリア doda https://doda.jp/guide/heikin/syokusyu/ / プレスリリース2025-12-01
-const dodaRows = [
-  { job: "プロジェクトマネジャー", salary: 707 },
-  { job: "セキュリティコンサルタント／アナリスト", salary: 649 },
-  { job: "プリセールス", salary: 642 },
-  { job: "IT戦略／システム企画", salary: 614 },
-  { job: "ITコンサルタント", salary: 601 },
-  { job: "研究開発", salary: 587 },
-  { job: "データサイエンティスト", salary: 539 },
-  { job: "セキュリティエンジニア", salary: 497 },
-  { job: "システム開発／運用", salary: 489 },
-  { job: "サーバーエンジニア", salary: 469 },
-  { job: "ネットワークエンジニア", salary: 455 },
-  { job: "SE／プログラマ", salary: 435 },
+// doda「平均年収ランキング2026」（2026-12-14発表・対象2025年9月〜2026年8月）。公式リリースの職種別上位50位の表から技術系（IT/通信）を転記。50位以下は2025年版のみ
+// 出典: https://www.persol-career.co.jp/newsroom/news/research/2026/20261214_2402/
+const dodaRows: { job: string; y26: number | null; y25: number }[] = [
+  { job: "プロジェクトマネジャー", y26: 726, y25: 707 },
+  { job: "プリセールス", y26: 698, y25: 642 },
+  { job: "セキュリティコンサルタント／アナリスト", y26: 682, y25: 649 },
+  { job: "IT戦略／システム企画", y26: 661, y25: 614 },
+  { job: "ITコンサルタント", y26: 654, y25: 601 },
+  { job: "研究開発", y26: 645, y25: 587 },
+  { job: "データサイエンティスト", y26: 588, y25: 539 },
+  { job: "セキュリティエンジニア", y26: null, y25: 497 },
+  { job: "システム開発／運用", y26: null, y25: 489 },
+  { job: "サーバーエンジニア", y26: null, y25: 469 },
+  { job: "ネットワークエンジニア", y26: null, y25: 455 },
+  { job: "SE／プログラマ", y26: null, y25: 435 },
 ];
 
 // 求人ボックス 給料ナビです（2026年6月時点・各ページ取得で確認）。出典: 求人ボックス 給料ナビ
@@ -48,7 +48,7 @@ const kyujinboxRows = [
 const faqs = [
   {
     q: "ITエンジニアで年収が高い職種はどれですか？",
-    a: "doda「平均年収ランキング2025」の技術系（IT/通信）では、プロジェクトマネジャーが707万円で最も高く、次いでセキュリティコンサルタント／アナリスト649万円、プリセールス642万円と続きます。マネジメント・上流・セキュリティ系の職種が上位に来る傾向があります（対象期間2024年9月〜2025年8月末）。",
+    a: "doda「平均年収ランキング2026」の技術系（IT/通信）では、プロジェクトマネジャーが726万円で最も高く、次いでプリセールス698万円、セキュリティコンサルタント／アナリスト682万円と続きます。マネジメント・上流・セキュリティ系の職種が上位に来る傾向があります（対象期間2025年9月〜2026年8月末）。",
   },
   {
     q: "フロントエンドとバックエンドではどちらが年収が高いですか？",
@@ -56,11 +56,11 @@ const faqs = [
   },
   {
     q: "データサイエンティストの年収はどれくらいですか？",
-    a: "doda 2025では539万円、求人ボックス給料ナビ（2026年6月）では平均553万円・レンジ461〜1,291万円です。上限が1,000万円を超えており、スキル・実績次第で高年収を狙いやすい職種といえます。",
+    a: "doda 2026では588万円（2025年版は539万円）、求人ボックス給料ナビ（2026年6月）では平均553万円・レンジ461〜1,291万円です。上限が1,000万円を超えており、スキル・実績次第で高年収を狙いやすい職種といえます。",
   },
   {
     q: "なぜソースによって職種の年収が違うのですか？",
-    a: "調査主体・集計対象（求人票ベースか、転職決定者ベースか）・時点・職種の区分けが異なるためです。本ページではdoda（転職サービス登録者ベース・2024年9月〜2025年8月）と求人ボックス（求人票ベース・2026年6月時点）を分けて掲載しています。どちらか一方を絶対視せず、傾向の目安として見るのが実務的です。",
+    a: "調査主体・集計対象（求人票ベースか、転職決定者ベースか）・時点・職種の区分けが異なるためです。本ページではdoda（転職サービス登録者ベース・2025年9月〜2026年8月）と求人ボックス（求人票ベース・2026年6月時点）を分けて掲載しています。どちらか一方を絶対視せず、傾向の目安として見るのが実務的です。",
   },
 ];
 
@@ -84,35 +84,39 @@ export default function JobTypeSalaryPage() {
       <article className="max-w-4xl mx-auto px-4 py-10">
         <h1 className="text-2xl md:text-3xl font-bold text-slate-800 mb-4">ITエンジニア 職種別 年収ランキング【2026年・公表値準拠】</h1>
         <p className="text-slate-600 leading-relaxed mb-4">
-          ITエンジニアは<strong>職種によって平均年収が大きく変わります</strong>。本ページでは、推計値や口コミ集計ではなく、<strong>doda「平均年収ランキング2025」</strong>と<strong>求人ボックス給料ナビ（2026年6月時点）</strong>の<strong>公表値だけ</strong>を使って、職種別の年収を比較します。「どの職種が高いのか」「自分の職種の相場はいくらか」を出典を明記して確認できます。
+          ITエンジニアは<strong>職種によって平均年収が大きく変わります</strong>。本ページでは、推計値や口コミ集計ではなく、<strong>doda「平均年収ランキング2026」（2026年12月14日発表）</strong>と<strong>求人ボックス給料ナビ（2026年6月時点）</strong>の<strong>公表値だけ</strong>を使って、職種別の年収を比較します。「どの職種が高いのか」「自分の職種の相場はいくらか」を出典を明記して確認できます。
         </p>
-        <DataNote surveyedAt="2026年6月" sources={["doda 平均年収ランキング2025（職種別）", "求人ボックス 給料ナビ（職種別）"]} />
-        <p className="text-slate-500 text-sm mb-8">最終更新: 2026年6月｜数値は各社の公表値です。調査主体・対象・時点が異なるため、ソースをまたいだ単純比較ではなく職種内の相場の目安としてご覧ください。</p>
+        <DataNote surveyedAt="2026年12月16日（doda）／2026年6月（求人ボックス）" sources={["パーソルキャリア doda 平均年収ランキング2026（2026年12月14日発表）", "doda 平均年収ランキング2025（職種別）", "求人ボックス 給料ナビ（職種別）"]} />
+        <p className="text-slate-500 text-sm mb-8">最終更新: 2026年12月｜数値は各社の公表値です。調査主体・対象・時点が異なるため、ソースをまたいだ単純比較ではなく職種内の相場の目安としてご覧ください。</p>
 
         <section className="mb-12">
-          <h2 className="text-xl font-bold text-slate-800 mb-3">① doda 平均年収ランキング2025（技術系 IT/通信）</h2>
-          <p className="text-slate-600 text-sm mb-4">転職サービスdodaの登録者データに基づく職種別の平均年収です（対象期間：2024年9月〜2025年8月末）。技術系IT/通信の全体平均は469万円でした。</p>
+          <h2 className="text-xl font-bold text-slate-800 mb-3">① doda 平均年収ランキング2026（技術系 IT/通信）</h2>
+          <p className="text-slate-600 text-sm mb-4">転職サービスdodaの登録者データに基づく職種別の平均年収です（2026年版の対象期間：2025年9月〜2026年8月末）。公表された上位50位に入った技術系IT/通信の7職種は、すべて前年を上回りました。</p>
           <div className="overflow-x-auto">
             <table className="w-full text-sm border-collapse">
               <thead>
                 <tr className="bg-slate-100 text-left">
                   <th className="p-2 border-b-2 border-slate-300">順位</th>
                   <th className="p-2 border-b-2 border-slate-300">職種（doda区分）</th>
-                  <th className="p-2 border-b-2 border-slate-300">平均年収</th>
+                  <th className="p-2 border-b-2 border-slate-300">2026年版</th>
+                  <th className="p-2 border-b-2 border-slate-300">2025年版</th>
+                  <th className="p-2 border-b-2 border-slate-300">前年との差</th>
                 </tr>
               </thead>
               <tbody>
                 {dodaRows.map((r, i) => (
                   <tr key={r.job} className="border-b border-slate-200 hover:bg-slate-50">
-                    <td className="p-2 font-bold text-slate-500">{i + 1}</td>
+                    <td className="p-2 font-bold text-slate-500">{r.y26 ? i + 1 : "—"}</td>
                     <td className="p-2">{r.job}</td>
-                    <td className="p-2 font-bold text-slate-900">{r.salary}万円</td>
+                    <td className="p-2 font-bold text-slate-900">{r.y26 ? `${r.y26}万円` : "上位50位の表に記載なし"}</td>
+                    <td className="p-2">{r.y25}万円</td>
+                    <td className="p-2">{r.y26 ? `+${r.y26 - r.y25}万円` : "—"}</td>
                   </tr>
                 ))}
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-slate-500 mt-2">出典：パーソルキャリア「doda 平均年収ランキング2025」（職種別／技術系IT・通信）。対象期間2024年9月〜2025年8月末、2025年12月発表です。</p>
+          <p className="text-xs text-slate-500 mt-2">出典：パーソルキャリア「<a href="https://www.persol-career.co.jp/newsroom/news/research/2026/20261214_2402/" target="_blank" rel="noopener noreferrer" className="underline">平均年収ランキング2026</a>」（2026年12月14日発表・2026年12月16日確認）、同2025年版（2024年9月〜2025年8月末）。2026年版は公式リリースの職種別上位50位の表から転記し、表にない職種は2025年版の値だけを載せています。</p>
         </section>
 
         <section className="mb-12">
@@ -144,7 +148,7 @@ export default function JobTypeSalaryPage() {
         <section className="mb-12">
           <h2 className="text-xl font-bold text-slate-800 mb-3">データの読み方（3つの注意点）</h2>
           <ul className="list-disc pl-5 space-y-2 text-slate-600">
-            <li><strong>上流・マネジメント・セキュリティが高い</strong>：doda 2025ではPM（707万）やセキュリティコンサル（649万）が上位です。コードを書く職種から上流・管理・専門特化へ広げると年収レンジが上がる傾向があります。</li>
+            <li><strong>上流・マネジメント・セキュリティが高い</strong>：doda 2026ではPM（726万円）やプリセールス（698万円）、セキュリティコンサルタント（682万円）が上位です。コードを書く職種から上流・管理・専門特化へ広げると年収レンジが上がる傾向があります。</li>
             <li><strong>職種名より「経験・技術範囲」で決まる</strong>：フロントとバックエンドの平均はほぼ同水準です（求人ボックスで446万/447万）。同じ職種でも担当範囲や経験年数で大きく差がつきます。</li>
             <li><strong>ソースをまたいで単純比較しない</strong>：dodaは転職サービス登録者ベース・求人ボックスは求人票ベースで、時点も区分も異なります。職種内の相場感を掴む目安として使ってください。</li>
           </ul>

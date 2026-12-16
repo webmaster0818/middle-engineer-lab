@@ -6,15 +6,29 @@ import DataNote from "@/components/DataNote";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/company/sakura-internet/" },
-  title: "さくらインターネット エンジニア転職ガイド【2026年版】年収・技術・選考の実態",
+  title: "さくらインターネットのエンジニア年収は580万〜1,600万円【公式求人48件を集計・2026年12月】",
   description:
-    "さくらインターネットへのエンジニア転職を実データで解説します。有価証券報告書の平均年収（2026年3月期）、データセンター・クラウド・GPUインフラの技術、選考フロー、30代40代の現実までまとめました。",
+    "さくらインターネットの公式採用ページに掲載されているエンジニア系の募集48件の年収を、当サイトが2026年12月16日に集計しました。幅は580万〜1,600万円で、下限700万円以上が40件です。有価証券報告書の平均741万円、職種別の年収、選考、働き方も掲載しています。",
 };
 
 const salaryTrend: [string, string][] = [
   ["2024年3月期", "614万円"],
   ["2025年3月期", "700万円"],
   ["2026年3月期", "741万円"],
+];
+
+// 公式「経験者採用 募集職種一覧」82件を2026-12-16に全件確認して集計
+const jobSalary: [string, string, string, string][] = [
+  ["クラウド基盤のソフトウェア開発", "14件", "700万〜1,600万円", "800万〜1,600万円（11件）"],
+  ["クラウド基盤のインフラ", "3件", "700万〜1,600万円", "700万〜1,600万円（3件）"],
+  ["ネットワーク・サーバー・データセンター", "5件", "580万〜1,600万円", "—"],
+  ["ホスティング等のインフラ", "4件", "580万〜1,600万円", "—"],
+  ["ホスティング等のソフトウェア開発", "3件", "600万〜1,600万円", "—"],
+  ["エンジニアリングマネージャ", "4件", "700万〜1,600万円", "700万〜1,600万円（3件）"],
+  ["セキュリティ・社内IT", "10件", "580万〜1,600万円", "—"],
+  ["データセンター運用", "2件", "580万〜1,400万円", "—"],
+  ["データサイエンティスト", "1件", "700万〜1,600万円", "—"],
+  ["オープンポジション（インフラ／ソフトウェア）", "2件", "700万〜1,600万円", "—"],
 ];
 
 const basicData: [string, string][] = [
@@ -34,6 +48,8 @@ const toc = [
   ["features", "エンジニア採用の特徴"],
   ["stack", "技術スタック（公式情報ベース）"],
   ["salary", "年収データ（有価証券報告書ベース）"],
+  ["job-salary", "職種別の募集年収（公式求人の集計）"],
+  ["work", "働き方のデータ（公式）"],
   ["flow", "選考フロー"],
   ["interview", "面接で重視される点"],
   ["middle", "30代・40代エンジニアの視点"],
@@ -43,6 +59,10 @@ const toc = [
 ];
 
 const faqs = [
+  {
+    q: "さくらインターネットのエンジニアの年収はいくらですか？",
+    a: "公式採用ページに掲載されているエンジニア系の募集48件では、年収は580万〜1,600万円です（2026年12月16日に当サイトが集計）。下限が700万円以上の求人が40件あります。実際の提示額は経験・能力等を考慮して決まります。全社員の平均年間給与は741万円（2026年3月期 有価証券報告書）です。",
+  },
   {
     q: "さくらインターネットのエンジニア選考フローは？",
     a: "公式採用情報によると、一般的には「書類選考」「カジュアル面談（任意）」「複数回の面接」「オファー面談」の流れで、ポジションにより技術面接が加わります。最新の内容は応募求人ごとに確認することが推奨されます。",
@@ -86,19 +106,19 @@ export default function SakuraInternetCompanyPage() {
 
   return (
     <>
-      <ArticleJsonLd title="さくらインターネット エンジニア転職ガイド" description="さくらインターネットへのエンジニア転職を実データで解説します。有価証券報告書の平均年収、データセンター・クラウド・GPUインフラの技術、選考フロー、30代40代の現実までまとめました。" url="/company/sakura-internet/" />
+      <ArticleJsonLd title="さくらインターネットのエンジニア年収は580万〜1,600万円【公式求人48件を集計・2026年12月】" description="さくらインターネットの公式採用ページに掲載されているエンジニア系の募集48件の年収を、当サイトが2026年12月16日に集計しました。幅は580万〜1,600万円で、下限700万円以上が40件です。有価証券報告書の平均741万円、職種別の年収、選考、働き方も掲載しています。" url="/company/sakura-internet/" />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
       <Breadcrumb items={[{ name: "ホーム", href: "/" }, { name: "企業別ガイド", href: "/company/" }, { name: "さくらインターネット" }]} />
 
       <article className="max-w-4xl mx-auto px-4 py-10">
-        <h1 className="text-2xl md:text-3xl font-bold text-slate-800 mb-4">さくらインターネット エンジニア転職ガイド【2026年版】</h1>
+        <h1 className="text-2xl md:text-3xl font-bold text-slate-800 mb-4">さくらインターネットのエンジニア年収と転職ガイド【2026年12月】</h1>
         <p className="text-slate-500 text-sm mb-4">最終更新: 2026年12月 | データセンター・クラウドを自社運営するインフラ企業のエンジニア採用</p>
 
         {/* 直答box (P0/company年収) */}
         <div className="bg-petrol-soft border-l-4 border-petrol-deep rounded-r-xl p-6 mb-6">
           <h2 className="text-lg font-bold text-slate-900 mb-2">【直答】さくらインターネットの年収は？</h2>
-          <p className="text-sm leading-7 text-slate-700 mb-3"><strong>さくらインターネット株式会社の全社員平均年収は741万円です（2026年3月期 有価証券報告書・平均年齢40.3歳）。</strong></p>
-          <ul className="text-sm leading-7 text-slate-700 space-y-1.5"><li>・平均年間給与 741万円です（2026年3月期 有価証券報告書）。技術職に限らない全社員平均です。</li><li>・推移は2024年3月期614万円→2025年3月期700万円→2026年3月期741万円と2年で120万円超上昇しています（各期 有価証券報告書）。</li><li>・平均年間給与の対前事業年度増減率は+5.8%、平均勤続年数は7.04年です。従業員は1年で117名増え、有価証券報告書では増加の理由を「エンジニア、営業・マーケティング人材の採用を強化したこと」と説明しています。</li><li>・同じインフラ系のIIJ（インターネットイニシアティブ）の全社員平均は747万円（2026年3月期）で、さくらインターネットとほぼ同水準です。</li><li>・専門性の高いインフラ・SREポジションでは全社平均と異なる水準が提示される場合があり、実額は個別求人・面談で確認が必要です。</li></ul>
+          <p className="text-sm leading-7 text-slate-700 mb-3"><strong>エンジニアの募集年収は580万〜1,600万円です（公式採用ページのエンジニア系48件・2026年12月16日に当サイト集計）。全社員の平均年収は741万円です（2026年3月期 有価証券報告書・平均年齢40.3歳）。</strong></p>
+          <ul className="text-sm leading-7 text-slate-700 space-y-1.5"><li>・エンジニア系の募集48件のうち、年収の下限が700万円以上の求人は40件、上限が1,600万円の求人は28件です（<a href="#job-salary" className="text-petrol underline">職種別の表</a>）。</li><li>・平均年間給与 741万円です（2026年3月期 有価証券報告書）。技術職に限らない全社員平均です。</li><li>・推移は2024年3月期614万円→2025年3月期700万円→2026年3月期741万円と2年で120万円超上昇しています（各期 有価証券報告書）。</li><li>・平均年間給与の対前事業年度増減率は+5.8%、平均勤続年数は7.04年です。従業員は1年で117名増え、有価証券報告書では増加の理由を「エンジニア、営業・マーケティング人材の採用を強化したこと」と説明しています。</li><li>・同じインフラ系のIIJ（インターネットイニシアティブ）の全社員平均は747万円（2026年3月期）で、さくらインターネットとほぼ同水準です。</li><li>・専門性の高いインフラ・SREポジションでは全社平均と異なる水準が提示される場合があり、実額は個別求人・面談で確認が必要です。</li></ul>
         </div>
 
         <p className="text-slate-600 leading-relaxed mb-4">
@@ -106,12 +126,12 @@ export default function SakuraInternetCompanyPage() {
         </p>
 
         <DataNote
-          surveyedAt="2026年6月"
+          surveyedAt="2026年12月16日（募集年収・働き方）／2026年6月（その他）"
           sources={[
             "さくらインターネット 有価証券報告書（2026年3月期）",
             "さくらインターネット公式 採用ページ／技術ブログ（さくらのナレッジ等）",
             "さくらインターネット公式 企業情報・IRリリース（GPUクラウド関連）",
-            "OpenWork（口コミ傾向）",
+            "さくらインターネット公式 経験者採用 募集職種一覧・さくらのデータ（2026年12月16日確認）",
           ]}
         />
 
@@ -231,6 +251,56 @@ export default function SakuraInternetCompanyPage() {
           </div>
         </section>
 
+        <section id="job-salary" className="mb-10 scroll-mt-20">
+          <h2 className="text-xl font-bold text-slate-800 mb-4">さくらインターネットのエンジニア職種別の募集年収（公式求人48件）</h2>
+          <p className="text-sm text-slate-600 leading-relaxed mb-4">
+            有価証券報告書の741万円は営業や管理部門を含む全社員の平均です。エンジニアに絞った水準を確認するため、当サイトでは公式の「経験者採用 募集職種一覧」に掲載された82件すべての年収欄を確認し、エンジニア系の48件を職種別に集計しました。
+          </p>
+          <div className="overflow-x-auto mb-3">
+            <table className="w-full text-sm border border-slate-200">
+              <thead>
+                <tr className="bg-slate-100">
+                  <th className="px-4 py-3 text-left font-medium text-slate-700 border-b border-slate-200">職種</th>
+                  <th className="px-4 py-3 text-left font-medium text-slate-700 border-b border-slate-200">募集件数</th>
+                  <th className="px-4 py-3 text-left font-medium text-slate-700 border-b border-slate-200">年収の幅</th>
+                  <th className="px-4 py-3 text-left font-medium text-slate-700 border-b border-slate-200">最も多い提示幅</th>
+                </tr>
+              </thead>
+              <tbody>
+                {jobSalary.map((r, i) => (
+                  <tr key={r[0]} className={i % 2 === 0 ? "bg-white" : "bg-slate-50"}>
+                    {r.map((c, j) => (
+                      <td key={j} className={`px-4 py-3 border-b border-slate-200 text-slate-600 ${j === 2 ? "font-bold text-slate-800" : ""}`}>{c}</td>
+                    ))}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <ul className="text-sm text-slate-600 leading-relaxed space-y-1.5 mb-3">
+            <li>・給与改定は年2回（4月・10月）、賞与は年2回（6月・12月）で、いずれも社内の人事制度による査定で決まります。</li>
+            <li>・年収は「経験・能力等を考慮し、当社規定にて決定」とされています。募集の幅は提示額を保証するものではありません。</li>
+            <li>・下限が580万円の求人は6件で、社内IT、情報セキュリティ担当、サービス運用・SRE、オペレーションの募集です。</li>
+          </ul>
+          <p className="text-xs text-slate-400">
+            出典：さくらインターネット「<a href="https://www.sakura.ad.jp/recruit/midcareer/" target="_blank" rel="noopener noreferrer" className="underline">経験者採用 募集職種一覧</a>」（2026年12月16日に82件を確認し、当サイトが集計）。職種名は公式の区分をもとに当サイトでまとめています。募集は随時変わります。
+          </p>
+        </section>
+
+        <section id="work" className="mb-10 scroll-mt-20">
+          <h2 className="text-xl font-bold text-slate-800 mb-4">働き方のデータ（公式）</h2>
+          <ul className="text-sm text-slate-600 leading-relaxed space-y-1.5 border border-slate-200 rounded-lg p-5">
+            <li>・残業時間：月間平均11時間25分（2025年度）</li>
+            <li>・有給消化率：77.6%（2025年度）</li>
+            <li>・育休取得率：女性100%・男性90%（2025年度）</li>
+            <li>・中途採用比率：83.8%（2025年度。2024年度は88%）</li>
+            <li>・リモートワーク実施率：89.9%（2024年3月）</li>
+          </ul>
+          <p className="text-xs text-slate-400 mt-2">
+            出典：さくらインターネット「<a href="https://www.sakura.ad.jp/recruit/data/" target="_blank" rel="noopener noreferrer" className="underline">さくらのデータ</a>」（2026年12月16日確認）。全社の数値で、エンジニアだけの数値ではありません。
+          </p>
+        </section>
+
         <section id="flow" className="mb-10">
           <h2 className="text-xl font-bold text-slate-800 mb-4">選考フロー（公式情報ベース）</h2>
           <p className="text-sm text-slate-600 leading-relaxed mb-4">
@@ -247,9 +317,9 @@ export default function SakuraInternetCompanyPage() {
         </section>
 
         <section id="interview" className="mb-10">
-          <h2 className="text-xl font-bold text-slate-800 mb-4">面接で重視される点（公開情報・口コミ傾向）</h2>
+          <h2 className="text-xl font-bold text-slate-800 mb-4">面接で確認されやすい点（募集要項からの整理）</h2>
           <p className="text-sm text-slate-600 leading-relaxed mb-4">
-            公開情報と口コミ傾向から、確認される観点をまとめます（断定的な「質問リスト」は出典が不確かなため掲載していません）。
+            公式の募集要項に書かれている業務内容・求める経験から、確認されやすい観点を当サイトで整理しました（断定的な「質問リスト」は出典が不確かなため掲載していません）。
           </p>
           <ul className="space-y-2 text-sm text-slate-600 border border-slate-200 rounded-lg p-5">
             <li className="flex items-start gap-2"><span className="text-petrol shrink-0">●</span>Linux・仮想化・ネットワークなどインフラの基礎力と理解の深さ</li>

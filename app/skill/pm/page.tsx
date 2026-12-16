@@ -6,9 +6,9 @@ import DataNote from "@/components/DataNote";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/skill/pm/" },
-  title: "PMの転職市場ガイド｜年収・求人の探し方【30代40代】",
+  title: "PM転職の年収・年齢・求人の探し方【2026年12月】平均726万円・30代40代向け",
   description:
-    "プロジェクトマネージャー(PM)ポジションへの転職市場を30代・40代視点で解説します。doda・レバテックの年収データ、求められる経験レベル、求人の探し方、PdM/PMOへの選択肢、FAQを網羅します。",
+    "プロジェクトマネージャー（PM）の平均年収は726万円で、前年より19万円上がりました（doda 2026年12月発表）。PM転職で求められる経験、30代・40代の評価のされ方、未経験に近い方の入り方、PdM・PMOとの違い、求人の探し方を出典つきで解説します。",
 };
 
 const toc = [
@@ -52,7 +52,7 @@ const positions = [
 const faqs = [
   {
     q: "PMの平均年収はどのくらいですか？",
-    a: "出典により幅があります。doda「平均年収ランキング（2025年）」ではプロジェクトマネージャー707万円、レバテックキャリアの集計では平均568万円・中央値550万円、doda Xの調査では全体平均891.5万円（フリーランス含む）と報告されています。数値の差は母集団や対象の違いによるものですが、IT職種の中で高めの水準にある点は共通しています。",
+    a: "出典により幅があります。最新のdoda「平均年収ランキング2026」（2026年12月発表）ではプロジェクトマネージャー726万円（前年707万円）、レバテックキャリアの集計では平均568万円・中央値550万円です。よく引用される891.5万円は2016年度の調査の値で、現在の相場の目安には適しません。数値の差は母集団や対象の違いによるものですが、IT職種の中で高めの水準にある点は共通しています。",
   },
   {
     q: "40代のPMでも転職できますか？",
@@ -94,8 +94,8 @@ export default function PmSkillPage() {
   return (
     <>
       <ArticleJsonLd
-        title="PMの転職市場ガイド｜年収・求人の探し方【30代40代】"
-        description="プロジェクトマネージャー(PM)ポジションへの転職市場を30代・40代視点で解説します。doda・レバテックの年収データ、求人の探し方、PdM/PMOへの選択肢、FAQを網羅します。"
+        title="PM転職の年収・年齢・求人の探し方【2026年12月】平均726万円・30代40代向け"
+        description="プロジェクトマネージャー（PM）の平均年収は726万円で、前年より19万円上がりました（doda 2026年12月発表）。PM転職で求められる経験、30代・40代の評価のされ方、未経験に近い方の入り方、PdM・PMOとの違い、求人の探し方を出典つきで解説します。"
         url="/skill/pm/"
       />
       <script
@@ -112,10 +112,10 @@ export default function PmSkillPage() {
 
       <article className="max-w-4xl mx-auto px-4 py-10">
         <h1 className="text-2xl md:text-3xl font-bold text-slate-800 mb-4">
-          PM(プロジェクトマネージャー)の転職市場ガイド｜年収・求人の探し方
+          PM（プロジェクトマネージャー）転職の年収・求人の探し方
         </h1>
         <p className="text-slate-500 text-sm mb-4">
-          最終更新: 2026年6月 | PMポジションへの転職市場を30代・40代視点で分析
+          最終更新: 2026年12月 | PMポジションへの転職市場を30代・40代視点で分析
         </p>
         <p className="text-slate-600 leading-relaxed mb-4">
           本記事は「すでにPMの経験・素地がある人が、PMポジションへ転職する市場」に特化して解説します。エンジニアからマネジメントへ転身する方法そのものは
@@ -123,11 +123,11 @@ export default function PmSkillPage() {
           で扱っているため、ここでは「どの窓口で・どんな求人を・どう狙うか」という転職市場での進め方に絞ります。
         </p>
         <DataNote
-          surveyedAt="2026年6月"
+          surveyedAt="2026年12月16日（doda）／2026年6月（その他）"
           sources={[
-            "doda 平均年収ランキング（2025年）",
+            "パーソルキャリア doda 平均年収ランキング2026（2026年12月14日発表）",
             "レバテックキャリア（PMの年収統計）",
-            "doda X（PMの年収調査）",
+            "経済産業省・IPA IT関連産業の給与等に関する実態調査（2016年度調査）",
             "レバテック公表の年代別平均年収（2025年）",
           ]}
         />
@@ -154,7 +154,7 @@ export default function PmSkillPage() {
               PMは年齢の不利が小さく、ミドルの実績がそのまま強みになる数少ないポジションです。進め方の軸は<strong>「実績の定量化」×「ハイクラス・スカウト型の活用」</strong>です。求人母数の多さに任せて数多く応募するより、経歴に合うポジションへ確実に応募することが重要です。
             </p>
             <ul className="space-y-2 text-sm text-slate-700">
-              <li>① PMの年収は出典で幅があり、doda 707万円／レバテック568万円／doda X 891.5万円（いずれも近年）と、IT職の中で高めの水準です。</li>
+              <li>① PMの年収は出典で幅があり、doda 726万円（2026年12月発表）／レバテック568万円と、IT職の中で高めの水準です。</li>
               <li>② 評価軸は「規模・成果の定量実績」です。職務経歴書で予算・人数・改善率を数字で示せるかで通過率が変わります。</li>
               <li>③ 年収帯が高いためスカウト型（ビズリーチ）と相性が良いといえます。求人量の総合型・IT特化と併用するのが基本です。</li>
             </ul>
@@ -171,9 +171,9 @@ export default function PmSkillPage() {
             <table className="w-full text-sm">
               <tbody>
                 {[
-                  ["平均年収（doda）", "707万円（doda「平均年収ランキング（2025年）」のプロジェクトマネージャー）"],
+                  ["平均年収（doda）", "726万円（doda「平均年収ランキング2026」2026年12月14日発表・対象2025年9月〜2026年8月）。前年の707万円から19万円の増加で、技術系（IT/通信）の職種で最も高い値です"],
                   ["平均年収（レバテックキャリア）", "平均568万円・中央値550万円（レバテックキャリアのPM年収統計）"],
-                  ["平均年収（doda X）", "891.5万円（doda XのPM年収調査・フリーランス含む全体平均）"],
+                  ["参考：古い調査の値", "891.5万円（経済産業省・IPAの2016年度調査）。多くの記事で引用されますが9年前に公表された値のため、現在の目安には使えません"],
                   ["年収が上振れしやすい要素", "大規模PJ統括、PdM/PMOへの拡張、コンサル/金融/DX領域、英語×グローバルPJ"],
                 ].map(([label, value], i) => (
                   <tr key={i} className={i % 2 === 0 ? "bg-white" : "bg-slate-50"}>
@@ -185,6 +185,36 @@ export default function PmSkillPage() {
                 ))}
               </tbody>
             </table>
+          </div>
+          <div className="overflow-x-auto mb-4">
+            <table className="w-full text-sm border border-slate-200">
+              <thead>
+                <tr className="bg-slate-100 text-left">
+                  <th className="p-3 border-b border-slate-200">PMから広げやすい職種（doda区分）</th>
+                  <th className="p-3 border-b border-slate-200">2026年版</th>
+                  <th className="p-3 border-b border-slate-200">前年</th>
+                </tr>
+              </thead>
+              <tbody>
+                {[
+                  ["戦略／経営コンサルタント", "816万円", "730万円"],
+                  ["業務改革コンサルタント（BPR）", "775万円", "738万円"],
+                  ["プロジェクトマネジャー（IT/通信）", "726万円", "707万円"],
+                  ["プリセールス", "698万円", "642万円"],
+                  ["IT戦略／システム企画", "661万円", "614万円"],
+                  ["ITコンサルタント", "654万円", "601万円"],
+                ].map((r) => (
+                  <tr key={r[0]} className="border-b border-slate-200">
+                    <td className="p-3">{r[0]}</td>
+                    <td className="p-3 font-bold">{r[1]}</td>
+                    <td className="p-3">{r[2]}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+            <p className="text-xs text-slate-500 mt-2">
+              出典：パーソルキャリア「<a href="https://www.persol-career.co.jp/newsroom/news/research/2026/20261214_2402/" target="_blank" rel="noopener noreferrer" className="underline">平均年収ランキング2026</a>」（2026年12月14日発表）。doda登録者の平均で、転職後の提示額ではありません。PMの年収統計の詳しい検証は<Link href="/salary/project-manager/" className="text-petrol underline">プロジェクトマネージャーの年収</Link>、全職種の比較は<Link href="/salary/job-type-salary/" className="text-petrol underline">職種別 年収ランキング</Link>をご覧ください。
+            </p>
           </div>
           <p className="text-slate-600 leading-relaxed mb-4">
             参考として、レバテックが公表する正社員SEの年代別平均年収は、20代約378万円／30代約499万円／40代約618万円／50代約685万円（2025年）です。PMの各出典値はいずれもこの40代SE平均（約618万円）前後〜上を指しており、プレイヤー（SE）からPMへ役割を広げることが、ミドルの年収を一段引き上げる現実的な手段であることが分かります。

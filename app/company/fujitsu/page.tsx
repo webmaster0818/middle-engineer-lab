@@ -6,9 +6,9 @@ import DataNote from "@/components/DataNote";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/company/fujitsu/" },
-  title: "富士通 エンジニア転職ガイド【2026年】年収・ジョブ型採用",
+  title: "富士通の年収は平均1,012万円【2026年3月期】エンジニアの給与制度・手当・富士通Japan",
   description:
-    "富士通へのエンジニア転職を解説します。有価証券報告書の平均年収(2026年3月期)、ジョブ型採用の特徴、公式採用ページの選考フロー、口コミ傾向、30代・40代の有力な選択肢を出典を明記してまとめました。",
+    "富士通の平均年収は1,012万円（2026年3月期 有価証券報告書・平均年齢42.7歳）です。エンジニアの給与の決まり方、賞与・家族手当・住宅支援・年間休日126日などの公式募集要項の条件、富士通Japanの年収、キャリア採用の選考の流れを出典つきで整理しました。",
 };
 
 const toc = [
@@ -17,10 +17,11 @@ const toc = [
   { id: "features", label: "エンジニア採用の特徴" },
   { id: "tech", label: "技術スタック・領域" },
   { id: "salary", label: "年収データ" },
+  { id: "pay-system", label: "エンジニアの給与の決まり方・手当" },
   { id: "fujitsu-japan", label: "富士通Japanの年収について" },
   { id: "flow", label: "選考フロー" },
   { id: "interview", label: "面接で重視される点" },
-  { id: "review", label: "口コミ・評判の傾向" },
+  { id: "review", label: "働き方の条件（公式募集要項）" },
   { id: "middle", label: "30代・40代の視点" },
   { id: "agents", label: "おすすめエージェント" },
   { id: "faq", label: "よくある質問" },
@@ -92,7 +93,7 @@ const faqs = [
   },
   {
     q: "ワークライフバランスについて教えてください。",
-    a: "OpenWork等の口コミプラットフォームでは、テレワークが可能で柔軟な働き方ができるとの声がある一方、労働環境はプロジェクトによる差が大きいとの指摘も見られます。",
+    a: "公式の募集要項では、年間休日126日（2025年度）、有給休暇年20日、コアタイムのないフレックスタイム制あり、時間外労働ありとされています（2026年12月16日確認）。裁量労働制の適用は職務内容により個別に決まるため、配属先の働き方は面談で確認することをおすすめします。",
   },
   {
     q: "SIerからWeb系への転職も検討すべきですか？",
@@ -117,12 +118,12 @@ export default function FujitsuCompanyPage() {
 
   return (
     <>
-      <ArticleJsonLd title="富士通 エンジニア転職ガイド" description="富士通へのエンジニア転職を解説します。有価証券報告書の平均年収(2026年3月期)、ジョブ型採用、選考フロー、口コミ傾向を出典を明記してまとめました。" url="/company/fujitsu/" />
+      <ArticleJsonLd title="富士通の年収は平均1,012万円【2026年3月期】エンジニアの給与制度・手当・富士通Japan" description="富士通の平均年収は1,012万円（2026年3月期 有価証券報告書・平均年齢42.7歳）です。エンジニアの給与の決まり方、賞与・家族手当・住宅支援・年間休日126日などの公式募集要項の条件、富士通Japanの年収、キャリア採用の選考の流れを出典つきで整理しました。" url="/company/fujitsu/" />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
       <Breadcrumb items={[{ name: "AWSの転職ガイド", href: "/skill/aws/" }, { name: "Azureの転職ガイド", href: "/skill/azure/" }, { name: "Pythonの転職ガイド", href: "/skill/python/" }, { name: "Javaの転職ガイド", href: "/skill/java/" }, { name: "ホーム", href: "/" }, { name: "企業別ガイド", href: "/company/" }, { name: "富士通" }]} />
 
       <article className="max-w-4xl mx-auto px-4 py-10">
-        <h1 className="text-2xl md:text-3xl font-bold text-slate-800 mb-4">富士通 エンジニア転職ガイド【2026年版】</h1>
+        <h1 className="text-2xl md:text-3xl font-bold text-slate-800 mb-4">富士通のエンジニア年収と転職ガイド【2026年12月】</h1>
         <p className="text-slate-500 text-sm mb-2">最終更新: 2026年12月 | DX推進と最先端コンピューティングの総合ITベンダー</p>
 
         {/* 直答box (P0/company年収) */}
@@ -133,9 +134,9 @@ export default function FujitsuCompanyPage() {
         </div>
 
         <p className="text-slate-600 text-sm leading-relaxed mb-4">
-          富士通は、DXブランド「Fujitsu Uvance」を軸にSIからの事業変革を進める総合ITベンダーです。ジョブ型人材マネジメントによる通年採用が特徴です。本記事では、有価証券報告書の平均年収、公式採用ページの選考フロー、口コミの傾向を出典を明記して整理します。
+          富士通は、DXブランド「Fujitsu Uvance」を軸にSIからの事業変革を進める総合ITベンダーです。ジョブ型人材マネジメントによる通年採用が特徴です。本記事では、有価証券報告書の平均年収、公式採用ページの選考フロー・募集要項の条件を、出典を明記して整理します。
         </p>
-        <DataNote surveyedAt="2026年8月" sources={["富士通株式会社 有価証券報告書（2026年3月期）", "富士通 キャリア採用情報／ジョブ型採用方針プレスリリース（公式）", "OpenWork等の口コミプラットフォーム", "厚生労働省 job tag", "経済産業省 IT人材需給調査（2019年公表）"]} />
+        <DataNote surveyedAt="2026年12月16日（募集要項）／2026年8月（その他）" sources={["富士通株式会社 有価証券報告書（2026年3月期）", "富士通 キャリア採用情報／ジョブ型採用方針プレスリリース（公式）", "厚生労働省 job tag", "経済産業省 IT人材需給調査（2019年公表）"]} />
 
         <nav className="bg-slate-50 border border-slate-200 rounded-lg p-5 mb-10">
           <p className="font-bold text-slate-700 text-sm mb-3">目次</p>
@@ -226,6 +227,35 @@ export default function FujitsuCompanyPage() {
           </p>
         </section>
 
+        <section id="pay-system" className="mb-10 scroll-mt-20">
+          <h2 className="text-xl font-bold text-slate-800 mb-4">富士通のエンジニアの給与の決まり方・手当</h2>
+          <p className="text-sm text-slate-600 leading-relaxed mb-3">
+            富士通の公式募集要項には、エンジニア職だけの年収額は記載されていません。給与は「経験・能力を考慮し、当社規定により決定」とされ、賞与と時間外勤務手当が加わります。オファーを比べるときは、平均年収だけでなく次の条件も確認することをおすすめします。
+          </p>
+          <div className="bg-slate-50 rounded-xl border border-slate-200 overflow-hidden mb-3">
+            <table className="w-full text-sm">
+              <tbody>
+                {[
+                  ["給与改定", "年1回（4月）"],
+                  ["賞与", "年2回（6月・12月）"],
+                  ["時間外勤務手当", "所定労働時間外に勤務した場合に支給（裁量労働制の適用は個別に決定）"],
+                  ["家族手当", "扶養家族1名当たり月額12,000円（最大5名まで。3名の場合は月36,000円）"],
+                  ["住宅支援", "寮・家賃補助等の住宅支援制度あり"],
+                  ["その他", "通勤手当（実費）、福利厚生ポイント毎年20,000円相当、従業員持株会、年金・退職金制度"],
+                ].map(([label, value], i) => (
+                  <tr key={label} className={i % 2 === 0 ? "bg-white" : "bg-slate-50"}>
+                    <th className="px-4 py-3 text-left font-medium text-slate-700 w-1/3 border-b border-slate-200 align-top">{label}</th>
+                    <td className="px-4 py-3 text-slate-600 border-b border-slate-200">{value}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-slate-400">
+            出典：富士通「<a href="https://fujitsu.recruiting.jp.fujitsu.com/career/application/" target="_blank" rel="noopener noreferrer" className="underline">キャリア採用 募集要項・選考プロセス</a>」（2026年12月16日確認）。手当には別途条件があります。
+          </p>
+        </section>
+
         <section id="fujitsu-japan" className="mb-10 scroll-mt-20">
           <h2 className="text-xl font-bold text-slate-800 mb-4">富士通Japanの年収について</h2>
           <p className="text-sm text-slate-600 leading-relaxed mb-3">
@@ -257,7 +287,7 @@ export default function FujitsuCompanyPage() {
         <section id="interview" className="mb-10 scroll-mt-20">
           <h2 className="text-xl font-bold text-slate-800 mb-4">面接で重視される点</h2>
           <p className="text-sm text-slate-600 leading-relaxed mb-3">
-            公開情報・口コミの傾向から、面接では次のような点が確認されやすいと考えられます（傾向の整理であり質問の断定ではありません）。
+            公開情報から、面接では次のような点が確認されやすいと考えられます（傾向の整理であり質問の断定ではありません）。
           </p>
           <ul className="space-y-2 text-sm text-slate-600 border border-slate-200 rounded-lg p-5">
             <li className="flex items-start gap-2"><span className="text-petrol shrink-0">✓</span>応募ポジション（ジョブ）への専門性・適合度</li>
@@ -269,29 +299,28 @@ export default function FujitsuCompanyPage() {
         </section>
 
         <section id="review" className="mb-10 scroll-mt-20">
-          <h2 className="text-xl font-bold text-slate-800 mb-4">口コミ・評判の傾向</h2>
-          <p className="text-sm text-slate-600 leading-relaxed mb-3">
-            OpenWork等の口コミプラットフォームでは、富士通について次のような傾向の声が見られます（原文の転載ではなく傾向の要約です）。
-          </p>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-            <div className="border border-green-200 bg-green-50 rounded-lg p-5">
-              <h3 className="font-bold text-green-800 text-sm mb-2">良い傾向の声</h3>
-              <ul className="space-y-1.5 text-sm text-green-700">
-                <li>・テレワークが可能で柔軟に働けるとの声があります</li>
-                <li>・育児関連の制度・福利厚生が手厚いとの評価があります</li>
-                <li>・大規模SIの経験を積める環境があるとの声があります</li>
-              </ul>
-            </div>
-            <div className="border border-amber-200 bg-amber-50 rounded-lg p-5">
-              <h3 className="font-bold text-amber-800 text-sm mb-2">気になる傾向の声</h3>
-              <ul className="space-y-1.5 text-sm text-amber-700">
-                <li>・労働環境はプロジェクトによる差が大きいとの指摘があります</li>
-                <li>・評価制度や事業展望への課題を指摘する声があります</li>
-                <li>・大企業ゆえの組織変革途上という指摘があります</li>
-              </ul>
-            </div>
+          <h2 className="text-xl font-bold text-slate-800 mb-4">働き方の条件（公式募集要項）</h2>
+          <div className="bg-slate-50 rounded-xl border border-slate-200 overflow-hidden mb-3">
+            <table className="w-full text-sm">
+              <tbody>
+                {[
+                  ["所定労働時間", "8時45分〜17時30分（7時間45分・休憩1時間）。事業所・部署により異なる場合があります"],
+                  ["勤務制度", "コアタイムのないフレックスタイム制、裁量労働制（適用は職務内容により個別に決定）"],
+                  ["年間休日", "126日（2025年度）・完全週休2日制"],
+                  ["有給休暇", "年20日（初年度は入社時期により異なります。翌年まで繰り越し可能・最大40日）"],
+                  ["試用期間", "3か月"],
+                ].map(([label, value], i) => (
+                  <tr key={label} className={i % 2 === 0 ? "bg-white" : "bg-slate-50"}>
+                    <th className="px-4 py-3 text-left font-medium text-slate-700 w-1/3 border-b border-slate-200 align-top">{label}</th>
+                    <td className="px-4 py-3 text-slate-600 border-b border-slate-200">{value}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
           </div>
-          <p className="text-xs text-slate-400 mt-2">出典：OpenWork等の口コミプラットフォームに見られる傾向の要約。</p>
+          <p className="text-xs text-slate-400">
+            出典：富士通「<a href="https://fujitsu.recruiting.jp.fujitsu.com/career/application/" target="_blank" rel="noopener noreferrer" className="underline">キャリア採用 募集要項・選考プロセス</a>」（2026年12月16日確認）。手当には別途条件があります。
+          </p>
         </section>
 
         <section id="middle" className="mb-10 scroll-mt-20">
@@ -301,7 +330,7 @@ export default function FujitsuCompanyPage() {
               30代・40代のミドルエンジニアにとって富士通は、ジョブ型採用と「管理職・リーダークラスのキャリア採用強化」という方針が転職の後押しになります。特定領域（クラウド/AI/セキュリティ等）の専門性や上流・PM経験を持つ人は、年齢ではなく職務適合で評価されやすく、即戦力ポジションを狙いやすいと言えます。平均年齢42.7歳という有価証券報告書の数字からも、ミドル層が中核の企業であることが分かります。
             </p>
             <p>
-              一方、労働環境がプロジェクトによる差が大きいという口コミ傾向があるため、配属予定の領域・チームの働き方は面談でご確認ください。年収（全社員平均1,012万円）は高水準ですが全社員平均であるため、ジョブごとの提示額をオファーで必ずご確認ください。年代別の相場は<Link href="/knowledge/salary-40s/" className="text-petrol hover:underline">40代エンジニアの年収</Link>も参考になります。
+              一方、勤務制度の適用は職務内容によって個別に決まるため、配属予定の領域・チームの働き方は面談でご確認ください。年収（全社員平均1,012万円）は高水準ですが全社員平均であるため、ジョブごとの提示額をオファーで必ずご確認ください。年代別の相場は<Link href="/knowledge/salary-40s/" className="text-petrol hover:underline">40代エンジニアの年収</Link>も参考になります。
             </p>
           </div>
         </section>
