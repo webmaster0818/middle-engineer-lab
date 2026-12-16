@@ -4,9 +4,9 @@ import Breadcrumb from "@/components/Breadcrumb";
 import ArticleJsonLd from "@/components/ArticleJsonLd";
 import DataNote from "@/components/DataNote";
 
-const TITLE = "ITIL ファンデーションの難易度｜試験仕様・合格に必要な正答数・受験料をITサービスマネージャ試験と比較【2026年】";
+const TITLE = "ITIL ファンデーションの受験料と難易度｜会場・オンラインの料金比較と2027年1月の価格改定【2026年12月】";
 const DESCRIPTION =
-  "ITIL ファンデーションの難易度を、PeopleCert公式の試験仕様（40問・60分・65％で合格）と日本での受験料から確かめました。合格に必要な正答数、Version 5と旧版試験の扱い、IPAのITサービスマネージャ試験・応用情報との比較表を当サイトで作成しています。";
+  "ITIL ファンデーションの受験料は、会場受験が79,500円（Version 5は83,400円）、オンラインの自習用バンドルが78,677円です（税込）。国内代理店のバウチャー価格、2027年1月の価格改定、難易度と合格に必要な正答数も比較しています。";
 const URL = "/knowledge/itil-foundation/";
 
 export const metadata: Metadata = {
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 const toc = [
   { id: "spec", label: "ITIL Foundation の試験仕様（公式）" },
   { id: "version", label: "ITIL Version 5 と ITIL 4 Foundation の扱い" },
-  { id: "fee", label: "日本での受験料と受験方法" },
+  { id: "fee", label: "日本での受験料の比較（会場・オンライン・代理店）" },
   { id: "compare", label: "ITサービスマネージャ試験・応用情報との比較（当サイト作成）" },
   { id: "pass-line", label: "合格に必要な正答数（当サイト算出）" },
   { id: "passrate", label: "合格率について" },
@@ -41,6 +41,15 @@ const specRows = [
   { item: "受験の前提条件", v5: "製品ページに記載なし", v4: "製品ページに記載なし", bridge: "ITIL 4 の認定（Cloud・Sustainability の2科目を除く）" },
   { item: "試験の言語数", v5: "9言語（日本語を含む）", v4: "12言語（日本語を含む）", bridge: "9言語（日本語を含む）" },
   { item: "日本向けの価格（自習用バンドル・税込）", v5: "78,677円", v4: "78,677円", bridge: "27,990円" },
+];
+
+const feeRows = [
+  { from: "プロメトリック（直接申込）", how: "試験会場", v4: "79,500円", v5: "83,400円", kit: "なし（代理店の販売ページの記載による）" },
+  { from: "PeopleCert（直接申込）", how: "オンライン（自宅など）", v4: "78,677円", v5: "78,677円", kit: "公式eBook、Learning Resource Kit" },
+  { from: "IT&ストラテジーコンサルティング", how: "試験会場", v4: "55,660円", v5: "58,410円", kit: "公式書籍の電子版" },
+  { from: "IT&ストラテジーコンサルティング", how: "オンライン（自宅など）", v4: "64,240円", v5: "64,240円", kit: "公式書籍の電子版、公式トレーニング教材" },
+  { from: "田町テストセンター", how: "試験会場", v4: "54,230円", v5: "56,430円", kit: "公式電子書籍" },
+  { from: "田町テストセンター", how: "オンライン（自宅など）", v4: "56,430円", v5: "56,430円", kit: "公式電子書籍" },
 ];
 
 const compareRows = [
@@ -76,13 +85,13 @@ const compareRows = [
   },
   {
     item: "受験料（税込）",
-    itil: "78,677円（受験バウチャー・公式eBook・Learning Resource Kit のバンドル）",
+    itil: "オンライン 78,677円（公式eBook等のバンドル）／会場 83,400円",
     sm: "7,500円",
     ap: "7,500円",
   },
   {
     item: "受験方法",
-    itil: "Web Based Exam（自宅等でウェブカメラ監視のもと受験）、または認定研修機関経由",
+    itil: "Web Based Exam（自宅等でウェブカメラ監視のもと受験）、プロメトリックの試験会場、または認定研修機関経由",
     sm: "CBT方式（全国の試験会場）。2026年度は前期のみ",
     ap: "CBT方式（全国の試験会場）。2026年度は前期・後期",
   },
@@ -109,6 +118,14 @@ const smTrend = [
 ];
 
 const faqs = [
+  {
+    q: "ITIL ファンデーションの受験料はいくらですか？",
+    a: "プロメトリックの試験会場で受験する場合は、ITIL 4 が79,500円、Version 5 が83,400円です。PeopleCertから直接申し込むオンライン受験は、公式eBookなどを含む自習用バンドルで78,677円です（いずれも税込、2026年12月16日確認）。国内の代理店では、公式書籍の電子版が付いた受験バウチャーが5万円台から6万円台で販売されています。",
+  },
+  {
+    q: "ITIL の受験料は値上げされますか？",
+    a: "PeopleCertの認定パートナーであるIT&ストラテジーコンサルティングは、PeopleCertの認定試験の価格が2027年1月から5％前後引き上げられると告知しています。同社の販売分は、2026年12月30日までの入金に現行価格、12月31日以降の入金に新価格が適用されます。プロメトリックの受験料の改定は、2026年12月16日時点で同社の試験ページに記載がありませんでした。",
+  },
   {
     q: "ITIL ファンデーションの難易度はどのくらいですか？",
     a: "PeopleCertの公式ページ（2026年12月3日確認）では、ITIL 4 Foundation と ITIL Foundation (Version 5) はいずれも40問・多肢選択式・60分・持ち込み不可で、65％以上の得点で合格です。当サイトの算出では、40問中26問の正答が合格ラインです。記述式や論述式はなく、試験時間の合計はIPAのITサービスマネージャ試験（300分）の5分の1です。試験の形式から見ると、国家試験の高度試験より負担の小さい試験といえますが、合格率は公表されていないため、合格のしやすさを数値で比べることはできません。",
@@ -150,26 +167,29 @@ export default function ItilFoundationPage() {
         items={[
           { name: "ホーム", href: "/" },
           { name: "転職ナレッジ", href: "/knowledge/" },
-          { name: "ITIL ファンデーションの難易度" },
+          { name: "ITIL ファンデーションの受験料と難易度" },
         ]}
       />
 
       <article className="max-w-4xl mx-auto px-4 py-10">
         <h1 className="text-2xl md:text-3xl font-bold text-slate-800 mb-4">
-          ITIL ファンデーションの難易度｜試験仕様・合格に必要な正答数・受験料をITサービスマネージャ試験と比較
+          ITIL ファンデーションの受験料と難易度｜会場・オンラインの料金比較と合格に必要な正答数
         </h1>
-        <p className="text-slate-500 text-sm mb-6">最終更新: 2026年12月3日 | 公式資料の確認日: 2026年12月3日</p>
+        <p className="text-slate-500 text-sm mb-6">最終更新: 2026年12月16日 | 公式資料の確認日: 2026年12月3日（受験料は12月16日）</p>
 
         <section className="max-w-3xl mx-auto px-4 pt-2 pb-4">
           <div className="bg-petrol-soft border-l-4 border-petrol-deep rounded-r-xl p-6">
-            <h2 className="text-lg font-bold text-slate-900 mb-2">【直答】ITIL ファンデーションの難易度</h2>
+            <h2 className="text-lg font-bold text-slate-900 mb-2">【直答】ITIL ファンデーションの受験料と難易度</h2>
+            <p className="text-sm leading-7 text-slate-700 mb-3">
+              <strong>受験料（税込）は、試験会場で受ける場合が ITIL 4 で79,500円、Version 5 で83,400円、PeopleCertに直接申し込むオンライン受験が78,677円（公式eBook等を含む）です。国内代理店のバウチャーでは54,230円からの販売例があります。2027年1月から5％前後の価格改定が代理店により告知されています。</strong>（2026年12月16日確認）
+            </p>
             <p className="text-sm leading-7 text-slate-700 mb-3">
               <strong>ITIL Foundation は、40問の多肢選択式を60分で解き、65％以上（40問中26問以上、当サイト算出）の得点で合格となる試験です。記述式・論述式はなく、日本語で受験できます。試験時間の合計はIPAのITサービスマネージャ試験（300分）の5分の1で、形式の面では高度試験より負担の小さい入門の試験です。ただし、公式は合格率を公表していません。</strong>
             </p>
             <ul className="text-sm leading-7 text-slate-700 space-y-1.5">
               <li>・試験仕様は ITIL 4 Foundation と ITIL Foundation (Version 5) で同じです（PeopleCert公式、2026年12月3日確認）</li>
               <li>・PeopleCertは ITIL 4 の全モジュールを2027年12月31日に終了する計画を示しています。ITIL 4 Foundation の資格は Version 5 の上位資格の前提条件として引き続き認められます</li>
-              <li>・日本向けの価格は、受験バウチャー・公式eBook・Learning Resource Kit の自習用バンドルで78,677円（税込）です。IPAの試験の受験料（7,500円）の約10.5倍です（当サイト算出）</li>
+              <li>・オンラインの自習用バンドル（78,677円）は、IPAの試験の受験料（7,500円）の約10.5倍です（当サイト算出）</li>
               <li>・比較対象のITサービスマネージャ試験の合格率は、令和3〜7年度春期の5回で14.7〜15.2％でした（IPA「推移表」から当サイト算出）</li>
             </ul>
           </div>
@@ -180,9 +200,11 @@ export default function ItilFoundationPage() {
         </p>
 
         <DataNote
-          surveyedAt="2026年12月3日"
+          surveyedAt="2026年12月3日（受験料は12月16日）"
           sources={[
             "PeopleCert「ITIL 4 Foundation」「ITIL Foundation (Version 5)」「ITIL Foundation Bridge (Version 5)」製品ページ",
+            "プロメトリック「PeopleCert／ITIL(R) ファンデーション試験」",
+            "IT&ストラテジーコンサルティング・田町テストセンターのバウチャー販売ページ（代理店の価格）",
             "PeopleCert「ITIL FAQ」「New ITIL Explained for Certified Professionals」",
             "IPA「ITサービスマネージャ試験」「応用情報技術者試験」「試験要綱 Ver.5.6」",
             "IPA「令和8年度 応用情報技術者試験、高度試験及び情報処理安全確保支援士試験の申込受付期間及び試験実施期間について」",
@@ -256,9 +278,78 @@ export default function ItilFoundationPage() {
         </section>
 
         <section id="fee" className="mb-12 scroll-mt-20">
-          <h2 className="text-xl font-bold text-slate-800 mb-4">日本での受験料と受験方法</h2>
+          <h2 className="text-xl font-bold text-slate-800 mb-4">日本での受験料の比較（会場・オンライン・代理店）</h2>
           <p className="text-slate-600 leading-relaxed mb-4">
-            PeopleCertの製品ページを所在地「日本」で表示したところ、ITIL Foundation (Version 5) と ITIL 4 Foundation の購入の選択肢は次の3つでした（いずれも税込、2026年12月3日確認）。
+            同じ試験でも、申込先によって受験料と付属する教材が異なります。公式の申込先2つと、国内でバウチャー（受験チケット）を販売する代理店2社の価格を、2026年12月16日に確認して並べました（すべて税込）。
+          </p>
+          <div className="overflow-x-auto">
+            <table className="w-full text-sm border border-slate-200">
+              <thead className="bg-slate-50">
+                <tr>
+                  <th className={th}>申込先</th>
+                  <th className={th}>受験方法</th>
+                  <th className={th}>ITIL 4</th>
+                  <th className={th}>Version 5</th>
+                  <th className={th}>付属する教材</th>
+                </tr>
+              </thead>
+              <tbody>
+                {feeRows.map((r) => (
+                  <tr key={r.from + r.how}>
+                    <td className={td}>{r.from}</td>
+                    <td className={td}>{r.how}</td>
+                    <td className={tdr}>{r.v4}</td>
+                    <td className={tdr}>{r.v5}</td>
+                    <td className={td}>{r.kit}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-slate-500 mt-2 mb-4">
+            出典：<a href="https://www.prometric-jp.com/examinee/test_list/archives/9" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline">プロメトリック</a>、PeopleCert 製品ページ、<a href="https://itstrategy.jp/p-voucher" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline">IT&amp;ストラテジーコンサルティング（会場用）</a>・<a href="https://itstrategy.jp/onlineexam/fee" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline">同（オンライン用）</a>、<a href="https://mkc.ne.jp/buying-tickets/" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline">田町テストセンター</a>。代理店は当サイトが価格を確認できた2社で、国内のすべての販売元を網羅したものではありません。PeopleCertの ITIL 4 の価格は12月3日の確認です。
+          </p>
+          <p className="text-slate-600 leading-relaxed mb-4">
+            会場受験をプロメトリックに直接申し込む場合と、代理店で最も安かったバウチャーとの差額は、ITIL 4 で25,270円、Version 5 で26,970円でした（当サイト算出）。代理店2社とも、バウチャーの発行・納品後は返金やキャンセルができないと案内しており、有効期限もあります（IT&amp;ストラテジーコンサルティングは発行日から1年間、田町テストセンターは納品後6か月以上を保証と記載）。受験日の見通しが立ってから購入することをおすすめします。
+          </p>
+
+          <h3 className="text-lg font-bold text-slate-800 mt-6 mb-3">2027年1月の価格改定</h3>
+          <p className="text-slate-600 leading-relaxed mb-4">
+            PeopleCertの認定パートナーであるIT&amp;ストラテジーコンサルティングは、PeopleCertの認定試験の価格が世界的な物価上昇を反映して2027年1月から5％前後引き上げられると<a href="https://itstrategy.jp/archives/41596" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline">告知しています</a>（2026年12月13日更新）。同社のバウチャーは、2026年12月30日までの入金が現行価格、12月31日以降の入金が新価格です。
+          </p>
+          <div className="overflow-x-auto">
+            <table className="w-full text-sm border border-slate-200">
+              <thead className="bg-slate-50">
+                <tr>
+                  <th className={th}>同社のバウチャー（税込）</th>
+                  <th className={th}>12月30日までの入金</th>
+                  <th className={th}>12月31日以降の入金</th>
+                  <th className={th}>差額</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td className={td}>会場用 ITIL 4</td><td className={tdr}>55,660円</td><td className={tdr}>58,520円</td><td className={tdr}>2,860円</td></tr>
+                <tr><td className={td}>会場用 Version 5</td><td className={tdr}>58,410円</td><td className={tdr}>61,380円</td><td className={tdr}>2,970円</td></tr>
+                <tr><td className={td}>オンライン用（ITIL 4・Version 5 共通）</td><td className={tdr}>64,240円</td><td className={tdr}>67,540円</td><td className={tdr}>3,300円</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-slate-500 mt-2 mb-4">
+            出典：IT&amp;ストラテジーコンサルティングの告知・販売ページ（2026年12月16日確認）。差額は当サイトの計算です。PeopleCertとプロメトリックの改定後の価格は、当サイトが確認したページには記載がありませんでした。
+          </p>
+
+          <h3 className="text-lg font-bold text-slate-800 mt-6 mb-3">試験会場（プロメトリック）で受験する場合</h3>
+          <ul className="text-slate-600 leading-relaxed space-y-2 list-disc pl-5 mb-4">
+            <li>日本語の Version 5 の試験も会場で予約できます（試験番号は ITIL 4 が PC0-003J、Version 5 が PC0-005J）。</li>
+            <li>試験時間は、秘密保持契約の確認・操作説明・アンケートの15分を含めて75分です。</li>
+            <li>予約は試験日の60日前から3営業日前まで（土日の試験は4営業日前まで）です。祝日・年末年始休業を除いて通年で実施されています。</li>
+            <li>試験日の29日前からの変更・キャンセルには1,188円（税込）の手数料がかかります。</li>
+            <li>支払方法は、クレジットカード、コンビニエンスストア、Pay-easy、受験チケット（バウチャー）です。</li>
+          </ul>
+
+          <h3 className="text-lg font-bold text-slate-800 mt-6 mb-3">PeopleCertに直接申し込む場合（オンライン受験）</h3>
+          <p className="text-slate-600 leading-relaxed mb-4">
+            PeopleCertの製品ページを所在地「日本」で表示したところ、ITIL Foundation (Version 5) と ITIL 4 Foundation の購入の選択肢は次の3つでした（いずれも税込、2026年12月3日確認。Version 5 は12月16日に再確認し、変更はありませんでした）。
           </p>
           <div className="overflow-x-auto">
             <table className="w-full text-sm border border-slate-200">
@@ -454,8 +545,10 @@ export default function ItilFoundationPage() {
         </section>
 
         <section id="sources" className="mb-12 scroll-mt-20">
-          <h2 className="text-xl font-bold text-slate-800 mb-4">出典一覧（確認日：2026年12月3日）</h2>
+          <h2 className="text-xl font-bold text-slate-800 mb-4">出典一覧（確認日：2026年12月3日、受験料は12月16日）</h2>
           <ul className="text-xs text-slate-600 leading-6 space-y-1 break-all">
+            <li>プロメトリック「PeopleCert／ITIL(R) ファンデーション試験」：<a href="https://www.prometric-jp.com/examinee/test_list/archives/9" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline">https://www.prometric-jp.com/examinee/test_list/archives/9</a></li>
+            <li>IT&amp;ストラテジーコンサルティング「ITIL,PRINCE2試験価格改定について」：<a href="https://itstrategy.jp/archives/41596" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline">https://itstrategy.jp/archives/41596</a></li>
             <li>PeopleCert「ITIL Foundation (Version 5)」：<a href="https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-5-foundation-version-50-4154" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline">https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-5-foundation-version-50-4154</a></li>
             <li>PeopleCert「ITIL 4 Foundation」：<a href="https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-foundation-2565" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline">https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-foundation-2565</a></li>
             <li>PeopleCert「ITIL Foundation Bridge (Version 5)」：<a href="https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-foundation-bridge-version-5-4158" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline">https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-foundation-bridge-version-5-4158</a></li>

@@ -326,7 +326,7 @@ const knowledgeCategories = [
       { name: "Visual Basicとは", href: "/knowledge/visual-basic/", desc: "VB6・VB.NET・VBA・VBScriptの4系統の最新版とサポート状況を公式資料で整理し、.NET各版のSDKに含まれるVBの版を集計します。" },
       { name: "プロビジョニングとは", href: "/knowledge/provisioning/", desc: "NIST・SCIM（RFC 7644）・AWS・Microsoftなどの公式定義を対象別に比べ、IaC・構成管理・デプロイとの違いとIPAシラバスでの扱いを整理します。" },
       { name: "ネイティブアプリとは", href: "/knowledge/native-app/", desc: "Webアプリ・PWA・Flutter等との違いを、公式資料から作成した配布・費用・使える機能の比較表と開発者調査の集計でご説明します。" },
-      { name: "ITILファンデーションの難易度", href: "/knowledge/itil-foundation/", desc: "試験仕様（40問・60分・65％）と日本の受験料を公式で確認し、合格に必要な正答数とITサービスマネージャ試験との比較表を掲載します。" },
+      { name: "ITILファンデーションの受験料と難易度", href: "/knowledge/itil-foundation/", desc: "会場・オンラインの受験料と2027年1月の価格改定、試験仕様（40問・60分・65％）を確認し、合格に必要な正答数とITサービスマネージャ試験との比較表を掲載します。" },
       { name: "CompTIA Security+の難易度", href: "/knowledge/comptia-security-plus/", desc: "V7（SY0-701）とV8（SY0-801）の出題比率と終了日、再受験の条件、国家資格・CISSPとの違いを公式資料で比べました。" },
       { name: "クローリングとは", href: "/knowledge/crawling/", desc: "クローラーの仕組みとrobots.txtの規則をRFC 9309とGoogle公式で整理し、当サイトのrobots.txtをPythonで判定した結果と著作権法の条文を掲載します。" },
       { name: "ホワイトハッカーとは", href: "/knowledge/white-hacker/", desc: "公的資料での位置づけを法令検索で確かめ、勉強の進め方、公的教材の公式条件の比較、支援士試験の年齢別合格率（当サイト集計）、不正アクセス禁止法の条文を整理します。" },

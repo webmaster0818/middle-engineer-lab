@@ -351,6 +351,7 @@ export default function ITServiceManagerCertPage() {
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
             {[
               { name: "応用情報技術者の転職価値", href: "/cert/applied-info/" },
+              { name: "ITIL ファンデーションの受験料と難易度", href: "/knowledge/itil-foundation/" },
               { name: "情報処理安全確保支援士の転職価値", href: "/cert/security-specialist/" },
               { name: "エンジニアの資格比較", href: "/cert/" },
               { name: "インフラエンジニア転職ガイド", href: "/skill/infrastructure/" },
