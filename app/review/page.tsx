@@ -39,7 +39,7 @@ const categories = [
       { slug: "type-agent", name: "type転職エージェントIT", desc: "首都圏のIT/Web求人と年収交渉に注力" },
       { slug: "cloudlink", name: "クラウドリンク（現AIdea Career）", desc: "AI・IT/機電エンジニア専門、審査を通過した求人のみ紹介" },
       { slug: "willof-tech", name: "ウィルオブテック", desc: "上場ウィルグループ運営。専属2名体制で年収アップを支援する経験者向けサービス" },
-      { slug: "techclips", name: "TechClips", desc: "自社開発企業100%・年収500万円以上に特化。首都圏向け" },
+      { slug: "techclips", name: "TechClips", desc: "現役エンジニアが担当。公開求人677件はほぼ東京都内（12/17確認）" },
       { slug: "unison-career", name: "ユニゾンキャリア", desc: "IT/Web業界専門。未経験〜経験者まで幅広く対応" },
       { slug: "techgate-expert", name: "テックゲートエキスパート", desc: "株式会社セルバ運営。ハイクラスSE・ITコンサルへのキャリアアップを支援" },
       { slug: "edb-agent", name: "EDBエージェント", desc: "エンジニアデータバンク運営。実務経験者のアドバイザーとOB/OG面談" },

@@ -4,9 +4,9 @@ import Breadcrumb from "@/components/Breadcrumb";
 import ArticleJsonLd from "@/components/ArticleJsonLd";
 import DataNote from "@/components/DataNote";
 
-const TITLE = "TechClipsエージェントの評判・口コミ｜30代40代エンジニア転職";
+const TITLE = "TechClipsエージェントの評判・口コミ｜公開求人677件と評判記事4本で検証【2026年12月】";
 const DESCRIPTION =
-  "TechClips（テッククリップス）エージェント（notari株式会社運営）の評判・口コミを30代40代エンジニア目線で検証します。自社開発企業100%・年収500万円以上の求人、首都圏限定の対応、年収アップ実績、向き不向きを公式情報と出典を明記して解説します。";
+  "TechClips（テッククリップス）エージェントの評判・口コミを検証しています。公開求人677件の勤務地・年収・職種の集計、公式の体験談10件の年収の変化、評判記事4本に共通する不満（首都圏への集中・求人数・対応）をまとめています。";
 const URL = "/review/techclips/";
 
 export const metadata: Metadata = {
@@ -17,10 +17,12 @@ export const metadata: Metadata = {
 
 const toc = [
   { id: "summary", label: "要点（どんな人向けか）" },
-  { id: "basic", label: "基本データ表（2026年6月時点）" },
+  { id: "basic", label: "基本データ表（2026年12月17日確認）" },
+  { id: "jobs", label: "公開求人677件の集計" },
+  { id: "voices", label: "公式の体験談10件の集計" },
   { id: "strength", label: "特徴・強み" },
-  { id: "good", label: "良い評判の傾向" },
-  { id: "bad", label: "悪い評判の傾向と対処法" },
+  { id: "good", label: "良い評判" },
+  { id: "bad", label: "悪い評判と対処法" },
   { id: "salary", label: "30代・40代の年収相場データ" },
   { id: "middle", label: "30代・40代エンジニアの活用戦略" },
   { id: "fit", label: "向いている人／向いていない人" },
@@ -31,62 +33,89 @@ const toc = [
 ];
 
 const basicData: [string, string][] = [
-  ["運営会社", "notari株式会社（2014年設立／アプリ開発も手がける）"],
-  ["サービス種別", "正社員向け転職エージェント（ITエンジニア特化）"],
-  ["対象", "ITエンジニア（実務経験者・正社員転職）"],
-  ["紹介先の特徴", "紹介求人の100%が自社開発（自社サービス）企業という公式説明"],
-  ["求人の年収", "求人の100%が年収500万円以上。500万〜2,000万円以上で絞り込み可（公式）"],
-  ["年収アップ実績", "利用者の95%が年収アップという二次情報（時点・調査条件要確認）"],
-  ["対応エリア", "首都圏限定（東京・神奈川・埼玉・千葉中心。東京求人が中心という声も）"],
-  ["関連サービス", "AI年収提案型スカウト『TechClips ME』も提供"],
-  ["料金", "求職者無料"],
+  ["運営会社", "notari株式会社（2014年12月設立・東京都港区）"],
+  ["許可番号", "有料職業紹介 13-ユ-308393"],
+  ["対象", "ITエンジニア（SIer・SESから事業会社やITコンサルへの転職が中心）"],
+  ["紹介先", "事業会社に特化。ITコンサルティングファームの求人も多数（公式）"],
+  ["求人数", "公式の案内は5,000件超。サイトで見られる公開求人は677件（当サイトが数えた件数）"],
+  ["求人の年収", "年収500万円以上の求人のみ（公式）"],
+  ["実績", "利用者の95%が年収アップ、転職後1年以内の離職者ゼロを更新中（公式。集計した期間と人数の記載はありません）"],
+  ["対応エリア", "首都圏（東京・神奈川・埼玉・千葉）が中心"],
+  ["担当者", "現役エンジニアのキャリアコンサルタント"],
+  ["料金", "求職者は無料"],
+];
+
+// 公開求人の集計：agent.tech-clips.com/jobs/ の34ページ・677件を2026-12-17に全件確認
+const jobStats: [string, string][] = [
+  ["勤務地", "東京都671件／記載なし6件"],
+  ["年収の表示", "応相談429件（63%）／上限額の表示あり248件"],
+  ["上限額の内訳", "500万〜700万円が34件／800万〜900万円が144件／1,000万円以上が70件"],
+  ["多い職種", "サーバーサイド80件／アプリ54件／インフラ50件／フロントエンド49件／社内SE35件"],
+  ["管理・上流の職種", "PM25件／プロダクトマネージャー24件／EM20件／ITコンサルタント14件"],
+  ["フルリモートの語を含む求人", "18件"],
+  ["求人を出している企業", "52社。DMM.com 83件、freee 47件、クラスメソッド 45件など上位4社で約3割"],
+];
+
+// 公式「利用者の声」10件（本人申告・2026-12-17確認）
+const voices: [string, string, string][] = [
+  ["49歳・男性", "ITエンジニア → ITコンサル", "800万→1,000万円"],
+  ["48歳・女性", "デザイナー → ITコンサルタント", "1,200万→1,400万円"],
+  ["47歳・女性", "PM → ITコンサルタント", "650万→800万円"],
+  ["40歳・男性", "ITエンジニア → ITコンサル", "800万→950万円"],
+  ["37歳・男性", "バックエンド → ITコンサルタント", "860万→1,100万円"],
+  ["36歳・女性", "ITエンジニア → ITコンサルタント", "600万→750万円"],
+  ["29歳・女性", "バックエンド → ITコンサルタント", "500万→650万円"],
+  ["29歳・女性", "テストエンジニア → テスト設計者", "300万→380万円"],
+  ["25歳・男性", "ITエンジニア → ITコンサル", "300万→500万円"],
+  ["25歳・女性", "データアナリスト → CRMコンサルタント", "350万→460万円"],
 ];
 
 const goodReviews = [
   {
-    title: "自社開発企業に絞って紹介してもらえる",
-    body: "サクフリやQiita Job Change等の口コミ系では、紹介求人が自社開発（自社サービス）企業100%という点を評価する傾向の声が見られます。受託・SES中心のキャリアから自社開発へ移りたい人にとって、企業選別の手間が省ける点が支持されています。",
+    title: "担当者が現役エンジニアで、技術の話が通じる（4本中4本）",
+    body: "4本すべてが良い点として挙げています。他社では技術の話が通じにくかったという比較や、スキルを正確に見てもらえたという声が載っています。公式サイトのよくある質問にも、担当者が自社サービスの開発を兼務していると書かれています。",
   },
   {
-    title: "年収500万円以上の高年収求人に特化",
-    body: "公式では求人の100%が年収500万円以上とされ、二次情報では利用者の95%が年収アップしたとされます。高年収・好条件に絞られているため、年収を上げたい経験者と相性が良いという傾向の声があります。",
-  },
-  {
-    title: "現役エンジニア視点のサポート・自社開発のツール",
-    body: "二次情報では、IT業界に詳しいコンサルタントから現場目線のアドバイスを受けられたという傾向の声があります。運営のnotari株式会社がアプリ開発も手がけており、サービスのツールが整っているという評価もあります。",
+    title: "年収が上がる求人を紹介された（4本中4本）",
+    body: "4本とも、年収500万円以上の求人に絞っている点か、年収が上がった声のどちらかを載せています。公式の体験談10件でも、全員の年収が上がっています。ただし、公開求人の63%は年収が「応相談」で、金額は面談で確かめる必要があります。",
   },
 ];
 
 const badReviews = [
   {
-    title: "対応エリアが首都圏に限られる",
-    body: "対応エリアが首都圏（東京・神奈川・埼玉・千葉中心）に限られ、「今は東京の求人しかない」という利用者の声も見られます。地方在住・地方転職には向きにくい傾向があります。",
-    cope: "地方やフルリモートを希望する場合は、全国対応のdodaや、リモート求人も扱うレバテックキャリア（/review/levtech/）を併用すると選択肢が広がります。",
+    title: "求人が東京・首都圏に集中している（4本中4本）",
+    body: "4本すべてが挙げている不満です。「東京を除く関東圏で探したが、東京の求人しかないと言われた」という投稿も引用されています。当サイトが公開求人677件を確認したところ、勤務地は東京都が671件、記載なしが6件で、神奈川・埼玉・千葉を勤務地とする公開求人は見つかりませんでした。",
+    cope: "東京都内へ通えるかどうかを先に判断してください。地方勤務を希望する場合は、全国の求人を扱うdodaやレバテックキャリアと併用すると選択肢が増えます。",
   },
   {
-    title: "未経験・経験が浅いと紹介求人が限られる",
-    body: "高年収・自社開発に特化しているため即戦力前提で、実務経験が浅い場合は紹介求人が限られたという傾向の声があります。「未経験お断り」と語られることもあります。",
-    cope: "実務経験が浅い場合は、未経験・第二新卒も扱う総合型エージェント（ワークポート等）で経験を積み、経験を整理してから利用するのが現実的です。",
+    title: "求人数が少ない・希望に合う求人がなかった（4本中3本）",
+    body: "公式サイトも、大手の総合型エージェントより求人数が少ないことを認めています。求人を大量に送るのではなく、経歴に合わせて絞り込む方針と説明しています。",
+    cope: "求人の数を見比べたい方は、総合型のエージェントを1社加えてください。公式サイトは併用を認めており、同じ企業への重複応募だけ避けるよう案内しています。",
   },
   {
-    title: "求人の総量は特化ゆえに絞られる",
-    body: "自社開発100%・年収500万円以上という条件で絞っているため、求人の総量では総合型・IT特化大手に見劣りすると感じたという傾向の声があります。",
-    cope: "求人数の網羅性を補うため、IT特化大手のレバテックキャリアやハイクラスのビズリーチを併用し、TechClipsは自社開発・高年収の軸として使い分けるとよいでしょう。",
+    title: "連絡が遅い・対応が冷たいと感じた（4本中3本）",
+    body: "「書類の提出前に1週間以上連絡がなかった」「経歴から転職は難しいとほのめかされ、その後のサポートが減った」という声が引用されています。",
+    cope: "初回の連絡で、希望する連絡手段と時間帯、次の連絡の期日を決めておくと、行き違いを減らせます。",
+  },
+  {
+    title: "未経験や経験の浅い人は紹介を受けにくい（4本中3本）",
+    body: "公式サイトも、向いていない人として「IT業界未経験の方」を挙げ、求人のほとんどが実務経験を前提としていると説明しています。",
+    cope: "実務経験が浅い場合は、未経験者や第二新卒の求人を扱うエージェントを先に検討してください。",
   },
 ];
 
 const fitYes = [
   "IT実務経験のある30代・40代エンジニア",
-  "受託・SESから自社開発（自社サービス）企業へ移りたい",
+  "SIer・SESから事業会社やITコンサルへ移りたい",
   "年収500万円以上の高年収求人を狙いたい",
-  "首都圏（東京・神奈川・埼玉・千葉）で働ける",
+  "東京都内へ通勤できる",
   "現役エンジニア視点のサポートを受けたい",
 ];
 
 const fitNo = [
   "IT実務未経験・経験が浅く即戦力アピールが難しい",
   "地方在住・地方転職を中心に探している",
-  "受託・SIerも含め幅広い求人を比較したい",
+  "SIer・SESへの転職を希望している",
   "フリーランス（業務委託）で単価を最大化したい",
 ];
 
@@ -94,22 +123,22 @@ const flow = [
   {
     step: "STEP1",
     title: "無料登録（約1〜3分）",
-    body: "公式サイトから経歴・希望条件を登録します。自社開発企業への志向や、使いたい技術・希望年収を入力しておくと提案がスムーズです。",
+    body: "公式サイトから経歴・希望条件を登録します。移りたい業界（事業会社・ITコンサルなど）や、使いたい技術・希望年収を入力しておくと提案がスムーズです。",
   },
   {
     step: "STEP2",
     title: "キャリアカウンセリング",
-    body: "現役エンジニア視点のコンサルタントと面談します。自社開発で実現したいこと・希望年収・NG条件をすり合わせます。年収を上げたい軸を最初に明確に伝えます。",
+    body: "現役エンジニア視点のコンサルタントと面談します。転職で実現したいこと・希望年収・避けたい条件をすり合わせます。年収を上げたい軸を最初に明確に伝えます。",
   },
   {
     step: "STEP3",
     title: "求人紹介・応募確認",
-    body: "自社開発・年収500万円以上の求人の紹介を受けます。応募は自分の同意後に進めるよう明言し、応募先を都度確認します。",
+    body: "年収500万円以上の求人の紹介を受けます。応募は自分の同意後に進めるよう明言し、応募先を都度確認します。",
   },
   {
     step: "STEP4",
     title: "書類添削・面接対策・選考",
-    body: "職務経歴書の添削や面接対策を受けて選考に進みます。自社開発企業の選考傾向を踏まえ、技術経歴の見せ方を相談できます。",
+    body: "職務経歴書の添削や面接対策を受けて選考に進みます。応募先に合わせた技術経歴の見せ方を相談できます。",
   },
   {
     step: "STEP5",
@@ -120,32 +149,36 @@ const flow = [
 
 const faqs = [
   {
-    q: "TechClipsエージェントの運営会社はどこですか？",
-    a: "2014年設立のnotari株式会社が運営しています。アプリ開発も手がける会社で、IT業界向けのWebメディアやスカウトサービス『TechClips ME』も提供しています。",
+    q: "TechClipsエージェントの評判は良いですか？",
+    a: "評判記事4本（2026年12月17日確認）では、担当者が現役エンジニアで話が通じる点を4本すべてが評価しています。一方で、求人が東京・首都圏に集中している点も4本すべてが不満として挙げています。東京都内で働けるかどうかで評価が分かれます。",
   },
   {
-    q: "本当に自社開発企業だけを紹介してもらえますか？",
-    a: "公式では紹介求人の100%が自社開発（自社サービス）企業とされています。受託・SES中心のキャリアから自社開発へ移りたい人にとって、企業選別の手間が省けるのが特徴です。最新の方針は公式サイトでご確認ください。",
-  },
-  {
-    q: "年収はどのくらいの求人がありますか？",
-    a: "公式では求人の100%が年収500万円以上とされ、500万〜2,000万円以上の範囲で絞り込めます。二次情報では利用者の95%が年収アップしたとされますが、上がり幅は個人の経験・スキル・ポジションによって異なります。",
+    q: "自社開発企業だけを紹介してもらえますか？",
+    a: "公式サイトの現在の説明は「事業会社に特化」で、ITコンサルティングファームの求人も多数あるとしています。「紹介求人の100%が自社開発企業」という記載は、2026年12月17日に確認した公式ページにはありませんでした。公開求人にはNTTデータグループやクラスメソッドなどの求人も含まれます。",
   },
   {
     q: "地方在住でも利用できますか？",
-    a: "対応エリアは首都圏（東京・神奈川・埼玉・千葉中心）に限られ、「今は東京の求人しかない」という利用者の声もあります。地方やフルリモートを希望する場合は、全国対応のdodaやリモート求人も扱うレバテックキャリア（/review/levtech/）の併用を検討してください。",
+    a: "公式サイトは、首都圏以外での勤務を希望する方を「向いていない人」に挙げています。公開求人677件のうち勤務地が東京都のものは671件で、残り6件は勤務地の記載がありません。求人の本文にフルリモートの語があるのは18件です。",
   },
   {
-    q: "未経験でも使えますか？「未経験お断り」は本当ですか？",
-    a: "高年収・自社開発に特化しているため即戦力前提で、実務経験が浅い場合は紹介求人が限られます。「未経験お断り」と語られるのはこのためです。経験が浅い方は、未経験・第二新卒も扱うワークポートなどで経験を積んでから利用するのが現実的です。",
+    q: "40代でも利用できますか？",
+    a: "公式の体験談10件のうち4件が40代（40歳・47歳・48歳・49歳）で、4件とも転職先はITコンサルタントです。年収は150万〜200万円上がっています。成功した方だけの声のため、同じ結果になるとは限りません。",
   },
   {
-    q: "登録は無料ですか？",
-    a: "求職者は無料です。求人紹介・書類添削・面接対策・年収交渉まで費用はかかりません。費用は採用企業側が負担します。",
+    q: "年収はどのくらい上がりますか？",
+    a: "公式サイトは利用者の95%が年収アップとしていますが、集計した期間と人数の記載はありません。公開されている体験談10件では、80万〜240万円、平均163万円上がっています（当サイト計算）。",
+  },
+  {
+    q: "未経験でも使えますか？",
+    a: "公式サイトは、IT業界未経験の方を「向いていない人」に挙げています。求人のほとんどが実務経験を前提としているためです。",
+  },
+  {
+    q: "登録すると電話がしつこく来ますか？",
+    a: "公式サイトは、希望する連絡手段と時間帯を初回に聞き、その範囲で連絡すると説明しています。評判記事では、連絡の多さよりも連絡が遅いという不満が引用されています。",
   },
   {
     q: "他社と併用してもいいですか？",
-    a: "併用は可能で、一般に2〜3社の併用が推奨されています。自社開発・高年収のTechClipsに、IT特化大手のレバテックキャリアや、ハイクラスのビズリーチ、全国対応のdodaを組み合わせる使い方があります。",
+    a: "公式サイトは併用して構わないと案内しています。同じ企業への重複応募だけ避けるよう求めています。",
   },
 ];
 
@@ -189,18 +222,17 @@ export default function TechClipsReview() {
           TechClipsエージェントの評判・口コミ【30代・40代エンジニア向け】
         </h1>
         <p className="text-slate-500 text-sm mb-6">
-          最終更新: 2026年6月 ｜ 自社開発100%・高年収特化の正社員転職エージェントを口コミの傾向と公開情報で検証
+          最終更新: 2026年12月17日 ｜ 公開求人677件・公式の体験談10件・評判記事4本で検証
         </p>
         <p className="text-slate-600 text-sm leading-relaxed mb-4">
-          TechClips（テッククリップス）エージェントは、notari株式会社が運営する<span className="font-bold">ITエンジニア特化の正社員転職エージェント</span>です。紹介求人の100%が自社開発（自社サービス）企業で、求人の100%が年収500万円以上という高年収特化が特徴です（対応は首都圏限定）。本記事では評判・口コミを口コミプラットフォームの傾向と公表情報に基づき、30代・40代エンジニアの視点で整理します。架空の体験談は掲載せず、出典のある情報のみを扱います。
+          TechClips（テッククリップス）エージェントは、担当者が現役エンジニアで技術の話が通じる点が評価されている、<span className="font-bold">ITエンジニア専門の転職エージェント</span>です。不満で最も多いのは、求人が東京・首都圏に集中していることです。当サイトが公開求人677件をすべて確認したところ、勤務地は東京都が671件、記載なしが6件でした。東京都内で事業会社やITコンサルへ移りたい経験者に向いています。
         </p>
         <DataNote
-          surveyedAt="2026年6月"
+          surveyedAt="2026年12月17日"
           sources={[
-            "TechClips公式（notari株式会社）",
-            "サクフリ",
-            "Qiita Job Change",
-            "複数転職系メディア集計値",
+            "TechClipsエージェント公式サイト（公開求人・利用者の声・サービス紹介）",
+            "notari株式会社",
+            "評判記事4本（本文に記載）",
           ]}
         />
 
@@ -209,12 +241,13 @@ export default function TechClipsReview() {
           <div className="bg-petrol-soft border border-[var(--line)] rounded-xl p-6">
             <h2 className="text-lg font-bold text-blue-900 mb-3">このような方におすすめ</h2>
             <p className="text-sm text-blue-900 mb-3">
-              <span className="font-bold">総合評価：首都圏で、自社開発企業への高年収転職を狙う経験者向けです</span>。要約すると「受託・SESから自社開発へ、年収を上げて移りたい首都圏のIT実務経験者」向けのエージェントです。
+              <span className="font-bold">総合評価：東京都内で、SIer・SESから事業会社やITコンサルへ年収を上げて移りたい経験者向けです。</span>
             </p>
             <ul className="text-sm text-blue-900 space-y-1">
-              <li>・紹介求人の100%が自社開発企業です。企業選別の手間が省けます。</li>
-              <li>・求人の100%が年収500万円以上です。利用者の95%が年収アップしたとされています（二次情報）。</li>
-              <li>・一方で、対応は首都圏限定で即戦力が前提です。地方や幅広い求人を探す場合は、dodaやレバテックキャリアとの併用が現実的です。</li>
+              <li>・公式の体験談10件は全員の年収が上がり、上がり幅は平均163万円です（当サイト計算）。9件の転職先はコンサルタント職です。</li>
+              <li>・40代の体験談が4件あります。</li>
+              <li>・公開求人の63%は年収が「応相談」です。金額の範囲は面談で確認してください。</li>
+              <li>・地方勤務や、SIer・SESへの転職を希望する方には向いていません。</li>
             </ul>
           </div>
         </section>
@@ -235,7 +268,7 @@ export default function TechClipsReview() {
 
         {/* 基本データ */}
         <section id="basic" className="mb-10 scroll-mt-20">
-          <h2 className="text-xl font-bold text-slate-800 mb-4">基本データ表（2026年6月時点）</h2>
+          <h2 className="text-xl font-bold text-slate-800 mb-4">基本データ表（2026年12月17日確認）</h2>
           <div className="bg-slate-50 rounded-xl border border-slate-200 overflow-hidden">
             <table className="w-full text-sm">
               <tbody>
@@ -251,7 +284,64 @@ export default function TechClipsReview() {
             </table>
           </div>
           <p className="text-xs text-slate-400 mt-2">
-            ※運営会社・自社開発100%・年収500万円以上・対応エリアは公式情報、年収アップ率95%は二次情報（時点・調査条件要確認）です。
+            ※<a href="https://agent.tech-clips.com/services/aboutagent/" target="_blank" rel="nofollow noopener" className="underline">公式サイトのサービス紹介</a>・<a href="https://notari.co.jp/" target="_blank" rel="nofollow noopener" className="underline">運営会社のサイト</a>で2026年12月17日に確認しました。
+          </p>
+        </section>
+
+        {/* 公開求人の集計 */}
+        <section id="jobs" className="mb-10 scroll-mt-20">
+          <h2 className="text-xl font-bold text-slate-800 mb-4">公開求人677件の集計（勤務地・年収・職種）</h2>
+          <p className="text-sm text-slate-600 leading-relaxed mb-4">
+            公式サイトの<a href="https://agent.tech-clips.com/jobs/" target="_blank" rel="nofollow noopener" className="text-petrol hover:underline">公開求人一覧</a>を2026年12月17日にすべて確認し、当サイトで数えました。
+          </p>
+          <div className="bg-slate-50 rounded-xl border border-slate-200 overflow-hidden mb-4">
+            <table className="w-full text-sm">
+              <tbody>
+                {jobStats.map(([label, value], i) => (
+                  <tr key={i} className={i % 2 === 0 ? "bg-white" : "bg-slate-50"}>
+                    <th className="px-4 py-3 text-left font-medium text-slate-700 w-1/3 border-b border-slate-200 align-top">{label}</th>
+                    <td className="px-4 py-3 text-slate-600 border-b border-slate-200">{value}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="text-sm text-slate-600 leading-relaxed mb-3">
+            公式サイトは首都圏（東京・神奈川・埼玉・千葉）を対応エリアとしていますが、公開求人で勤務地が分かるものはすべて東京都でした。求人名に「大阪」を含むものも、勤務地の欄は東京都の住所です。神奈川・埼玉・千葉での勤務を希望する場合は、非公開求人の有無を面談で確認してください。
+          </p>
+          <p className="text-sm text-slate-600 leading-relaxed">
+            公開求人には「株式会社ミクシィ」（現・MIXI）のように以前の社名のまま載っているものもあります。募集が続いているかどうかは、応募の前に担当者へ確認することをおすすめします。非公開求人は、この集計に含まれていません。
+          </p>
+        </section>
+
+        {/* 公式の体験談 */}
+        <section id="voices" className="mb-10 scroll-mt-20">
+          <h2 className="text-xl font-bold text-slate-800 mb-4">公式の体験談10件で年収はどう変わったか</h2>
+          <p className="text-sm text-slate-600 leading-relaxed mb-4">
+            公式サイトの<a href="https://agent.tech-clips.com/voices/" target="_blank" rel="nofollow noopener" className="text-petrol hover:underline">利用者の声</a>に載っている10件を、年齢の高い順に並べました（2026年12月17日確認）。
+          </p>
+          <div className="bg-slate-50 rounded-xl border border-slate-200 overflow-hidden mb-4">
+            <table className="w-full text-sm">
+              <thead>
+                <tr className="bg-slate-100 text-slate-700">
+                  <th className="px-3 py-2 text-left font-medium">年齢・性別</th>
+                  <th className="px-3 py-2 text-left font-medium">転職前 → 転職後</th>
+                  <th className="px-3 py-2 text-left font-medium">年収</th>
+                </tr>
+              </thead>
+              <tbody>
+                {voices.map(([a, b, c], i) => (
+                  <tr key={i} className={i % 2 === 0 ? "bg-white" : "bg-slate-50"}>
+                    <td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">{a}</td>
+                    <td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">{b}</td>
+                    <td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">{c}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="text-sm text-slate-600 leading-relaxed">
+            年収の上がり幅は80万〜240万円、平均163万円です（当サイト計算・本人申告の金額）。10件中9件はコンサルタント職への転職で、事業会社の開発職に移った例は載っていません。公式サイトも、転職を決めた方の声だけで、途中で他社を選んだ方や求人を紹介できなかった方の声は含まれないと説明しています。
           </p>
         </section>
 
@@ -260,27 +350,21 @@ export default function TechClipsReview() {
           <h2 className="text-xl font-bold text-slate-800 mb-4">TechClipsエージェントの特徴・強み</h2>
           <div className="space-y-4">
             <div className="bg-petrol-soft rounded-lg p-5">
-              <h3 className="font-bold text-blue-800 mb-2">1. 自社開発企業100%に特化</h3>
+              <h3 className="font-bold text-blue-800 mb-2">1. 担当者が現役エンジニア</h3>
               <p className="text-sm text-petrol-deep">
-                紹介求人の100%が自社開発（自社サービス）企業という公式説明があります。受託・SES中心のキャリアから自社開発へ移りたい人にとって、企業を一から選別する手間が省けるのが最大の特徴です。
+                公式サイトは、担当者がIT業界を数社経験し、自社サービスの開発も兼務していると説明しています。使っている技術を一から説明したくない方に合います。
               </p>
             </div>
             <div className="bg-petrol-soft rounded-lg p-5">
-              <h3 className="font-bold text-blue-800 mb-2">2. 年収500万円以上の高年収特化</h3>
+              <h3 className="font-bold text-blue-800 mb-2">2. SIer・SESから事業会社やITコンサルへの転職が中心</h3>
               <p className="text-sm text-petrol-deep">
-                求人の100%が年収500万円以上で、500万〜2,000万円以上の範囲で絞り込めます。二次情報では利用者の95%が年収アップしたとされ、年収を上げたい経験者と相性が良い指標です。
+                公式サイトは紹介先を「事業会社に特化」としています。体験談ではITコンサルへの転職が多く、公式サイトも強みとして挙げています。
               </p>
             </div>
             <div className="bg-petrol-soft rounded-lg p-5">
-              <h3 className="font-bold text-blue-800 mb-2">3. 現役エンジニア視点のサポート</h3>
+              <h3 className="font-bold text-blue-800 mb-2">3. 転職するか決めていない段階でも相談できる</h3>
               <p className="text-sm text-petrol-deep">
-                IT業界に詳しいコンサルタントから現場目線のアドバイスを受けられたという傾向の声があります。技術スタックや開発文化の話が通じやすく、自社開発企業の選考対策を相談しやすい点が評価されています。
-              </p>
-            </div>
-            <div className="bg-petrol-soft rounded-lg p-5">
-              <h3 className="font-bold text-blue-800 mb-2">4. 自社開発のサービス基盤</h3>
-              <p className="text-sm text-petrol-deep">
-                運営のnotari株式会社がアプリ開発も手がけており、サービスのツールが整っているという評価があります。AI年収提案型スカウト『TechClips ME』も提供しており、スカウト経由での出会いも狙えます。
+                公式サイトは、キャリア設計の相談だけの申し込みも受け付けており、今の会社に残る結論になっても構わないとしています。
               </p>
             </div>
           </div>
@@ -288,9 +372,9 @@ export default function TechClipsReview() {
 
         {/* 良い評判 */}
         <section id="good" className="mb-10 scroll-mt-20">
-          <h2 className="text-xl font-bold text-slate-800 mb-4">良い評判の傾向（出典明記）</h2>
+          <h2 className="text-xl font-bold text-slate-800 mb-4">評判記事4本に共通する良い評判</h2>
           <p className="text-sm text-slate-600 mb-4">
-            以下は口コミプラットフォーム上の声を傾向としてまとめたものです（原文転載・スコア転載ではありません）。
+            「TechClipsエージェント 評判」で検索して見つかった記事のうち、本文を読めた4本（末尾の参照元に記載）を2026年12月17日に確認し、取り上げている記事の本数を数えました。サービスを紹介する目的の記事が含まれ、公式サイトの声の引用もあるため、好意的な内容に偏っている可能性があります。
           </p>
           <div className="space-y-4">
             {goodReviews.map((r, i) => (
@@ -304,9 +388,9 @@ export default function TechClipsReview() {
 
         {/* 悪い評判 */}
         <section id="bad" className="mb-10 scroll-mt-20">
-          <h2 className="text-xl font-bold text-slate-800 mb-4">悪い評判の傾向と対処法</h2>
+          <h2 className="text-xl font-bold text-slate-800 mb-4">評判記事4本に共通する悪い評判と対処法</h2>
           <p className="text-sm text-slate-600 mb-4">
-            公平性のため、ネガティブな傾向の声と、それぞれへの現実的な対処法もまとめます。
+            同じ4本が挙げている不満を、公式サイトの説明と公開求人の集計に照らして整理しました。
           </p>
           <div className="space-y-4">
             {badReviews.map((r, i) => (
@@ -330,7 +414,7 @@ export default function TechClipsReview() {
             30代・40代エンジニアの年収相場データ
           </h2>
           <p className="text-sm text-slate-600 leading-relaxed mb-4">
-            TechClipsの「求人の100%が年収500万円以上」を活かすには、自分の年代の相場を知っておくことが大切です。以下はレバテックが公表する年代別平均年収（2025年・正社員SE）です。提案された求人や交渉額の妥当性を判断する目安にしてください。
+            TechClipsが扱う「年収500万円以上」の求人が自分に合うかを判断するには、自分の年代の相場を知っておくことが大切です。以下はレバテックが公表する年代別平均年収（2025年・正社員SE）です。提案された求人や交渉額の妥当性を判断する目安にしてください。
           </p>
           <div className="bg-slate-50 rounded-xl border border-slate-200 overflow-hidden mb-4">
             <table className="w-full text-sm">
@@ -352,10 +436,10 @@ export default function TechClipsReview() {
             </table>
           </div>
           <p className="text-sm text-slate-600 leading-relaxed mb-3">
-            年収1,000万円以上の割合は30代で8.01%、40代で12.67%です（レバテック公表・2025年）。厚労省 job tag「システムエンジニア（受託開発）」の平均年収は578.5万円・平均年齢37.1歳で、ミドル層が市場のボリュームゾーンです。求人がすべて500万円以上のTechClipsは、相場の中位以上で自社開発に移りたい層の選択肢になります。
+            年収1,000万円以上の割合は30代で8.01%、40代で12.67%です（レバテック公表・2025年）。厚労省 job tag「システムエンジニア（受託開発）」の平均年収は578.5万円・平均年齢37.1歳で、ミドル層が市場のボリュームゾーンです。年収500万円以上の求人に絞るTechClipsは、30代の平均を上回る年収を目指す方の選択肢になります。
           </p>
           <p className="text-xs text-slate-400">
-            ※出典：レバテック公表の年代別平均年収（2025年）、厚生労働省 job tag、TechClipsの年収アップ実績（二次）。年収は職種・地域・経験により大きく異なります。
+            ※出典：レバテック公表の年代別平均年収（2025年）、厚生労働省 job tag。年収は職種・地域・経験により大きく異なります。
           </p>
         </section>
 
@@ -366,18 +450,18 @@ export default function TechClipsReview() {
           </h2>
           <div className="space-y-4 text-sm text-slate-600 leading-relaxed">
             <p>
-              当サイトはミドルエンジニアの転職を扱う立場から、年代別の使い方を整理します。TechClipsは自社開発100%・高年収特化のため、受託・SESから自社開発へキャリアチェンジしたい30代・40代と相性が良いエージェントです（首都圏前提）。
+              当サイトはミドルエンジニアの転職を扱う立場から、年代別の使い方を整理します。TechClipsは、東京都内でSIer・SESから事業会社やITコンサルへ移りたい30代・40代に合うエージェントです。
             </p>
             <p>
               <span className="font-bold text-slate-700">30代の場合：</span>
-              自社開発への転身と年収アップの両方を狙いやすい年代です。中心となる特化エージェントとして使い、面談では「自社開発で実現したいこと」と「上げたい年収」を明確にすると提案の精度が上がります。求人数を補うため、IT特化大手のレバテックキャリアと併用するのが堅実です。
+              公式の体験談では、37歳が860万円から1,100万円、36歳が600万円から750万円に上がっています。2件ともITコンサルタントへの転職のため、事業会社の開発職を希望する場合は面談でその旨を最初に伝えてください。求人数を補うため、IT特化大手のレバテックキャリアと併用するのが堅実です。
             </p>
             <p>
               <span className="font-bold text-slate-700">40代の場合：</span>
-              自社開発企業はカルチャーフィットや年齢構成を重視することもあるため、マネジメント・アーキテクト・技術選定などミドルならではの強みを前面に出すのが有効です。求人の幅を確保するために、ハイクラスのビズリーチや全国対応のdodaを併用すると選択肢が広がります。
+              体験談10件のうち4件が40代で、4件ともITコンサルタントへの転職です。公開求人にはPM25件、EM20件、システムアーキテクト14件があり、管理や設計の経験を活かせる求人から確認すると効率的です。求人の幅を確保するために、ハイクラスのビズリーチや全国対応のdodaを併用すると選択肢が広がります。
             </p>
             <p>
-              経産省「IT人材需給に関する調査」（2019年公表の試算）では2030年に最大約79万人のIT人材不足が見込まれており、経験あるミドル層への需要は底堅いと考えられます。首都圏限定という制約は踏まえつつ、年収交渉では市場価値を冷静に確認することが大切です。
+              経産省「IT人材需給に関する調査」（2019年公表の試算）では2030年に最大約79万人のIT人材不足が見込まれており、経験あるミドル層への需要は底堅いと考えられます。
             </p>
           </div>
         </section>
@@ -433,7 +517,7 @@ export default function TechClipsReview() {
         <section id="compare" className="mb-10 scroll-mt-20">
           <h2 className="text-xl font-bold text-slate-800 mb-4">他社との使い分け</h2>
           <p className="text-sm text-slate-600 leading-relaxed mb-4">
-            TechClipsは自社開発100%・高年収・首都圏が強みです。求人数の網羅性や全国対応、受託・SIerも含めた比較を補うなら、IT特化大手・総合型・ハイクラスの併用が有効です。
+            TechClipsの公開求人は東京都内に集中しています。地方の求人や、SIerを含めた比較が必要な場合は、次のエージェントとの併用を検討してください。
           </p>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
             <Link href="/review/levtech/" className="block border border-slate-200 rounded-lg px-4 py-3 text-sm font-medium text-slate-700 hover:bg-slate-50 hover:border-petrol transition-colors">
@@ -455,7 +539,7 @@ export default function TechClipsReview() {
         <section id="sources" className="mb-10 scroll-mt-20">
           <h2 className="text-xl font-bold text-slate-800 mb-4">評判・口コミの参照元</h2>
           <p className="text-sm text-slate-600 mb-4 leading-relaxed">
-            本記事の「良い評判・悪い評判の傾向」は、以下の口コミ・評判メディアの公開情報を参照し、傾向として要約したものです（原文・スコアの転載は行っていません）。最終確認日：2026年7月17日。
+            良い評判・悪い評判の本数は、次の4本を数えたものです（2026年12月17日確認）。口コミの原文は、短い引用と要約だけを載せています。
           </p>
           <ul className="space-y-2 text-sm">
             <li className="border border-slate-200 rounded-lg px-4 py-3">
@@ -476,6 +560,26 @@ export default function TechClipsReview() {
                 className="text-petrol hover:underline font-medium"
               >
                 TechClipsエージェントの評判・口コミ（Qiita Job Change）
+              </a>
+            </li>
+            <li className="border border-slate-200 rounded-lg px-4 py-3">
+              <a
+                href="https://talentsquare.co.jp/career/techclips-agent-reputation/"
+                rel="nofollow noopener"
+                target="_blank"
+                className="text-petrol hover:underline font-medium"
+              >
+                TechClipsエージェントの評判・口コミを解説（タレントスクエア）
+              </a>
+            </li>
+            <li className="border border-slate-200 rounded-lg px-4 py-3">
+              <a
+                href="https://tleon.co.jp/media/techclips-review/"
+                rel="nofollow noopener"
+                target="_blank"
+                className="text-petrol hover:underline font-medium"
+              >
+                TechClipsエージェントの評判（tleon）
               </a>
             </li>
           </ul>
@@ -501,7 +605,7 @@ export default function TechClipsReview() {
         <section className="bg-gradient-to-r from-blue-600 to-blue-800 text-white rounded-xl p-8 mb-10 text-center">
           <h2 className="text-xl font-bold mb-3">TechClipsエージェントに無料相談する</h2>
           <p className="text-blue-100 text-sm mb-4">
-            自社開発企業への高年収転職を、エンジニア視点のエージェントに相談してみませんか？
+            東京都内で事業会社やITコンサルへの転職を検討している方は、公式サイトから無料で相談できます。
           </p>
           <a href="https://px.a8.net/svt/ejp?a8mat=4BIQI9+GB1IC2+3SWM+5YRHE" target="_blank" rel="nofollow sponsored noopener" className="inline-block bg-white text-petrol-deep font-bold py-3 px-8 rounded-lg hover:bg-petrol-soft transition-colors">
             TechClipsエージェント公式サイトで無料相談する
