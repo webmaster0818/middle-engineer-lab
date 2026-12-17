@@ -18,12 +18,12 @@ const agents = [
     href: "/review/levtech/",
     type: "IT特化型",
     company: "レバテック株式会社（レバレジーズグループ）",
-    jobs: "約5万件超（2026年5〜6月時点・複数転職メディア集計）",
+    jobs: "53,000件以上（公式・2026年1月時点・非公開求人を含む）",
     area: "首都圏中心（二次情報）",
     field: "IT/Web全般・高年収求人",
     salaryUp: "内定承諾者のうち応募時年収との差が70万円以上＝3人に2人（2023年1月〜2024年3月実績）",
     point:
-      "IT/Webに特化しており、利用者の約80%が20〜30代と、30代の利用者層と合致しています。高年収求人の比率が高く、技術を理解したアドバイザーが付くため、スキルを正しく評価してもらいやすくなります。",
+      "IT/Webに特化しており、実務経験のある30代が技術面の強みを伝えやすいエージェントです。高年収求人の比率が高く、技術を理解したアドバイザーが付くため、スキルを正しく評価してもらいやすくなります。",
     target: "30代全般・年収アップ狙い",
   },
   {
@@ -199,7 +199,7 @@ export default function ThirtiesAgentsPage() {
           <div className="bg-petrol-soft border-l-4 border-petrol rounded-r-lg p-5">
             <h2 className="text-lg font-bold text-blue-900 mb-2 not-prose">30代はIT特化型2社＋総合型1社の併用が基本</h2>
             <ul className="text-sm text-blue-900 leading-relaxed space-y-1 list-disc pl-5">
-              <li>年収アップを狙うなら<strong>レバテックキャリア</strong>を軸にすることをおすすめします。利用者の約80%が20〜30代で年代層が合い、高年収求人比率が高い傾向があります。</li>
+              <li>年収アップを狙うなら<strong>レバテックキャリア</strong>を軸にすることをおすすめします。高年収求人比率が高い傾向があります。</li>
               <li>Web/ゲーム志望や提案スピード重視なら<strong>Geekly</strong>を追加します。求人量と全国対応を補うために<strong>doda</strong>を併用します。</li>
               <li>30代の平均年収は約499万円（レバテック公表・2025年）で、年収1,000万円以上の割合は30代で8.01%となっています。需要領域の実務やリーダー経験を職務経歴書で具体的に示すことが重要です。</li>
             </ul>

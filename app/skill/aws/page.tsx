@@ -42,7 +42,7 @@ const faqs = [
   },
   {
     q: "AWSエンジニアの求人はどの転職サービスが強いですか？",
-    a: "IT/Web特化で高年収求人比率が高いレバテックキャリア、年収750万円以上のハイクラス層を狙えるビズリーチ、求人数が国内最大級のリクルートエージェントITの併用が一般的です。レバテックは利用者の約8割が20〜30代で、ミドル層も対象に含まれます（2026年6月時点・各社公表/二次情報）。",
+    a: "IT/Web特化で高年収求人比率が高いレバテックキャリア、年収750万円以上のハイクラス層を狙えるビズリーチ、求人数が国内最大級のリクルートエージェントITの併用が一般的です。",
   },
   {
     q: "オンプレミスからAWSへキャリアチェンジできますか？",
@@ -272,7 +272,7 @@ export default function AwsSkillPage() {
           <div className="space-y-4">
             <div className="border border-slate-200 rounded-lg p-5">
               <h3 className="font-bold text-slate-800 mb-2">レバテックキャリア</h3>
-              <p className="text-sm text-slate-600 mb-2">IT/Web特化型のエージェントです。利用者の約8割が20〜30代で、高年収求人比率が高いとされます。クラウド・SRE求人を技術に明るいアドバイザー経由で探せます。</p>
+              <p className="text-sm text-slate-600 mb-2">IT/Web特化型のエージェントです。高年収求人比率が高いとされます。クラウド・SRE求人を技術に明るいアドバイザー経由で探せます。</p>
               <Link href="/review/levtech/" className="text-sm text-petrol hover:underline">詳細レビューを見る →</Link>
             </div>
             <div className="border border-slate-200 rounded-lg p-5">

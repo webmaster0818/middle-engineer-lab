@@ -410,7 +410,7 @@ export default function TokyoAreaPage() {
             <div className="bg-petrol-soft rounded-lg p-5">
               <h3 className="font-bold text-blue-800 mb-2">レバテックキャリア（IT/Web特化）</h3>
               <p className="text-sm text-petrol-deep leading-relaxed">
-                IT/Web領域に特化し、首都圏の求人を中心に扱っています。利用者の約8割が20〜30代とされ、高年収求人の比率が高いとされます。書類添削・面接対策の丁寧さやLINEで連絡が完結する点が評価される一方、未経験者には紹介されにくいという声もあります。
+                IT/Web領域に特化し、首都圏の求人を中心に扱っています。高年収求人の比率が高いとされます。書類添削・面接対策の丁寧さやLINEで連絡が完結する点が評価される一方、未経験者には紹介されにくいという声もあります。
                 <Link href="/review/levtech/" className="underline ml-1">詳細レビュー</Link>
               </p>
             </div>

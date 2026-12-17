@@ -193,7 +193,7 @@ export default function AgentRejectionPage() {
                   <td className="px-4 py-3 border border-slate-200 font-medium">
                     <Link href="/review/levtech/" className="text-petrol hover:underline">レバテックキャリア</Link>
                   </td>
-                  <td className="px-4 py-3 border border-slate-200">IT特化型で、利用者の約80%が20〜30代です（公式ガイド）。未経験者の紹介基準は公式に記載がありません。</td>
+                  <td className="px-4 py-3 border border-slate-200">IT特化型の転職エージェントです。未経験者の紹介基準は公式に記載がありません。</td>
                   <td className="px-4 py-3 border border-slate-200">実務経験のある30代</td>
                 </tr>
                 <tr className="bg-slate-50">

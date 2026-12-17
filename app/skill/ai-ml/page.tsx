@@ -283,7 +283,7 @@ export default function AiMlSkillPage() {
           <div className="space-y-4">
             <div className="border border-slate-200 rounded-lg p-5">
               <h3 className="font-bold text-slate-800 mb-2">レバテックキャリア（IT特化エージェント）</h3>
-              <p className="text-sm text-slate-600 mb-2">IT/Web特化で高年収求人比率が高く（600万円以上が公開求人の約8割との二次情報）、AI/MLやMLOpsの専門ポジションを扱います。技術理解のあるアドバイザーに相談しやすいのが利点です。</p>
+              <p className="text-sm text-slate-600 mb-2">IT/Web特化で高年収求人比率が高く（年収700万円以上の求人が公開求人の約7割、OUTSIDEMAGAZINE集計・2026年11月時点）、AI/MLやMLOpsの専門ポジションを扱います。技術理解のあるアドバイザーに相談しやすいのが利点です。</p>
               <Link href="/review/levtech/" className="text-sm text-petrol hover:underline">レバテックキャリアの詳細レビュー →</Link>
             </div>
             <div className="border border-slate-200 rounded-lg p-5">
