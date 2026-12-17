@@ -6,29 +6,31 @@ import DataNote from "@/components/DataNote";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/company/dmm/" },
-  title: "DMM.com エンジニア転職ガイド【2026年版】技術・選考の実態と年収の考え方",
+  title: "DMMの転職と年収｜エンジニア公式求人65件の想定年収・選考【2026年】",
   description:
-    "DMM.com（合同会社DMM.com）へのエンジニア転職を実データで解説します。非上場のため平均年収は公式非開示である点を明記し、Go/PHP/TypeScript等の技術スタック、50以上の事業領域、選考フロー、30代40代の現実までまとめました。",
+    "DMM.comのエンジニア転職を、公式求人65件（2026年12月17日確認）の集計で解説します。想定年収は下限の中央値700万円・上限の中央値1,000万円です。職種別の年収、固定残業、出社方針、使われる技術、選考期間、残業時間をまとめました。",
 };
 
 const basicData: [string, string][] = [
   ["企業名", "合同会社DMM.com（非上場。持株会社は合同会社DMM.com Group）"],
-  ["事業領域", "動画配信・電子書籍・ゲーム・オンライン英会話・FX/金融・太陽光発電など50以上の事業"],
-  ["平均年間給与", "公式非開示（非上場の合同会社で有価証券報告書の提出義務がないため）"],
-  ["平均年齢", "公式非開示（同上）"],
-  ["従業員数", "DMMグループ全体で多数（公式採用ページで最新値を確認）"],
+  ["事業領域", "動画配信・電子書籍・ゲーム・オンライン英会話・FX/金融・太陽光発電など60以上の事業"],
+  ["平均年間給与", "公式非開示（非上場の合同会社のため）。公式求人の想定年収を下記に集計"],
+  ["売上・事業数", "4,287億円・60事業以上・グループ会社26社（公式「数字で見るDMM」）"],
+  ["従業員数", "DMMグループ 5,184名（2025年2月時点）"],
+  ["平均残業時間・有給取得率", "月8.34時間・74.0%（主にDMM.comとEXNOA、2024年3月〜2025年2月）"],
+  ["平均勤続年数", "5.5年（公式「数字で見るDMM」）"],
   ["本社所在地", "東京都港区（六本木）"],
-  ["技術スタック（公式情報ベース）", "Go / PHP / Python / Ruby / TypeScript / React / Vue.js / Django / Rails / MySQL / AWS / GCP（事業・チームにより異なる場合あり）"],
+  ["技術スタック（公式情報ベース）", "AWS / Google Cloud / Go / PHP / Kubernetes / Terraform / Python / MySQL ほか（公式求人65件の記載順位。下記に件数）"],
 ];
 
 const toc = [
   ["conclusion", "転職難易度と向いている人"],
   ["basic", "基本データ（出典明記）"],
-  ["salary-note", "年収について（重要・非開示の前提）"],
+  ["salary-note", "職種別の想定年収（公式求人65件の集計）"],
   ["features", "エンジニア採用の特徴"],
   ["stack", "技術スタック（公式情報ベース）"],
   ["flow", "選考フロー"],
-  ["interview", "面接で重視される点"],
+  ["interview", "面接に向けて準備したいこと"],
   ["middle", "30代・40代エンジニアの視点"],
   ["agents", "転職におすすめのエージェント"],
   ["faq", "よくある質問"],
@@ -37,32 +39,32 @@ const toc = [
 
 const faqs = [
   {
-    q: "DMM.comの平均年収はいくらですか？",
-    a: "DMM.com（合同会社DMM.com）は非上場の合同会社であり、有価証券報告書の提出義務がないため、平均年間給与・平均年齢といった公式の開示データは存在しません。当ページでは創作した数値は掲載していません。実際の提示年収は、募集ポジション・等級・スキルにより決まるため、公式採用ページや転職エージェント経由で個別に確認するのが確実です。",
+    q: "DMM.comのエンジニアの年収はいくらですか？",
+    a: "非上場のため平均年収は公表されていません。公式の求人65件（エンジニア職種・2026年12月17日確認）の想定年収は、下限の中央値が700万円、上限の中央値が1,000万円です。サーバーサイド・バックエンドは500万〜1,200万円、インフラ・SREは500万〜1,500万円の範囲です。",
   },
   {
-    q: "なぜDMMの年収データが載っていないのですか？",
-    a: "上場企業は有価証券報告書で平均年間給与を開示しますが、DMM.comは非上場の合同会社のため、この開示義務がありません。出典のない年収額を掲載することは正確性・信頼性の観点で適切でないと判断し、本ページでは「非開示」と明記しています。",
+    q: "DMMの転職難易度は高いですか？",
+    a: "倍率や通過率は公表されていません。公式求人では、想定年収の下限が700万円以上の求人が64件中38件あり、実務経験のある人を対象とした募集が中心です。年齢制限は設けていないと公式に案内されています。",
   },
   {
-    q: "DMM.comのエンジニア選考フローを教えてください。",
-    a: "公開されている採用情報によると、エンジニア職はスキルチェックシート等を提出して書類選考され、適性検査や複数回の面接（技術面接・課題を含む場合あり）を経て内定に至るのが一般的です。中途は即戦力採用が多く、実務経験が重視されます。職種により内容が異なるため、各求人で確認してください。",
+    q: "DMM.comの選考にはどのくらいかかりますか？",
+    a: "公式のよくある質問では、エントリーから内定までおおよそ1か月程度です。筆記・実技テストは基本的になく、職種により実施される場合は求人票に記載されます。オンライン面接も可能です。",
   },
   {
-    q: "DMM.comの技術スタックを教えてください。",
-    a: "公式技術ブログ・採用情報によると、組織として開発言語をGoに統一する取り組みを進めている部門がある一方、Python/Django、Ruby on Rails、TypeScript/React/Vue.jsなど、事業・チームにより多様な技術が使われています。インフラはAWS・GCPが用いられます。",
+    q: "DMMはリモートワークできますか？",
+    a: "求人により異なります。公式求人65件のうち、リモートと出社のハイブリッド勤務と記載があるのは29件です。DMM GAMESを運営する合同会社EXNOAの15件は、原則として出社勤務と記載されています。",
   },
   {
-    q: "DMM.comはどのような会社ですか？事業領域を教えてください。",
-    a: "DMMグループは、動画配信・電子書籍・オンラインゲーム・オンライン英会話・FX/金融・太陽光発電など50以上の事業を展開する企業グループです。エンタメ・ゲーム・金融を軸に幅広い領域でサービスを運営しているのが特徴です。",
+    q: "DMMの給与に固定残業代は含まれますか？",
+    a: "確認した65件のうち64件の求人票には、固定残業が月45時間分あり、超えた時間外労働分は全額支給と記載されています。公式が公表している平均残業時間は月8.34時間です。",
   },
   {
-    q: "DMM.comのエンジニアに求められる経験を教えてください。",
-    a: "公開情報によると、中途では即戦力採用が中心で、実務経験（目安として3年程度）が求められるポジションが多い傾向があります。事業領域が広いため、Web・ゲームプラットフォーム・インフラなど、応募する領域に合った経験が重視されます。",
+    q: "DMM.comではどのような技術が使われていますか？",
+    a: "公式求人65件の本文では、AWSが30件、Google Cloudが26件、Goが16件、PHP・Kubernetes・Terraformが各14件、Python・MySQLが各12件に記載されています（当サイト集計）。事業やチームにより異なります。",
   },
   {
     q: "30代・40代でもDMM.comに転職できますか？",
-    a: "DMMは多数の事業を抱え、即戦力を求めるポジションが多いため、特定領域での専門性・実績を持つ30代・40代のミドルエンジニアにとって挑戦しやすい環境といえます。年収は非開示のため、提示額は個別求人・面談で必ずご確認ください。",
+    a: "公式のよくある質問では、採用に年齢制限は定めていないとされています。エンジニアリングマネージャー5件の想定年収は800万〜1,500万円、システムアーキテクトは1,000万〜1,500万円で、経験を積んだ人向けの募集もあります。",
   },
 ];
 
@@ -79,31 +81,31 @@ export default function DmmCompanyPage() {
 
   return (
     <>
-      <ArticleJsonLd title="DMM.com エンジニア転職ガイド" description="DMM.com（合同会社DMM.com）へのエンジニア転職を実データで解説します。非上場のため平均年収は公式非開示である点を明記し、Go/PHP/TypeScript等の技術スタック、50以上の事業領域、選考フロー、30代40代の現実までまとめました。" url="/company/dmm/" />
+      <ArticleJsonLd title="DMM.com エンジニア転職ガイド" description="DMM.com（合同会社DMM.com）へのエンジニア転職を実データで解説します。非上場のため平均年収は公式非開示である点を明記し、Go/PHP/TypeScript等の技術スタック、60以上の事業領域、選考フロー、30代40代の現実までまとめました。" url="/company/dmm/" />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
       <Breadcrumb items={[{ name: "AWSの転職ガイド", href: "/skill/aws/" }, { name: "GCPの転職ガイド", href: "/skill/gcp/" }, { name: "フロントエンドスペシャリスト路線の転職ガイド", href: "/skill/react/" }, { name: "Vue.jsの転職ガイド", href: "/skill/vue/" }, { name: "フルスタックの転職ガイド", href: "/skill/typescript/" }, { name: "ホーム", href: "/" }, { name: "企業別ガイド", href: "/company/" }, { name: "DMM.com" }]} />
 
       <article className="max-w-4xl mx-auto px-4 py-10">
-        <h1 className="text-2xl md:text-3xl font-bold text-slate-800 mb-4">DMM.com エンジニア転職ガイド【2026年版】</h1>
-        <p className="text-slate-500 text-sm mb-4">最終更新: 2026年6月 | 50以上の事業を展開する非上場メガベンチャーのエンジニア採用</p>
+        <h1 className="text-2xl md:text-3xl font-bold text-slate-800 mb-4">DMMへの転職ガイド【2026年12月】エンジニアの年収・選考・働き方</h1>
+        <p className="text-slate-500 text-sm mb-4">最終更新: 2026年12月17日 | 60以上の事業を展開する非上場メガベンチャーのエンジニア採用</p>
 
         {/* 直答box (P0/company年収) */}
         <div className="bg-petrol-soft border-l-4 border-petrol-deep rounded-r-xl p-6 mb-6">
-          <h2 className="text-lg font-bold text-slate-900 mb-2">【直答】DMM.comの年収は？</h2>
-          <p className="text-sm leading-7 text-slate-700 mb-3"><strong>DMM.com（合同会社DMM.com）の公式平均年収は非公表です（非上場の合同会社で有価証券報告書の提出義務がないため）。</strong></p>
-          <ul className="text-sm leading-7 text-slate-700 space-y-1.5"><li>・平均年間給与・平均年齢とも公式には非公表です。本ページでは出典のない年収額の創作は行っていません。</li><li>・口コミサイトの参考値はサンプル数・母集団が不明で、有価証券報告書ベースの公式データとは性質が異なります。</li><li>・実際の提示額は募集ポジション・等級・スキルで決定されるため、公式求人票・エージェント経由での確認が必要です。</li></ul>
+          <h2 className="text-lg font-bold text-slate-900 mb-2">DMMのエンジニアの年収は？</h2>
+          <p className="text-sm leading-7 text-slate-700 mb-3"><strong>DMM.comは非上場のため平均年収を公表していません。公式求人65件（エンジニア職種・2026年12月17日確認）の想定年収は、下限の中央値が700万円、上限の中央値が1,000万円です。</strong></p>
+          <ul className="text-sm leading-7 text-slate-700 space-y-1.5"><li>・サーバーサイド・バックエンドは500万〜1,200万円、インフラ・SREは500万〜1,500万円です。</li><li>・想定年収の上限が1,000万円以上の求人は、上限の記載がある55件のうち38件です。</li><li>・選考期間はおおよそ1か月程度、年齢制限はないと公式に案内されています。</li></ul>
         </div>
 
         <p className="text-slate-600 leading-relaxed mb-4">
-          DMM.com（合同会社DMM.com）は、動画配信・電子書籍・オンラインゲーム・オンライン英会話・FX/金融・太陽光発電など50以上の事業を展開する企業グループです。<strong>非上場の合同会社であり、上場企業のような有価証券報告書による平均年収の開示はありません。</strong>本ページでは、公式採用ページ・公式技術ブログ等の公開情報をもとに、創作した数値を用いずにエンジニア転職の実態を整理します。
+          DMM.com（合同会社DMM.com）は、動画配信・電子書籍・オンラインゲーム・オンライン英会話・FX/金融・太陽光発電など60以上の事業を展開する企業グループです。<strong>非上場の合同会社であり、上場企業のような有価証券報告書による平均年収の開示はありません。</strong>本ページでは、公式の求人票と採用ページの記載を集計し、年収・選考・働き方を整理します。
         </p>
 
         <DataNote
-          surveyedAt="2026年6月"
+          surveyedAt="2026年12月17日"
           sources={[
-            "DMMグループ公式 採用ページ／技術ブログ（inside.dmm.com 等）",
-            "DMM公式 企業情報",
-            "口コミプラットフォーム（傾向）",
+            "DMM Group 公式 エンジニア求人65件",
+            "DMM Group 公式 採用情報「よくある質問」",
+            "DMM Group 公式「数字で見るDMM」",
           ]}
         />
 
@@ -111,12 +113,12 @@ export default function DmmCompanyPage() {
           <div className="bg-petrol-soft border border-[var(--line)] rounded-xl p-6">
             <h2 className="text-lg font-bold text-blue-900 mb-3">転職難易度と向いている人</h2>
             <p className="text-sm text-blue-900 leading-relaxed mb-3">
-              DMM.comは<strong>50以上の事業を抱え、Goへの統一などモダンな技術投資も進める非上場メガベンチャー</strong>です。事業領域が非常に広く、Web・ゲームプラットフォーム・インフラなど多様なポジションがあります。非上場のため平均年収は公式非開示で、提示額は個別求人での確認が前提です。
+              DMM.comは<strong>60以上の事業を抱え、Goへの統一などモダンな技術投資も進める非上場メガベンチャー</strong>です。事業領域が非常に広く、Web・ゲームプラットフォーム・インフラなど多様なポジションがあります。平均年収は非公表ですが、公式求人のほとんどに想定年収が記載されています。
             </p>
             <ul className="text-sm text-blue-900 space-y-1.5">
               <li>● <strong>向いている人</strong>：特定領域での実務経験（即戦力）があり、幅広い事業の中で挑戦したいエンジニア</li>
-              <li>● <strong>向いていない人</strong>：開示された年収データを重視して応募先を決めたい人（DMMは非開示）</li>
-              <li>● <strong>30代・40代</strong>：専門性・実績があれば即戦力として評価されやすい傾向があります</li>
+              <li>● <strong>確認が必要な人</strong>：フルリモートを希望する人（求人により、ハイブリッド勤務または原則出社と記載されています）</li>
+              <li>● <strong>30代・40代</strong>：採用に年齢制限はなく、マネージャーやアーキテクトの募集もあります</li>
             </ul>
           </div>
         </section>
@@ -146,81 +148,101 @@ export default function DmmCompanyPage() {
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-slate-400 mt-2">※DMM.comは非上場の合同会社のため、有価証券報告書による平均年収・平均年齢の公式開示はありません。技術スタック・事業領域は公式採用情報・技術ブログ等の公開情報に基づきます（2026年6月時点）。</p>
+          <p className="text-xs text-slate-400 mt-2">※DMM.comは非上場の合同会社のため、有価証券報告書による平均年収・平均年齢の公式開示はありません。売上・従業員数・働き方の数値は公式「数字で見るDMM」、技術は公式求人の集計です（2026年12月17日確認）。</p>
         </section>
 
-        <section id="salary-note" className="mb-10">
-          <h2 className="text-xl font-bold text-slate-800 mb-4">年収について（重要・非開示の前提）</h2>
-          <div className="bg-amber-50 border border-amber-200 rounded-lg p-5 text-sm text-amber-900 leading-relaxed space-y-3">
-            <p>
-              上場企業は有価証券報告書で「平均年間給与」を開示しますが、<strong>DMM.comは非上場の合同会社であり、この開示義務がありません</strong>。そのため、公式な平均年収・平均年齢のデータは存在しません。
-            </p>
-            <p>
-              本ページでは、出典のない年収額を創作して掲載することはしていません。各種口コミサイトに参考値が出ることはありますが、サンプル数や母集団が不明で、提出会社ベースの公式データとは性質が異なります。
-            </p>
-            <p>
-              実際の提示年収は、募集ポジション・等級・スキル・経験により決まります。<strong>正確な金額は、DMM公式採用ページの求人票、または転職エージェント経由で個別に確認するのが確実です。</strong>
-            </p>
+        <section id="salary-note" className="mb-10 scroll-mt-20">
+          <h2 className="text-xl font-bold text-slate-800 mb-4">職種別の想定年収（公式求人65件の集計）</h2>
+          <p className="text-slate-700 text-sm leading-relaxed mb-4">DMM.comは非上場の合同会社で、有価証券報告書による平均年収はありません。当サイトでは、<a href="https://dmm-corp.com/recruit/engineer/" className="text-petrol hover:underline" target="_blank" rel="noopener noreferrer">公式採用サイトのエンジニア求人</a>65件を2026年12月17日にすべて確認し、想定年収を職種別に集計しました。募集元は合同会社DMM.comが49件、合同会社EXNOA（DMM GAMES）が15件、株式会社DMM.com（石川県加賀市）が1件です。</p>
+          <div className="bg-slate-50 rounded-xl border border-slate-200 overflow-x-auto mb-3">
+            <table className="w-full text-sm min-w-[480px]">
+              <thead><tr className="bg-slate-100"><th className="px-3 py-3 text-left font-medium text-slate-700 border-b border-slate-200">職種</th><th className="px-3 py-3 text-left font-medium text-slate-700 border-b border-slate-200">件数</th><th className="px-3 py-3 text-left font-medium text-slate-700 border-b border-slate-200">下限の範囲</th><th className="px-3 py-3 text-left font-medium text-slate-700 border-b border-slate-200">上限の範囲</th></tr></thead>
+              <tbody>
+                <tr className="bg-white"><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">サーバーサイド・バックエンド</td><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">13件</td><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">500万〜800万円</td><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">700万〜1,200万円</td></tr>
+                <tr className="bg-slate-50"><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">インフラ・SRE・ネットワーク・基盤</td><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">13件</td><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">500万〜1,000万円</td><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">850万〜1,500万円</td></tr>
+                <tr className="bg-white"><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">フロントエンド・モバイル・クライアント</td><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">7件</td><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">600万〜800万円</td><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">1,200万円（上限の記載は3件）</td></tr>
+                <tr className="bg-slate-50"><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">エンジニアリングマネージャー</td><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">5件</td><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">800万〜900万円</td><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">1,200万〜1,500万円</td></tr>
+                <tr className="bg-white"><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">プロダクトマネージャー</td><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">5件</td><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">500万〜900万円</td><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">900万〜1,500万円</td></tr>
+                <tr className="bg-slate-50"><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">プロジェクト・プログラムマネージャー</td><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">5件</td><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">600万〜700万円</td><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">900万〜1,200万円</td></tr>
+                <tr className="bg-white"><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">データ・AI</td><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">3件</td><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">650万〜700万円</td><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">1,000万〜1,500万円</td></tr>
+                <tr className="bg-slate-50"><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">セキュリティ</td><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">3件</td><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">600万〜850万円</td><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">850万〜1,200万円</td></tr>
+                <tr className="bg-white"><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">社内システム・コーポレートエンジニア</td><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">3件</td><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">375万〜700万円</td><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">600万〜1,000万円</td></tr>
+              </tbody>
+            </table>
           </div>
+          <p className="text-xs text-slate-500 mb-4">出典：DMM Group 公式求人（2026年12月17日確認）を当サイトが集計。残り8件はディレクター、システムアーキテクト（1,000万〜1,500万円）などです。375万円は石川県加賀市勤務の社内システムエンジニアです。</p>
+          <ul className="space-y-2 text-sm text-slate-600 border border-slate-200 rounded-lg p-5 mb-4">
+            <li className="flex items-start gap-2"><span className="text-petrol shrink-0">●</span><span><strong>下限の中央値は700万円</strong>です（下限の記載がある64件）。700万円以上から始まる求人は38件です。</span></li>
+            <li className="flex items-start gap-2"><span className="text-petrol shrink-0">●</span><span><strong>上限の中央値は1,000万円</strong>です（上限の記載がある55件）。1,000万円以上の求人は38件です。</span></li>
+            <li className="flex items-start gap-2"><span className="text-petrol shrink-0">●</span><span><strong>65件中64件に、月45時間分の固定残業</strong>の記載があり、超えた分は全額支給とされています。提示額を比べる際は、固定残業を含む金額かどうかを確認してください。</span></li>
+          </ul>
         </section>
 
         <section id="features" className="mb-10">
           <h2 className="text-xl font-bold text-slate-800 mb-4">エンジニア採用の特徴</h2>
           <div className="space-y-4">
             <div className="bg-petrol-soft rounded-lg p-5">
-              <h3 className="font-bold text-blue-800 mb-2">50以上の事業を横断する開発機会</h3>
+              <h3 className="font-bold text-blue-800 mb-2">60以上の事業を横断する開発機会</h3>
               <p className="text-sm text-petrol-deep">DMMグループは動画・電子書籍・ゲーム・英会話・FX/金融・太陽光発電など極めて幅広い事業を展開しています。Web、ゲームプラットフォーム、インフラ、データなど多様な領域のポジションがあり、関心に合わせたキャリア選択がしやすい点が特徴です。</p>
             </div>
             <div className="bg-petrol-soft rounded-lg p-5">
-              <h3 className="font-bold text-blue-800 mb-2">Goへの統一などモダンな技術投資</h3>
-              <p className="text-sm text-petrol-deep">公式技術ブログによると、一部の組織では開発言語をGoに統一し、チーム間でノウハウを共有する取り組みが進められています。技術発信（inside.dmm.com等）にも積極的で、技術改善への投資が見られます。</p>
+              <h3 className="font-bold text-blue-800 mb-2">Goの採用が多いバックエンド</h3>
+              <p className="text-sm text-petrol-deep">公式求人65件の本文では、プログラミング言語のうちGoの記載が16件で最も多く、PHP 14件、Python 12件、Java 8件と続きます（当サイト集計・2026年12月17日）。</p>
             </div>
             <div className="bg-petrol-soft rounded-lg p-5">
               <h3 className="font-bold text-blue-800 mb-2">即戦力中心の中途採用</h3>
-              <p className="text-sm text-petrol-deep">公開情報によると、中途採用は即戦力を求めるポジションが多く、実務経験（目安3年程度）が重視されます。応募する事業・領域での経験が評価されやすい傾向があります。</p>
+              <p className="text-sm text-petrol-deep">公式求人65件では、応募する職種の実務経験を条件とする募集が中心です。想定年収の下限が700万円以上の求人が38件あり、経験者向けの水準です。</p>
             </div>
           </div>
         </section>
 
-        <section id="stack" className="mb-10">
-          <h2 className="text-xl font-bold text-slate-800 mb-4">技術スタック（公式情報ベース）</h2>
-          <p className="text-sm text-slate-600 leading-relaxed mb-4">
-            DMMは事業・チームにより技術スタックが大きく異なります。公開されている技術ブログ・採用情報で確認できる主な技術は以下のとおりです。応募先の求人で実際の構成を確認してください。
-          </p>
-          <div className="border border-slate-200 rounded-lg p-5">
-            <ul className="space-y-2 text-sm text-slate-600">
-              <li className="flex items-start gap-2"><span className="text-petrol shrink-0">●</span><span><strong>サーバーサイド</strong>：Go（言語統一の取り組みあり）、PHP、Python（Django）、Ruby（Rails）</span></li>
-              <li className="flex items-start gap-2"><span className="text-petrol shrink-0">●</span><span><strong>Webフロントエンド</strong>：TypeScript、React、Vue.js</span></li>
-              <li className="flex items-start gap-2"><span className="text-petrol shrink-0">●</span><span><strong>データベース</strong>：MySQL 等</span></li>
-              <li className="flex items-start gap-2"><span className="text-petrol shrink-0">●</span><span><strong>インフラ</strong>：AWS、GCP、Docker（AWS Fargate等のコンテナ運用事例あり）</span></li>
-            </ul>
+        <section id="stack" className="mb-10 scroll-mt-20">
+          <h2 className="text-xl font-bold text-slate-800 mb-4">使われている技術（公式求人65件の記載件数）</h2>
+          <p className="text-slate-700 text-sm leading-relaxed mb-4">公式求人65件の仕事内容と応募資格に記載された技術を数えました。福利厚生欄の記載は除いています。</p>
+          <div className="bg-slate-50 rounded-xl border border-slate-200 overflow-x-auto mb-3">
+            <table className="w-full text-sm min-w-[480px]">
+              <thead><tr className="bg-slate-100"><th className="px-3 py-3 text-left font-medium text-slate-700 border-b border-slate-200">分類</th><th className="px-3 py-3 text-left font-medium text-slate-700 border-b border-slate-200">記載件数</th></tr></thead>
+              <tbody>
+                <tr className="bg-white"><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">クラウド</td><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">AWS 30件／Google Cloud（GCP）26件</td></tr>
+                <tr className="bg-slate-50"><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">基盤</td><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">Kubernetes 14件／Terraform 14件／Docker 10件</td></tr>
+                <tr className="bg-white"><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">サーバーサイド言語</td><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">Go 16件／PHP 14件／Python 12件／Java 8件／C# 4件／Ruby 3件／Kotlin 3件</td></tr>
+                <tr className="bg-slate-50"><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">フロントエンド</td><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">React 8件／TypeScript 7件</td></tr>
+                <tr className="bg-white"><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">データベース</td><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">MySQL 12件</td></tr>
+              </tbody>
+            </table>
           </div>
-          <p className="text-xs text-slate-400 mt-2">出典: DMMグループ公式 技術ブログ（inside.dmm.com 等）／採用情報（2026年6月時点）。構成は事業・チームにより異なります。</p>
+          <p className="text-xs text-slate-500 mb-4">出典：DMM Group 公式求人（2026年12月17日確認）を当サイトが集計。1件の求人に複数の技術が記載されている場合は、それぞれに数えています。</p>
+          <p className="text-slate-700 text-sm leading-relaxed mb-4">言語別の転職市場は<Link href="/skill/go/" className="text-petrol hover:underline">Goエンジニアの転職</Link>、<Link href="/skill/aws/" className="text-petrol hover:underline">AWSエンジニアの転職</Link>で解説しています。</p>
         </section>
 
-        <section id="flow" className="mb-10">
-          <h2 className="text-xl font-bold text-slate-800 mb-4">選考フロー（公開情報ベース）</h2>
-          <p className="text-sm text-slate-600 leading-relaxed mb-4">
-            公開されている採用情報をもとにした一般的な流れです。最新の内容は<a href="https://dmm-corp.com/recruit/" className="text-petrol hover:underline" target="_blank" rel="noopener noreferrer">公式採用ページ</a>でご確認ください。
-          </p>
-          <ol className="space-y-2 text-sm text-slate-600 list-decimal list-inside border border-slate-200 rounded-lg p-5">
-            <li>書類選考（スキルチェックシート・職務経歴書等）</li>
-            <li>適性検査（ポジションにより実施）</li>
-            <li>面接（複数回。技術面接・課題を含む場合あり）</li>
-            <li>最終面接</li>
-            <li>内定・オファー面談</li>
-          </ol>
-          <p className="text-xs text-slate-400 mt-2">出典: DMMグループ公式 採用ページ／選考体験談の要約。選考は職種・時期により変動します。</p>
+        <section id="flow" className="mb-10 scroll-mt-20">
+          <h2 className="text-xl font-bold text-slate-800 mb-4">選考の流れと期間</h2>
+          <p className="text-slate-700 text-sm leading-relaxed mb-4"><a href="https://dmm-corp.com/recruit/faq/" className="text-petrol hover:underline" target="_blank" rel="noopener noreferrer">公式のよくある質問</a>（2026年12月17日確認）で案内されている内容です。面接の回数は公表されていません。</p>
+          <div className="bg-slate-50 rounded-xl border border-slate-200 overflow-x-auto mb-3">
+            <table className="w-full text-sm min-w-[480px]">
+              <thead><tr className="bg-slate-100"><th className="px-3 py-3 text-left font-medium text-slate-700 border-b border-slate-200">項目</th><th className="px-3 py-3 text-left font-medium text-slate-700 border-b border-slate-200">公式の案内</th></tr></thead>
+              <tbody>
+                <tr className="bg-white"><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">エントリーから内定までの期間</td><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">おおよそ1か月程度（ポジションにより変動）</td></tr>
+                <tr className="bg-slate-50"><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">筆記・実技テスト</td><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">基本的にはなし。職種により実施する場合があり、求人票に記載</td></tr>
+                <tr className="bg-white"><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">オンライン面接</td><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">可能。応募時に希望を記載</td></tr>
+                <tr className="bg-slate-50"><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">複数職種への応募</td><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">可能。エントリー数の制限は基本的になし</td></tr>
+                <tr className="bg-white"><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">年齢制限</td><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">なし</td></tr>
+                <tr className="bg-slate-50"><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">副業</td><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">可能。所属により規定が異なるため、選考時に確認</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h3 className="font-bold text-slate-800 mb-2">勤務形態の記載</h3>
+          <p className="text-slate-700 text-sm leading-relaxed mb-4">求人65件のうち、リモートと出社のハイブリッド勤務と記載があるのは29件です。合同会社EXNOAの15件は、原則として出社勤務を基本とすると記載されています。残りの求人は、出社日数を面談で確認する必要があります。</p>
         </section>
 
         <section id="interview" className="mb-10">
-          <h2 className="text-xl font-bold text-slate-800 mb-4">面接で重視される点（公開情報・口コミ傾向）</h2>
+          <h2 className="text-xl font-bold text-slate-800 mb-4">面接に向けて準備したいこと</h2>
           <p className="text-sm text-slate-600 leading-relaxed mb-4">
-            公開情報と口コミ傾向から、確認される観点をまとめます（断定的な「質問リスト」は出典が不確かなため掲載していません）。
+            公式求人の応募資格に沿って、準備しておきたい点をまとめます。面接の質問内容は公表されていません。
           </p>
           <ul className="space-y-2 text-sm text-slate-600 border border-slate-200 rounded-lg p-5">
             <li className="flex items-start gap-2"><span className="text-petrol shrink-0">●</span>即戦力としての実務経験・技術力（応募領域の言語/技術）</li>
-            <li className="flex items-start gap-2"><span className="text-petrol shrink-0">●</span>技術面接・課題で示す実装力と設計の妥当性</li>
+            <li className="flex items-start gap-2"><span className="text-petrol shrink-0">●</span>設計の意図や技術選定の理由を説明できること</li>
             <li className="flex items-start gap-2"><span className="text-petrol shrink-0">●</span>応募事業・プロダクトへの理解と志望動機</li>
             <li className="flex items-start gap-2"><span className="text-petrol shrink-0">●</span>チームでの協働姿勢・主体性</li>
           </ul>
@@ -231,10 +253,10 @@ export default function DmmCompanyPage() {
           <h2 className="text-xl font-bold text-slate-800 mb-4">30代・40代エンジニアの視点</h2>
           <div className="space-y-4 text-sm text-slate-600 leading-relaxed">
             <p>
-              DMMは多数の事業を抱え、即戦力を求めるポジションが多いため、<strong>特定領域での専門性・実績を持つ30代・40代のミドルエンジニアにとって挑戦しやすい</strong>環境です。Goへの統一など技術改善も進んでおり、レガシー刷新やアーキテクチャ設計といったミドル層の強みが活きる場面もあります。
+              DMMは多数の事業を抱え、即戦力を求めるポジションが多いため、<strong>特定領域での専門性・実績を持つ30代・40代のミドルエンジニアが検討しやすい</strong>環境です。Goへの統一など技術改善も進んでおり、レガシー刷新やアーキテクチャ設計といったミドル層の強みが活きる場面もあります。
             </p>
             <p>
-              年収面では、DMMは非上場で公式の年収開示がないため、本ページでは具体額を示していません。参考値としてレバテックが公表する正社員SEの年代別平均年収（2025年）は30代約499万円・40代約618万円ですが、これは業界全体の目安であり、DMMの提示額は個別求人によります。30代・40代は<strong>提示額・等級・評価制度を面談で必ず確認する</strong>ことが重要です。
+              年収面では、公式求人の想定年収は下限の中央値が700万円です。参考値としてレバテックが公表する正社員SEの年代別平均年収（2025年）は30代約499万円・40代約618万円ですが、これは業界全体の目安です。30代・40代は<strong>提示額・等級・評価制度を面談で必ず確認する</strong>ことが重要です。
             </p>
             <p>
               事業領域が広いため、これまでの専門性に合うポジションを選べる点はミドル層にとって利点です。<Link href="/age/40s/" className="text-petrol hover:underline">40代の転職事情</Link>や<Link href="/knowledge/salary-40s/" className="text-petrol hover:underline">40代の年収戦略</Link>も合わせて参考にしてください。

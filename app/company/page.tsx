@@ -40,7 +40,7 @@ const categories = [
       { slug: "softbank", name: "ソフトバンク", salary: "全社平均871万円(2026/3)", tech: "Java / Python / AWS / AI/ML", desc: "通信×AIを軸に、大規模インフラと新規事業の両面で事業を進めています。" },
       { slug: "smartnews", name: "SmartNews", salary: "公式平均は非公開", tech: "Java / Scala / Spark / AWS", desc: "大規模配信×機械学習を少数精鋭で支えるメディアテックです。" },
       { slug: "gmo-internet", name: "GMOインターネットグループ", salary: "持株693万円(2024/12)", tech: "Go / PHP / Java / TypeScript / AWS", desc: "ドメイン・クラウド・決済・金融の基盤を支える持株会社です。" },
-      { slug: "dmm", name: "DMM.com", salary: "非開示(非上場)", tech: "Go / PHP / TypeScript / React / Vue", desc: "50以上の事業を展開する非上場メガベンチャーです。" },
+      { slug: "dmm", name: "DMM.com", salary: "非開示(非上場)", tech: "Go / PHP / TypeScript / React / Vue", desc: "60以上の事業を展開する非上場企業です。公式求人の想定年収を職種別に集計しています。" },
     ],
   },
   {
@@ -105,7 +105,7 @@ const categories = [
       { slug: "nec", name: "NEC（日本電気）", salary: "963万円(全従業員平均)", tech: "AI / 社会インフラ / クラウド / セキュリティ", desc: "生体認証AI・社会インフラを手がけ、ジョブ型への移行によりミドル層の経験が評価されやすくなっています。" },
       { slug: "keyence", name: "キーエンス", salary: "2,039万円(全従業員平均)", tech: "組込 / 画像処理 / 計測制御", desc: "高利益率のFAメーカーで、営業職を含む全社員平均の年収が突出して高い水準です。" },
       { slug: "denso", name: "デンソー", salary: "863万円(全従業員平均)", tech: "車載ソフト / SOA / 組込 / AI", desc: "自動車Tier1です。SDV/車載ソフト人材を積極登用しています。" },
-      { slug: "fujifilm", name: "富士フイルム", salary: "1,124万円(HD全従業員平均)", tech: "医療画像AI / 画像処理 / データ", desc: "医療画像AI・ヘルスケア領域を手がけ、ディープテック寄りのR&Dを行っています。" },
+      { slug: "fujifilm", name: "富士フイルム", salary: "1,040万円(富士フイルム㈱)", tech: "医療画像AI / 画像処理 / データ", desc: "医療画像AI・ヘルスケア領域を手がけ、ディープテック寄りのR&Dを行っています。" },
       { slug: "fastretailing", name: "ファーストリテイリング", salary: "公式レンジ 580〜1,300万円", tech: "EC / SCM / クラウド基盤 / データ", desc: "「情報製造小売業」を掲げ、EC/サプライチェーンのデジタル変革を進めています。" },
       { slug: "kyocera", name: "京セラ", salary: "全社平均693万円(2025/3)", tech: "電子部品 / 半導体 / 通信 / 組込", desc: "電子部品・半導体・通信を手がける多角化メーカーです。" },
       { slug: "murata", name: "村田製作所", salary: "全社平均838万円(2026/3)", tech: "電子部品(MLCC) / 通信モジュール / 組込", desc: "MLCC世界トップの電子部品大手です。" },

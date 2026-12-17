@@ -23,7 +23,7 @@ const companies = [
   { rank: 6, slug: "sony", name: "ソニーグループ", salary: 1155, period: "2026年3月期" },
   { rank: 7, slug: "recruit", name: "リクルート", salary: 1145, period: "直近有価証券報告書" },
   { rank: 8, slug: "obic", name: "オービック（OBIC）", salary: 1129, period: "2026年3月期・全社員平均" },
-  { rank: 9, slug: "fujifilm", name: "富士フイルム", salary: 1124, period: "2025年3月期・HD単体全従業員平均" },
+  { rank: 9, slug: "fujifilm", name: "富士フイルム", salary: 1086, period: "2026年3月期・HD単体全従業員平均" },
   { rank: 10, slug: "ntt", name: "NTT（日本電信電話）", salary: 1069, period: "2025年3月期" },
   { rank: 11, slug: "ctc", name: "CTC（伊藤忠テクノソリューションズ）", salary: 1028, period: "2024年3月期・全社員平均" },
   { rank: 12, slug: "kddi", name: "KDDI", salary: 1018, period: "2025年3月期・全社員平均" },

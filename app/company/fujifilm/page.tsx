@@ -6,19 +6,18 @@ import DataNote from "@/components/DataNote";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/company/fujifilm/" },
-  title: "富士フイルムの年収は平均1124万円【2026年・有報】エンジニア転職とAI開発",
+  title: "富士フイルムの年収1,040万円・旧富士ゼロックス1,059万円【2026年3月期有報】",
   description:
-    "富士フイルムのエンジニア中途採用を有価証券報告書の一次情報で解説します。平均年収1124万円(2025年3月期・HD単体全従業員平均)は全社員平均でエンジニア単独ではありません。医療画像AI・ヘルスケア、IT機能のHD一元化、30代40代の現実を中立にまとめました。",
+    "富士フイルムの年収を2026年3月期の有価証券報告書で解説します。富士フイルム株式会社は1,040万円、富士フイルムビジネスイノベーション（旧富士ゼロックス）は1,059万円、持株会社は1,086万円です。エンジニア転職の注意点もまとめました。",
 };
 
 const toc = [
   { id: "conclusion", label: "転職難易度と向いている人" },
   { id: "basic", label: "基本データ（出典明記）" },
-  { id: "salary-truth", label: "年収1124万円の正しい読み方" },
+  { id: "salary-truth", label: "会社別の平均年収（4社）と読み方" },
   { id: "feature", label: "エンジニア採用の特徴" },
   { id: "stack", label: "技術領域（公開情報の範囲）" },
   { id: "flow", label: "選考フローについて" },
-  { id: "review", label: "社員口コミの傾向" },
   { id: "middle", label: "30代・40代から見た富士フイルム" },
   { id: "fit", label: "向いている人・向いていない人" },
   { id: "agent", label: "おすすめエージェント3社" },
@@ -29,21 +28,55 @@ const toc = [
 const basicData: [string, string][] = [
   ["企業名", "富士フイルムホールディングス株式会社（証券コード4901・東証プライム）"],
   ["業種", "化学／医療機器・ヘルスケア／マテリアルズ／イメージング"],
-  ["平均年収", "約1,124万円（2025年3月期・HD（持株会社）単体／全従業員平均・賞与含む）※エンジニア単独でない全社員平均"],
-  ["平均年齢", "43.5歳（2025年3月期・HD単体）"],
-  ["平均勤続年数", "17.5年（2025年3月期・HD単体）"],
+  ["平均年収", "富士フイルム㈱ 1,039.6万円／富士フイルムビジネスイノベーション㈱ 1,059.0万円／持株会社 1,085.5万円（2026年3月期・全従業員平均・賞与含む）"],
+  ["平均年齢", "富士フイルム㈱ 42.9歳／持株会社 43.3歳（2026年3月31日現在）"],
+  ["平均勤続年数", "富士フイルム㈱ 17.3年／持株会社 17.2年（出向元での年数を通算）"],
+  ["従業員数", "連結73,526人／富士フイルム㈱ 4,338人（2026年3月31日現在）"],
   ["本社所在地", "東京都港区"],
   ["技術領域", "医療画像AI／ヘルスケア／マテリアルズ（2025年にグループのIT機能をHDへ一元化）"],
 ];
 
 const faqs = [
-  { q: "富士フイルムの平均年収1124万円はエンジニアの年収ですか？", a: "いいえ。約1,124万円は2025年3月期の有価証券報告書に記載された、富士フイルムホールディングス（持株会社）単体の全従業員平均給与で、賞与を含みます。これは持株会社に在籍する全職種・全社員の平均であり、エンジニア職単独の平均ではありません。職種別・等級別の内訳は公式に開示されておらず、エンジニアとして入社した場合に必ずこの金額になるわけではない点に注意が必要です。" },
-  { q: "富士フイルムはエンジニアの中途採用を行っていますか？", a: "富士フイルムグループは、医療画像AI・ヘルスケア・マテリアルズなどの領域でデジタル/ソフトウェア人材のキャリア採用を行っています。2025年にグループのIT機能を持株会社（HD）へ一元化しており、グループ横断のデジタル変革を担う人材ニーズがあります。募集職種・採用主体は時期や領域により異なるため、最新は公式採用情報をご確認ください。" },
-  { q: "富士フイルムではどのようなソフトウェア開発をしていますか？", a: "代表的なのは医療画像診断支援などの医療画像AI、ヘルスケア関連のシステム、マテリアルズ領域のデジタル技術です。写真フィルムで培った画像技術を、医療・ヘルスケアといったディープテック領域に展開している点が特徴です。具体的な使用言語・ツールは領域・募集により異なります。" },
-  { q: "富士フイルムの開発言語を教えてください。", a: "医療画像系ではC++やPythonなどが想定されますが、富士フイルムは統一された技術スタック一覧を社外に体系公開していません。そのため当ガイドでは推測の言語一覧表は掲載していません。具体的な言語・フレームワークは、応募する領域・職種の各募集要項で確認する必要があります。" },
-  { q: "2025年のIT機能のHD一元化とは何ですか？", a: "富士フイルムは2025年に、グループの情報システム・IT機能を持株会社（ホールディングス）へ一元化しました。これによりグループ横断でのデジタル基盤整備・DX推進が進めやすくなり、IT/デジタル人材の活躍領域が広がる方向にあります。採用の主体や配属がこの再編の影響を受ける場合があるため、応募時に確認が必要です。" },
-  { q: "富士フイルムへの転職難易度はどの程度ですか？", a: "医療画像AI・ヘルスケアといったディープテック領域では、画像処理・機械学習・医療ドメインの専門性が高く評価される一方、即戦力性が問われます。写真・印刷のイメージが強い会社ですが、実態は医療・ヘルスケア・マテリアルズを軸とする多角的な企業であり、自分の専門領域がどの事業とマッチするかの見極めが重要です。" },
-  { q: "富士フイルムの選考フローを教えてください。", a: "富士フイルムは中途採用の詳細な選考フローを体系的に公式公開しているわけではありません。一般に書類選考と複数回の面接が想定されますが、回数・内容は募集領域・職種により変わります。当ガイドでは出典のない面接質問リストや等級別年収表は掲載していません。最新の選考内容は応募時に確認してください。" },
+  {
+    q: "富士フイルムの平均年収はいくらですか？",
+    a: "2026年3月期の有価証券報告書では、富士フイルム株式会社が10,396,228円（4,338人・平均42.9歳）、持株会社の富士フイルムホールディングスが10,855,077円（1,198人・平均43.3歳）です。いずれも賞与と基準外賃金を含む全従業員の平均で、エンジニア職だけの平均ではありません。",
+  },
+  {
+    q: "富士ゼロックス（現・富士フイルムビジネスイノベーション）の年収はいくらですか？",
+    a: "富士ゼロックスは2021年4月に富士フイルムビジネスイノベーションへ社名を変更しました。2026年3月期の平均年間給与は10,590,463円（3,875人・平均44.2歳）で、前年度比5.32%増です。国内販売を担う富士フイルムビジネスイノベーションジャパンは7,893,833円（9,591人・平均43.2歳）です。",
+  },
+  {
+    q: "富士フイルムメディカルの年収やボーナスは公表されていますか？",
+    a: "富士フイルムホールディングスの有価証券報告書で平均年間給与が開示されているのは、持株会社、富士フイルム、富士フイルムビジネスイノベーション、富士フイルムビジネスイノベーションジャパンの4社です。富士フイルムメディカルの値は含まれていません。求人票やオファー面談で確認してください。",
+  },
+  {
+    q: "持株会社の平均年収が前年より下がったのはなぜですか？",
+    a: "有価証券報告書では、グループ会社からの機能移管と制度統合に伴う給与の影響を当年度から反映したためと説明されています。その影響を除いた平均年間給与は11,649,362円で、前年度比3.62%増です。",
+  },
+  {
+    q: "富士フイルムはエンジニアの中途採用を行っていますか？",
+    a: "富士フイルムグループは、医療画像AI・ヘルスケア・マテリアルズなどの領域でデジタル/ソフトウェア人材のキャリア採用を行っています。2025年にグループのIT機能を持株会社（HD）へ一元化しており、グループ横断のデジタル変革を担う人材ニーズがあります。募集職種・採用主体は時期や領域により異なるため、最新は公式採用情報をご確認ください。",
+  },
+  {
+    q: "富士フイルムではどのようなソフトウェア開発をしていますか？",
+    a: "代表的なのは医療画像診断支援などの医療画像AI、ヘルスケア関連のシステム、マテリアルズ領域のデジタル技術です。写真フィルムで培った画像技術を、医療・ヘルスケアといったディープテック領域に展開している点が特徴です。具体的な使用言語・ツールは領域・募集により異なります。",
+  },
+  {
+    q: "富士フイルムの開発言語を教えてください。",
+    a: "医療画像系ではC++やPythonなどが想定されますが、富士フイルムは統一された技術スタック一覧を社外に体系公開していません。そのため当ガイドでは推測の言語一覧表は掲載していません。具体的な言語・フレームワークは、応募する領域・職種の各募集要項で確認する必要があります。",
+  },
+  {
+    q: "2025年のIT機能のHD一元化とは何ですか？",
+    a: "富士フイルムは2025年に、グループの情報システム・IT機能を持株会社（ホールディングス）へ一元化しました。これによりグループ横断でのデジタル基盤整備・DX推進が進めやすくなり、IT/デジタル人材の活躍領域が広がる方向にあります。採用の主体や配属がこの再編の影響を受ける場合があるため、応募時に確認が必要です。",
+  },
+  {
+    q: "富士フイルムへの転職難易度はどの程度ですか？",
+    a: "医療画像AI・ヘルスケアといったディープテック領域では、画像処理・機械学習・医療ドメインの専門性が高く評価される一方、即戦力性が問われます。写真・印刷のイメージが強い会社ですが、実態は医療・ヘルスケア・マテリアルズを軸とする多角的な企業であり、自分の専門領域がどの事業とマッチするかの見極めが重要です。",
+  },
+  {
+    q: "富士フイルムの選考フローを教えてください。",
+    a: "富士フイルムは中途採用の詳細な選考フローを体系的に公式公開しているわけではありません。一般に書類選考と複数回の面接が想定されますが、回数・内容は募集領域・職種により変わります。当ガイドでは出典のない面接質問リストや等級別年収表は掲載していません。最新の選考内容は応募時に確認してください。",
+  },
 ];
 
 export default function FujifilmCompanyPage() {
@@ -51,25 +84,25 @@ export default function FujifilmCompanyPage() {
 
   return (
     <>
-      <ArticleJsonLd title="富士フイルム エンジニア転職ガイド" description="富士フイルムへのエンジニア転職を有価証券報告書の一次情報で解説します。平均年収1124万円(2025年3月期)はHD単体の全社員平均でエンジニア単独ではありません。医療画像AI・ヘルスケア、IT機能のHD一元化、30代40代の現実をまとめました。" url="/company/fujifilm/" />
+      <ArticleJsonLd title="富士フイルム エンジニア転職ガイド" description="富士フイルムへのエンジニア転職を有価証券報告書の一次情報で解説します。2026年3月期の平均年収は富士フイルム株式会社1,040万円、富士フイルムビジネスイノベーション1,059万円です。医療画像AI・ヘルスケア、IT機能のHD一元化、30代40代の現実をまとめました。" url="/company/fujifilm/" />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
       <Breadcrumb items={[{ name: "ホーム", href: "/" }, { name: "企業別ガイド", href: "/company/" }, { name: "富士フイルム" }]} />
 
       <article className="max-w-4xl mx-auto px-4 py-10">
-        <h1 className="text-2xl md:text-3xl font-bold text-slate-800 mb-4">富士フイルムへのエンジニア転職ガイド【2026年版】</h1>
+        <h1 className="text-2xl md:text-3xl font-bold text-slate-800 mb-4">富士フイルムの年収とエンジニア転職ガイド【2026年3月期の有報】</h1>
         <p className="text-slate-600 text-sm leading-relaxed mb-2">
-          富士フイルムホールディングスへのエンジニア中途採用について、有価証券報告書の一次情報をもとに、転職難易度・年収・技術領域を中立にまとめました。写真フィルムの事業から<strong>医療画像AI・ヘルスケア・マテリアルズ</strong>を軸とするディープテック企業へと事業領域を広げた同社の実態と、「平均1,124万円」の正しい読み方を、ミドル層の視点で整理します。
+          富士フイルムホールディングスへのエンジニア中途採用について、有価証券報告書の一次情報をもとに、転職難易度・年収・技術領域を中立にまとめました。写真フィルムの事業から<strong>医療画像AI・ヘルスケア・マテリアルズ</strong>を軸とするディープテック企業へと事業領域を広げた同社について、グループ4社の平均年収と読み方を、ミドル層の視点で整理します。
         </p>
-        <p className="text-slate-500 text-sm mb-6">最終更新: 2026年6月 ｜ 出典は各データの直後に明記しています。</p>
+        <p className="text-slate-500 text-sm mb-6">最終更新: 2026年12月17日 ｜ 出典は各データの直後に明記しています。</p>
 
         {/* 直答box (P0/company年収) */}
         <div className="bg-petrol-soft border-l-4 border-petrol-deep rounded-r-xl p-6 mb-6">
-          <h2 className="text-lg font-bold text-slate-900 mb-2">【直答】富士フイルムの年収は？</h2>
-          <p className="text-sm leading-7 text-slate-700 mb-3"><strong>富士フイルムホールディングス（持株会社）単体の全従業員平均給与は約1,124万円です（2025年3月期 有価証券報告書、平均年齢43.5歳・賞与を含む全社員平均）。</strong></p>
-          <ul className="text-sm leading-7 text-slate-700 space-y-1.5"><li>・約1,124万円は持株会社HD単体の全職種・全社員平均です（2025年3月期 有価証券報告書）。エンジニア職単独の平均ではありません。</li><li>・持株会社は本社機能・管理部門が中心のため平均が高めに出やすく、事業会社の従業員はこの平均に直接含まれません。</li><li>・職種別・等級別・事業会社別の年収レンジは非開示です。応募する事業会社・職種の提示条件は求人票・エージェントで確認が必要です。</li></ul>
+          <h2 className="text-lg font-bold text-slate-900 mb-2">富士フイルムの年収は？</h2>
+          <p className="text-sm leading-7 text-slate-700 mb-3"><strong>富士フイルム株式会社の平均年間給与は10,396,228円（約1,040万円）です。旧富士ゼロックスの富士フイルムビジネスイノベーションは10,590,463円（約1,059万円）です（2026年3月期 有価証券報告書）。</strong></p>
+          <ul className="text-sm leading-7 text-slate-700 space-y-1.5"><li>・持株会社の富士フイルムホールディングスは10,855,077円（約1,086万円）です。</li><li>・前年度比は、富士フイルム株式会社が3.76%増、富士フイルムビジネスイノベーションが5.32%増です。</li><li>・いずれも賞与と基準外賃金を含む全従業員の平均で、エンジニア職だけの平均は公表されていません。</li></ul>
         </div>
 
-        <DataNote surveyedAt="2026年6月" sources={["富士フイルムホールディングス 有価証券報告書（2025年3月期）", "富士フイルム 公式採用情報", "IRBANK", "OpenWork（口コミ傾向）"]} />
+        <DataNote surveyedAt="2026年12月17日" sources={["富士フイルムホールディングス 有価証券報告書（2026年3月期・第130期）", "富士フイルム 公式採用情報"]} />
 
         <section id="conclusion" className="mb-10">
           <h2 className="text-xl font-bold text-slate-800 mb-4">転職難易度と向いている人</h2>
@@ -77,7 +110,7 @@ export default function FujifilmCompanyPage() {
             <p className="text-sm text-blue-900 font-bold mb-3">転職難易度：中〜高（ディープテック領域の専門性重視）</p>
             <ul className="space-y-2 text-sm text-blue-900">
               <li>・中核は<strong>医療画像AI・ヘルスケア・マテリアルズ</strong>です。写真技術を医療・ライフサイエンスに展開するディープテック企業です。</li>
-              <li>・年収は<strong>HD単体の全従業員平均で約1,124万円（2025年3月期・有価証券報告書）</strong>です。これは<strong>エンジニア単独ではなく全社員平均</strong>の数値です。</li>
+              <li>・年収は<strong>富士フイルム株式会社の全従業員平均で約1,040万円（2026年3月期・有価証券報告書）</strong>です。<strong>エンジニアだけの平均ではありません</strong>。</li>
               <li>・2025年に<strong>グループのIT機能をHDへ一元化</strong>し、グループ横断のデジタル人材ニーズが拡大しています。</li>
             </ul>
             <p className="text-xs text-blue-800 mt-3">「高年収」という印象だけで判断せず、自分の専門（画像処理/機械学習/医療ドメイン等）がどの事業とマッチするかを最優先に見極めることが重要です。</p>
@@ -102,22 +135,31 @@ export default function FujifilmCompanyPage() {
               ))}
             </tbody></table>
           </div>
-          <p className="text-xs text-slate-500">出典：富士フイルムホールディングス「有価証券報告書」2025年3月期（提出会社＝持株会社HD単体の従業員データ）、IRBANK集計、富士フイルム公式採用情報。平均年収はHD単体の全従業員平均（賞与含む）で、職種別の内訳は非開示です。</p>
+          <p className="text-xs text-slate-500">出典：富士フイルムホールディングス「有価証券報告書」2026年3月期の「従業員の状況」、富士フイルム公式採用情報。平均年収は全従業員平均（賞与・基準外賃金を含む）で、職種別の内訳は非開示です。</p>
         </section>
 
-        <section id="salary-truth" className="mb-10">
-          <h2 className="text-xl font-bold text-slate-800 mb-4">年収1124万円の正しい読み方（最重要）</h2>
-          <div className="bg-amber-50 border border-amber-200 rounded-xl p-6 mb-4">
-            <p className="text-sm text-amber-900 font-bold mb-2">この数字は「エンジニアの年収」ではありません</p>
-            <p className="text-sm text-amber-900 leading-relaxed">
-              富士フイルムの平均年収<strong>約1,124万円（2025年3月期・HD単体・全従業員平均・賞与含む）</strong>は、持株会社（富士フイルムホールディングス）に在籍する<strong>全職種・全社員の平均</strong>です。持株会社は本社機能・管理部門などが中心となるため、平均年収が高めに出やすい構造でもあります。これは<strong>エンジニア職単独の平均ではなく</strong>、エンジニアとして事業会社に入社した場合に必ずこの金額が得られるわけではない点を、十分に認識しておく必要があります。
-            </p>
+        <section id="salary-truth" className="mb-10 scroll-mt-20">
+          <h2 className="text-xl font-bold text-slate-800 mb-4">会社別の平均年収（4社）と読み方</h2>
+          <p className="text-slate-700 text-sm leading-relaxed mb-4">2026年3月期の有価証券報告書には、持株会社のほかに、人員の多いグループ会社3社の平均年間給与が記載されています。応募先の会社の値を見ることが重要です。</p>
+          <div className="bg-slate-50 rounded-xl border border-slate-200 overflow-x-auto mb-3">
+            <table className="w-full text-sm min-w-[480px]">
+              <thead><tr className="bg-slate-100"><th className="px-3 py-3 text-left font-medium text-slate-700 border-b border-slate-200">会社</th><th className="px-3 py-3 text-left font-medium text-slate-700 border-b border-slate-200">平均年間給与</th><th className="px-3 py-3 text-left font-medium text-slate-700 border-b border-slate-200">前年度比</th><th className="px-3 py-3 text-left font-medium text-slate-700 border-b border-slate-200">平均年齢</th><th className="px-3 py-3 text-left font-medium text-slate-700 border-b border-slate-200">平均勤続年数</th><th className="px-3 py-3 text-left font-medium text-slate-700 border-b border-slate-200">従業員数</th></tr></thead>
+              <tbody>
+                <tr className="bg-white"><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">富士フイルム㈱</td><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top"><strong>10,396,228円</strong></td><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">+3.76%</td><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">42.9歳</td><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">17.3年</td><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">4,338人</td></tr>
+                <tr className="bg-slate-50"><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">富士フイルムビジネスイノベーション㈱（旧富士ゼロックス）</td><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top"><strong>10,590,463円</strong></td><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">+5.32%</td><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">44.2歳</td><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">18.9年</td><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">3,875人</td></tr>
+                <tr className="bg-white"><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">富士フイルムビジネスイノベーションジャパン㈱</td><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top"><strong>7,893,833円</strong></td><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">+6.16%</td><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">43.2歳</td><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">20.2年</td><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">9,591人</td></tr>
+                <tr className="bg-slate-50"><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">富士フイルムホールディングス㈱（持株会社）</td><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top"><strong>10,855,077円</strong></td><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">-3.45%</td><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">43.3歳</td><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">17.2年</td><td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">1,198人</td></tr>
+              </tbody>
+            </table>
           </div>
-          <div className="space-y-3 text-sm text-slate-600 leading-relaxed">
-            <p>富士フイルムグループは持株会社制を採用しており、有価証券報告書の提出会社はHD（持株会社）単体です。事業会社（富士フイルム株式会社など）の従業員はこの平均には直接含まれない点にも留意が必要です。職種別・等級別・事業会社別の年収レンジは公式に開示されていません。</p>
-            <p>そのため当ガイドでは、<strong>出典のない等級別年収表は掲載していません</strong>。求職者として確認すべきは、有価証券報告書の平均値ではなく、自分が応募する事業会社・職種における具体的な提示条件です。</p>
-          </div>
-          <p className="text-xs text-slate-500 mt-2">出典：富士フイルムホールディングス「有価証券報告書」2025年3月期、IRBANK集計。</p>
+          <p className="text-xs text-slate-500 mb-4">出典：<a href="https://ir.fujifilm.com/ja/investors/ir-news/auto_20260624154900_S100YIBH/pdfFile.pdf" className="text-petrol hover:underline" target="_blank" rel="noopener noreferrer">富士フイルムホールディングス「有価証券報告書」2026年3月期</a>（2026年3月31日現在。従業員数は臨時従業員を除く）。</p>
+          <ul className="space-y-2 text-sm text-slate-600 border border-slate-200 rounded-lg p-5 mb-4">
+            <li className="flex items-start gap-2"><span className="text-petrol shrink-0">●</span><span><strong>持株会社の減少は制度統合の影響です。</strong>グループ会社からの機能移管と制度統合を反映したためで、影響を除くと11,649,362円（前年度比3.62%増）と説明されています。</span></li>
+            <li className="flex items-start gap-2"><span className="text-petrol shrink-0">●</span><span><strong>持株会社の従業員は出向者です。</strong>富士フイルムと富士フイルムビジネスイノベーションなどからの出向者で、持株会社の平均額は中途入社時の提示額の目安にはなりません。</span></li>
+            <li className="flex items-start gap-2"><span className="text-petrol shrink-0">●</span><span><strong>同じグループでも約270万円の差があります。</strong>ビジネスイノベーションとビジネスイノベーションジャパンの差は2,696,630円です。求人票の募集会社名を確認してください。</span></li>
+            <li className="flex items-start gap-2"><span className="text-petrol shrink-0">●</span><span><strong>職種別・等級別の年収は開示されていません。</strong>上の値は全職種の平均で、エンジニア職の平均ではありません。</span></li>
+          </ul>
+          <p className="text-slate-700 text-sm leading-relaxed mb-4">他社との比較は<Link href="/salary/company-ranking/" className="text-petrol hover:underline">IT企業の平均年収ランキング</Link>、同業の<Link href="/company/canon/" className="text-petrol hover:underline">キヤノン</Link>・<Link href="/company/ricoh/" className="text-petrol hover:underline">リコー</Link>のページで確認できます。</p>
         </section>
 
         <section id="feature" className="mb-10">
@@ -151,19 +193,11 @@ export default function FujifilmCompanyPage() {
           </div>
         </section>
 
-        <section id="review" className="mb-10">
-          <h2 className="text-xl font-bold text-slate-800 mb-4">社員口コミの傾向</h2>
-          <p className="text-sm text-slate-600 leading-relaxed mb-3">
-            OpenWork等の口コミプラットフォームでは、富士フイルムについて<strong>「大手としての安定性・福利厚生への評価が高い」「研究開発・技術への投資が手厚い」</strong>といった傾向の声が見られます。一方で、<strong>「大企業ゆえの意思決定の速度感」「事業・部署により文化や働き方に差がある」</strong>といった指摘も見られます。評価は事業会社・部署・職種・時期により大きく異なります。
-          </p>
-          <p className="text-xs text-slate-500">出典：OpenWork掲載の社員クチコミの傾向を要約しています（個別スコア・原文の転載はしていません）。</p>
-        </section>
-
         <section id="middle" className="mb-10">
           <h2 className="text-xl font-bold text-slate-800 mb-4">30代・40代から見た富士フイルム</h2>
           <div className="space-y-4 text-sm text-slate-600 leading-relaxed">
-            <p>HD単体の<strong>平均年齢は43.5歳、平均勤続年数は17.5年</strong>です（2025年3月期・有価証券報告書）。ミドル〜シニア層が中核を占める落ち着いた組織で、30代・40代で中途入社しても年齢構成的に浮きにくい環境といえます。中途では即戦力としての専門性が問われる一方、R&D志向で腰を据えたキャリア形成がしやすい点が特徴です。</p>
-            <p>30代・40代の画像処理・機械学習・医療ドメイン経験者にとって、富士フイルムは「<strong>医療画像AIというディープテックR&Dに長期で関われる</strong>」数少ない環境です。ヘルスケアは社会的な需要が拡大する領域であり、専門性が長く活きる可能性があります。一方、公表されている1,124万円はあくまでHD単体の全社員平均であり、配属される事業会社・職種での実際の提示条件を冷静に確認することが大切です。Webサービス中心のキャリアからの転身は、医療・素材ドメインの習得が前提になる点にも留意してください。</p>
+            <p>富士フイルム株式会社の<strong>平均年齢は42.9歳、平均勤続年数は17.3年</strong>です（2026年3月期・有価証券報告書）。ミドル〜シニア層が中核を占める落ち着いた組織で、30代・40代で中途入社しても年齢構成的に浮きにくい環境といえます。中途では即戦力としての専門性が問われる一方、R&D志向で腰を据えたキャリア形成がしやすい点が特徴です。</p>
+            <p>30代・40代の画像処理・機械学習・医療ドメイン経験者にとって、富士フイルムは「<strong>医療画像AIというディープテックR&Dに長期で関われる</strong>」数少ない環境です。ヘルスケアは社会的な需要が拡大する領域であり、専門性が長く活きる可能性があります。一方、公表されている平均年収は全職種の平均であり、配属される事業会社・職種での実際の提示条件を冷静に確認することが大切です。Webサービス中心のキャリアからの転身は、医療・素材ドメインの習得が前提になる点にも留意してください。</p>
             <p>転職活動では、ミドル層の年収交渉・市場価値の整理も確認しておくことをおすすめします。<Link href="/knowledge/salary-40s/" className="text-petrol hover:underline">40代の年収相場</Link>や<Link href="/knowledge/market-value/" className="text-petrol hover:underline">市場価値の把握</Link>、医療領域を志向するなら<Link href="/industry/healthcare/" className="text-petrol hover:underline">ヘルスケア業界の転職</Link>もあわせて確認してください。</p>
           </div>
         </section>
@@ -183,7 +217,7 @@ export default function FujifilmCompanyPage() {
             <div className="border border-rose-200 bg-rose-50 rounded-lg p-5">
               <p className="font-bold text-rose-800 text-sm mb-3">向いていない人</p>
               <ul className="space-y-2 text-sm text-rose-900">
-                <li className="flex items-start gap-2"><span className="shrink-0">×</span>「平均1,124万円」を自分のエンジニア年収と捉えている</li>
+                <li className="flex items-start gap-2"><span className="shrink-0">×</span>全従業員の平均年収を自分の提示額と捉えている</li>
                 <li className="flex items-start gap-2"><span className="shrink-0">×</span>医療・素材などのディープなドメイン習得に関心が持てない</li>
                 <li className="flex items-start gap-2"><span className="shrink-0">×</span>スタートアップ的な意思決定スピードを最優先したい</li>
                 <li className="flex items-start gap-2"><span className="shrink-0">×</span>専門の実務経験がなく未経験参入を狙う</li>

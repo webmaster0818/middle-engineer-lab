@@ -330,7 +330,7 @@ export default function ManufacturingPage() {
               group: "総合電機・メーカー（DX/IT部門・組み込みの受け皿）",
               rows: [
                 { name: "ソニーグループ", href: "/company/sony/", salary: "1,155万円", note: "2026年3月期" },
-                { name: "富士フイルムHD", href: "/company/fujifilm/", salary: "1,124万円", note: "2025年3月期・HD単体" },
+                { name: "富士フイルムHD", href: "/company/fujifilm/", salary: "1,086万円", note: "2026年3月期・HD単体" },
                 { name: "トヨタ自動車", href: "/company/toyota/", salary: "1,006万円", note: "2026年3月期" },
                 { name: "日立製作所", href: "/company/hitachi/", salary: "995万円", note: "2026年3月期" },
                 { name: "パナソニックHD", href: "/company/panasonic/", salary: "988万円", note: "2026年3月期・HD" },

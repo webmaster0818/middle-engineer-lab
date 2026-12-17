@@ -333,7 +333,7 @@ export default function HighclassPage() {
                   { name: "メルカリ", href: "/company/mercari/", salary: "1,176万円", note: "2025年6月期" },
                   { name: "ソニーグループ", href: "/company/sony/", salary: "1,155万円", note: "2026年3月期" },
                   { name: "リクルートHD", href: "/company/recruit/", salary: "1,145万円", note: "2025年3月期・持株全社員" },
-                  { name: "富士フイルムHD", href: "/company/fujifilm/", salary: "1,124万円", note: "2025年3月期・HD単体" },
+                  { name: "富士フイルムHD", href: "/company/fujifilm/", salary: "1,086万円", note: "2026年3月期・HD単体" },
                 ].map((r, i) => (
                   <tr key={i} className={i % 2 === 0 ? "bg-white" : "bg-slate-50"}>
                     <td className="px-3 py-2.5 border border-slate-200"><Link href={r.href} className="text-petrol-deep hover:underline font-medium">{r.name}</Link></td>
