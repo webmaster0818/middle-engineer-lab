@@ -163,6 +163,7 @@ const knowledgeCategories = [
       { name: "入社後の立ち上がり方", href: "/knowledge/onboarding/", desc: "新環境でスムーズに馴染むコツです。" },
       { name: "入社後90日プラン", href: "/knowledge/first-90days/", desc: "最初の90日で信頼を築く動き方です。" },
       { name: "試用期間の注意点", href: "/knowledge/probation/", desc: "試用期間で評価される行動と落とし穴です。" },
+      { name: "体験入社とは", href: "/knowledge/taiken-nyusha/", desc: "労働者に当たるかの判断要素を公的報告で整理し、令和8年度の最低賃金から体験期間の賃金の下限を当サイトで算出しました。" },
     ],
   },
   {
@@ -262,6 +263,7 @@ const knowledgeCategories = [
       { name: "収入と所得の違い", href: "/knowledge/income-vs-shotoku/", desc: "国税庁の用語で収入・所得・課税所得を区別し、給与収入300万〜1,000万円の給与所得を令和8年分の規定で当サイトが計算した早見表を掲載しています。" },
       { name: "通勤手当の非課税限度額と社会保険料", href: "/knowledge/commuting-allowance/", desc: "所得税の非課税限度額、社会保険料・割増賃金での扱い、在宅勤務時の取り扱いを公的資料で整理しました。" },
       { name: "副業の確定申告", href: "/knowledge/side-job-tax/", desc: "20万円ルールの正しい意味・所得区分・住民税申告を解説します。" },
+      { name: "副業のメリット・デメリット", href: "/knowledge/side-job-pros-cons/", desc: "厚労省ガイドラインのメリットと留意点、就業構造基本調査から職業別の副業者割合を当サイトで集計し、労働時間の通算と保険の扱いを整理しました。" },
     ],
   },
   {
@@ -286,6 +288,7 @@ const knowledgeCategories = [
       { name: "DevOpsとは", href: "/knowledge/devops/", desc: "AWSの定義、DORAの5つの指標、SREとの関係を整理します。" },
       { name: "JavaとJavaScriptの違い", href: "/knowledge/java-javascript/", desc: "言語仕様にもとづく型と実行の違い、Javaのサポート期限、ECMAScriptの版、利用率を比較します。" },
       { name: "求人票の見方", href: "/knowledge/job-posting/", desc: "法令で決まった明示事項11項目、2024年4月の追加項目、労働条件通知書との違いを整理します。" },
+      { name: "応募資格を満たしていないときの応募", href: "/knowledge/application-requirements/", desc: "マイナビ中途採用状況調査2026年版から、要件に満たなくても採用した企業の割合を要件別に当サイトで整理し、年齢制限の例外を法令で確認しました。" },
       { name: "研修の種類", href: "/knowledge/training-types/", desc: "OJT・OFF-JT・自己啓発の違いと内容18項目の実施率、情報通信業の受講状況を厚生労働省の令和7年度調査で整理しました。" },
       { name: "フロントエンドとバックエンドの違い", href: "/knowledge/frontend-backend/", desc: "役割と技術の違い、開発者調査の職種構成とWebフレームワークの利用率を比較します。" },
       { name: "社内SEとは", href: "/knowledge/shanai-se/", desc: "IT人材の所属の日米比較、内製化の状況、IT部門の人員見通しを調査で整理します。" },
@@ -334,6 +337,7 @@ const knowledgeCategories = [
       { name: "データベースエンジニアとは", href: "/knowledge/database-engineer/", desc: "国際標準職業分類の定義、設計から運用までの工程、DBAとの違い、ESCOのスキル照合を整理します。" },
       { name: "Webデザイナーとは", href: "/knowledge/web-designer/", desc: "職業分類での定義と仕事の工程、なるための道筋（学校・公的職業訓練・技能検定）、検定の等級別合格率を整理します。" },
       { name: "ロジカルシンキングとは", href: "/knowledge/logical-thinking/", desc: "社会人基礎力・デジタルスキル標準・試験シラバス・DS協会での扱いを横断集計し、エンジニア業務での使い方を整理します。" },
+      { name: "プログラミングと論理的思考", href: "/knowledge/programming-logical-thinking/", desc: "文科省の「プログラミング的思考」の定義と基本情報技術者試験 科目Bの公開問題20問の構成を当サイトで集計し、実行結果を掲載しました。" },
       { name: "エンジニアの情報収集サイト", href: "/knowledge/info-sources/", desc: "公的機関・標準化団体・公式発表のRSS・APIの有無と直近30日の更新件数を当サイトで取得して比較します。" },
       { name: "PhotoshopとWebデザイン", href: "/knowledge/photoshop-web/", desc: "工程での役割とFigmaとの違い、Adobe公式の税込料金、画像4形式のファイルサイズの実測を整理します。" },
       { name: "SE用語集", href: "/knowledge/se-glossary/", desc: "工程・契約・文書・品質・運用・体制の48語を、共通フレーム2013・試験シラバス・民法で整理し、シラバスへの収録状況を集計します。" },
