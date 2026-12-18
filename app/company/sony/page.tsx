@@ -6,9 +6,9 @@ import DataNote from "@/components/DataNote";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/company/sony/" },
-  title: "ソニーグループの転職難易度と年収は？平均1155万円【2026年・有報】エンジニア転職ガイド",
+  title: "ソニーのエンジニア年収は？半導体設計1,004万円・持株会社1,155万円【2026年・有報】転職難易度",
   description:
-    "ソニーグループのエンジニア中途採用を有価証券報告書・公式採用ページの一次情報で解説します。提出会社平均年収1,155万円(2026年3月期)、ジョブ型人事、半導体・PlayStationの技術領域を中立にまとめました。",
+    "ソニーのエンジニア年収を有価証券報告書（2026年3月期）で検証。持株会社1,155万円、半導体設計のソニーセミコンダクタソリューションズ1,004万円、ソニー㈱の技術職は口コミ集計でソフト728万円・ハード782万円です。転職難易度も解説します。",
 };
 
 const toc = [
@@ -165,6 +165,26 @@ export default function SonyCompanyPage() {
             <li>・連結従業員数は約94,900名（2026年3月末）で、セグメント別ではET&S 33,100名・I&SS 18,800名・G&NS 12,300名です。PlayStation（ソニー・インタラクティブエンタテインメント）やソニー㈱の平均年収は有価証券報告書に記載がありません。</li>
           </ul>
           <p className="text-xs text-slate-500">出典：ソニーグループ「有価証券報告書」2026年3月期（提出日2026年6月18日）「従業員の状況」「従業員給与等の額及び内容の決定に関する方針」 <a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YE2C.pdf" className="underline" target="_blank" rel="noopener noreferrer">EDINET 原本PDF</a>（2026年12月7日確認）。平均年間給与は賞与及び基準外賃金を含みます。</p>
+        
+          <h3 className="text-lg font-bold text-slate-800 mt-6 mb-3">ソニー㈱のエンジニア職の年収（口コミ投稿の集計・参考値）</h3>
+          <p className="text-sm text-slate-600 leading-relaxed mb-3">
+            エレクトロニクス事業を担うソニー㈱は有価証券報告書に平均年収の記載がないため、参考として口コミサイトの職種別の集計を掲載します。投稿者の自己申告に基づく数値で、投稿者の平均年齢は32.2歳と有価証券報告書の各社（42〜43歳）より若い点にご注意ください。
+          </p>
+          <div className="bg-slate-50 rounded-xl border border-slate-200 overflow-x-auto mb-3">
+            <table className="w-full text-sm">
+              <thead><tr className="bg-slate-100"><th className="px-3 py-2 text-left font-medium text-slate-700 border-b border-slate-200">職種</th><th className="px-3 py-2 text-left font-medium text-slate-700 border-b border-slate-200">平均年収</th><th className="px-3 py-2 text-left font-medium text-slate-700 border-b border-slate-200">20代</th><th className="px-3 py-2 text-left font-medium text-slate-700 border-b border-slate-200">30代</th><th className="px-3 py-2 text-left font-medium text-slate-700 border-b border-slate-200">40代</th></tr></thead>
+              <tbody>
+                <tr className="bg-white"><td className="px-3 py-2 border-b border-slate-200">技術（ソフトウェア関連）</td><td className="px-3 py-2 border-b border-slate-200 font-medium">728万円</td><td className="px-3 py-2 border-b border-slate-200">622万円</td><td className="px-3 py-2 border-b border-slate-200">724万円</td><td className="px-3 py-2 border-b border-slate-200">1,067万円</td></tr>
+                <tr className="bg-slate-50"><td className="px-3 py-2 border-b border-slate-200">技術（ハードウェア関連）</td><td className="px-3 py-2 border-b border-slate-200 font-medium">782万円</td><td className="px-3 py-2 border-b border-slate-200">664万円</td><td className="px-3 py-2 border-b border-slate-200">821万円</td><td className="px-3 py-2 border-b border-slate-200">記載なし</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 border-b border-slate-200">（参考）全職種</td><td className="px-3 py-2 border-b border-slate-200 font-medium">751万円</td><td className="px-3 py-2 border-b border-slate-200">630万円</td><td className="px-3 py-2 border-b border-slate-200">771万円</td><td className="px-3 py-2 border-b border-slate-200">1,078万円</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <ul className="text-sm text-slate-600 leading-7 mb-3">
+            <li>・当サイトの比較では、30代のソフトウェア技術職（724万円）は、有価証券報告書のソニーセミコンダクタソリューションズの全職種平均（1,004万円・43.6歳）より約280万円低い水準です。年齢構成の違いが大きいため、同じ年代の数値で比べることをおすすめします。</li>
+            <li>・40代のソフトウェア技術職は1,067万円で、ジョブグレード制で等級が上がると1,000万円を超える例があることがうかがえます。ただし投稿者は全職種で38人と少なく、職種・年代別では数人規模の可能性があります。</li>
+          </ul>
+          <p className="text-xs text-slate-500">出典：<a href="https://careerconnection.jp/review/702708/" className="underline" target="_blank" rel="nofollow noopener noreferrer">キャリコネ「ソニー株式会社」</a>の職種別・年代別平均年収（投稿者数 正社員38人、2026年12月18日確認）。投稿データからの算出値で、会社の公表値ではありません。</p>
         </section>
 
         <section id="flow" className="mb-10">
