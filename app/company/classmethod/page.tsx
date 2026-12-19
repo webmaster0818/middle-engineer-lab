@@ -6,18 +6,18 @@ import DataNote from "@/components/DataNote";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/company/classmethod/" },
-  title: "クラスメソッド エンジニア転職ガイド【2026年版】年収・技術・選考の実態",
+  title: "クラスメソッドの年収は平均964万円（公式）｜エンジニア転職の強み・難易度・選考【2026年版】",
   description:
-    "クラスメソッドへのエンジニア転職を実データで解説します。AWSプレミアティアサービスパートナーの実績、技術ブログDevelopersIO、AWS認定を軸とした技術スタック、選考フロー、30代40代の現実までまとめました。非上場のため平均年収は公式非開示です。",
+    "クラスメソッドの平均年収は964万円・エンジニア職933万円（公式の待遇実績・2026年7月）。年代別・グレード別の年収、強み、実技試験のある選考、社員の入社のきっかけを公式情報で解説します。",
 };
 
 const basicData: [string, string][] = [
   ["企業名", "クラスメソッド株式会社（非上場）"],
   ["事業領域", "AWS等クラウドのコンサルティング・導入・運用、データ分析、モバイル／Web開発、生成AI活用支援 等"],
   ["パートナー実績", "AWSプレミアティアサービスパートナー（公式パートナープログラムの最上位ティア）"],
-  ["平均年間給与", "非上場のため公式非開示（有価証券報告書なし）"],
+  ["平均年収（公式の待遇実績）", "964万円・中央値929万円（2026年7月の実績データ。賞与・手当を含む。在籍1年未満を除く）。非上場のため有価証券報告書はありません"],
   ["技術メディア", "DevelopersIO（自社技術ブログ。AWS関連を中心に多数の記事を公開）"],
-  ["従業員数", "約900名（2026年4月現在・グループ全体／公式会社概要）"],
+  ["従業員数", "約900名（2026年4月現在・グループ全体／公式会社概要）。採用サイトの「数字でわかるクラスメソッド」では820人"],
   ["設立", "2004年7月7日（公式会社概要）"],
   ["本社所在地", "東京都港区（国内外に複数拠点）"],
   ["技術スタック（公式）", "AWS / Google Cloud / TypeScript / Python / Go / React / Flutter / Terraform / 各種データ分析基盤"],
@@ -28,7 +28,7 @@ const toc = [
   ["basic", "基本データ（出典明記）"],
   ["features", "エンジニア採用の特徴"],
   ["stack", "技術スタック（公式情報ベース）"],
-  ["salary", "年収について（非上場・公式非開示）"],
+  ["salary", "年収について（公式の待遇実績）"],
   ["flow", "選考フロー"],
   ["interview", "面接で重視される点"],
   ["middle", "30代・40代エンジニアの視点"],
@@ -60,7 +60,11 @@ const faqs = [
   },
   {
     q: "クラスメソッドへの転職難易度は高いですか？",
-    a: "クラウド（特にAWS）の設計・構築・運用の実務経験や、技術発信への前向きさが評価されます。コンサルティング要素もあるため、顧客折衝・課題解決力も問われる傾向があります。AWS経験と資格の掛け合わせ、アウトプット実績があると有利です。",
+    a: "公式の選考プロセスでは、中途採用の二次面接に現場メンバーが同席し、実技試験とQAが行われます。クラウド（特にAWS）の設計・構築・運用の実務経験や、技術発信への前向きさが評価されやすい選考です。一方、公式の待遇実績では「経験者はG03以上からのスタートが一般的」「約半数がG03以上で入社」と案内されており、経験に応じたグレードで採用されています。合格率などの公式な数値は公開されていません。",
+  },
+  {
+    q: "クラスメソッドの社員の入社理由は？",
+    a: "採用サイトの社員紹介（6名）では、入社のきっかけとして「DevelopersIOを通じてクラスメソッドに興味をもった」（SRE）、「自分もアウトプットを行う環境でキャリアを伸ばしたい」（エンジニア）、「会社説明会を通じてこんな人たちと働いてみたいと思った」（エンジニア）、「自社サービス開発を行っていると知った」（リードエンジニア）、「これまでの経験を活かせる環境と組織文化」（ソリューションアーキテクト）などが挙げられています。技術発信と、経験を活かせる環境が共通しています。",
   },
   {
     q: "30代・40代でもクラスメソッドに転職できますか？",
@@ -81,7 +85,7 @@ export default function ClassmethodCompanyPage() {
 
   return (
     <>
-      <ArticleJsonLd title="クラスメソッド エンジニア転職ガイド" description="クラスメソッドへのエンジニア転職を実データで解説します。AWSプレミアティアサービスパートナーの実績、技術ブログDevelopersIO、AWS認定を軸とした技術スタック、選考フロー、30代40代の現実までまとめました。非上場のため平均年収は公式非開示です。" url="/company/classmethod/" />
+      <ArticleJsonLd title="クラスメソッド エンジニア転職ガイド" description="クラスメソッドの平均年収は964万円・エンジニア職933万円（公式の待遇実績・2026年7月）。年代別・グレード別の年収、強み、実技試験のある選考、社員の入社のきっかけを公式情報で解説します。" url="/company/classmethod/" />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
       <Breadcrumb items={[{ name: "ホーム", href: "/" }, { name: "企業別ガイド", href: "/company/" }, { name: "クラスメソッド" }]} />
 
@@ -92,8 +96,9 @@ export default function ClassmethodCompanyPage() {
         {/* 直答box (P0/company年収) */}
         <div className="bg-petrol-soft border-l-4 border-petrol-deep rounded-r-xl p-6 mb-6">
           <h2 className="text-lg font-bold text-slate-900 mb-2">【直答】クラスメソッドの年収は？</h2>
-          <p className="text-sm leading-7 text-slate-700 mb-3"><strong>クラスメソッド株式会社は非上場で有価証券報告書がなく、平均年収は公式に開示されていません。本ガイドでは推測による年収額の創作は行いません。</strong></p>
-          <ul className="text-sm leading-7 text-slate-700 space-y-1.5"><li>・非上場・有価証券報告書なしのため公式の平均年収は非開示です。提示額はポジション・グレードにより幅があります。</li><li>・参考としてレバテック2025年公表の正社員SEは30代約499万円・40代約618万円です。クラウド/AWS領域は専門性次第で市場水準を上回る可能性があります。</li><li>・具体的な提示水準は求人情報・面談、またはエージェント経由の想定年収でご確認ください。</li></ul>
+          <p className="text-sm leading-7 text-slate-700 mb-3"><strong>クラスメソッドの採用サイト「待遇実績」では、全社の平均年収が964万円（中央値929万円）、エンジニア職（PMを含む）の平均年収が933万円（中央値926万円）と公開されています（2026年7月の実績データ）。</strong>非上場で有価証券報告書はありませんが、同社は実在する社員の給与データの集計値を公開しています。</p>
+          <ul className="text-sm leading-7 text-slate-700 space-y-1.5"><li>・年代別の平均年収：20代775万円・30代883万円・40代1,052万円・50代以上1,149万円。</li><li>・グレード別（G02〜G08の7段階に該当者あり）：G03 719万円・G04 879万円・G05 1,054万円・G06 1,262万円。公式は「経験者はG03以上からのスタートが一般的」「約半数がG03以上で入社」と案内しています。</li><li>・平均年収は7年連続で上昇し、FY2020の722万円からFY2026の964万円になりました。内訳は月給×12か月＋手当が約708万円、年間賞与が約149万円、決算賞与が約94万円などです。</li><li>・勤続1年の社員の年収中央値は741万円、勤続2年では885万円で、公式は「評価によっては入社前の水準から下がる場合もある」とも記載しています。</li></ul>
+          <p className="text-xs text-slate-400 mt-2">出典：<a href="https://careers.classmethod.jp/feature/salary/" className="underline" target="_blank" rel="noopener noreferrer">クラスメソッド採用サイト「待遇実績」</a>（2026年7月の実績データに基づく。当サイト2026年12月19日確認）。金額は賞与・手当・報奨金等を含み、通勤費等は含みません。年度途中の入社者（在籍1年未満）は除かれています。</p>
         </div>
 
         <div className="bg-white border border-slate-200 rounded-xl p-5 mb-6">
@@ -102,9 +107,10 @@ export default function ClassmethodCompanyPage() {
             <li>・<strong>AWSの表彰</strong>：2026年にAWS「Consulting Partner of the Year – Japan」（日本最優秀SIパートナー）を受賞しています（2年連続・5度目）。2022年にはAWS「Global SI Partner of the Year」を受賞しています。</li>
             <li>・<strong>エンジニアの資格</strong>：AWS「All Certification Engineers Champion」を4年連続で受賞し、AWS認定資格の保有数は4,000以上、AWS全認定資格の保有者数は国内AWSパートナーで最多と掲載しています。AWS Community Buildersには27名が選出されています。</li>
             <li>・<strong>AWS以外の領域</strong>：Google Cloud プレミアパートナー、Snowflake Partner Champion、dbt Labs 公式トレーニングパートナー（日本初）、OpenAI Select Partner などの認定があります。</li>
-            <li>・<strong>規模</strong>：従業員数は約900名（2026年4月現在・グループ全体）です。</li>
+            <li>・<strong>規模</strong>：従業員数は約900名（2026年4月現在・グループ全体）です。採用サイト「数字でわかるクラスメソッド」では従業員数820人、職種構成はエンジニア65%・セールス16%・その他19%、取引社数5,000社と掲載しています。</li>
+            <li>・<strong>働き方の数字</strong>：平均残業時間は月約12時間、年間休日125日、有休消化率80%、男性育休取得率95%、直近3年の平均離職率は約7%と掲載しています（採用サイト「数字でわかるクラスメソッド」）。</li>
           </ul>
-          <p className="text-xs text-slate-400 mt-2">出典：クラスメソッド株式会社 会社概要 https://classmethod.jp/company/ （2026年12月6日確認）。転職先として見ると、AWSを中心とした資格取得と技術発信（DevelopersIO）が評価される環境である点が特徴です。</p>
+          <p className="text-xs text-slate-400 mt-2">出典：クラスメソッド株式会社 会社概要 https://classmethod.jp/company/ （2026年12月6日確認）、採用サイト「数字でわかるクラスメソッド」https://careers.classmethod.jp/feature/number/ （2026年12月19日確認）。転職先として見ると、AWSを中心とした資格取得と技術発信（DevelopersIO）が評価される環境である点が特徴です。</p>
         </div>
 
         <p className="text-slate-600 leading-relaxed mb-4">
@@ -112,9 +118,9 @@ export default function ClassmethodCompanyPage() {
         </p>
 
         <DataNote
-          surveyedAt="2026年6月"
+          surveyedAt="2026年12月"
           sources={[
-            "クラスメソッド公式 採用ページ／会社概要",
+            "クラスメソッド公式 採用サイト（待遇実績・数字でわかるクラスメソッド・選考プロセス・社員紹介）／会社概要",
             "クラスメソッド公式 AWSパートナー認定に関する発表",
             "DevelopersIO（クラスメソッド自社技術ブログ）",
             "OpenWork（口コミ傾向）",
@@ -199,16 +205,27 @@ export default function ClassmethodCompanyPage() {
         </section>
 
         <section id="salary" className="mb-10">
-          <h2 className="text-xl font-bold text-slate-800 mb-4">年収について（非上場・公式非開示）</h2>
+          <h2 className="text-xl font-bold text-slate-800 mb-4">年収について（公式の待遇実績）</h2>
           <p className="text-sm text-slate-600 leading-relaxed mb-4">
-            クラスメソッドは<strong>非上場企業であり、有価証券報告書を提出していないため、平均年間給与・平均年齢は公式に開示されていません</strong>。本ページでは、出典のない年収額を創作して掲載することはしません。
+            クラスメソッドは非上場企業で有価証券報告書を提出していませんが、採用サイトの「待遇実績」で、実在する社員の給与データを集計した平均・中央値を公開しています（2026年7月の実績データ）。当サイトでは、この公式の公開値を掲載しています。
           </p>
-          <div className="bg-amber-50 border border-amber-200 rounded-lg p-4 text-sm text-amber-900">
-            <p className="leading-relaxed">クラウド専業・コンサルティングという事業特性上、AWS認定などの資格やクラウド構築・運用の実務経験は評価につながりやすい要素です。具体的な提示額はポジション・グレードにより幅があるため、求人情報や面談で確認するのが確実です。年収レンジを事前に把握したい場合は、転職エージェント経由で各求人の想定年収を確認するのが有効です。</p>
+          <div className="overflow-x-auto">
+            <table className="w-full text-sm border border-slate-200">
+              <thead className="bg-slate-50"><tr><th className="text-left p-2">区分</th><th className="text-left p-2">平均年収</th><th className="text-left p-2">中央値</th></tr></thead>
+              <tbody>
+                <tr className="border-t"><td className="p-2">全社（FY2026）</td><td className="p-2">964万円</td><td className="p-2">929万円</td></tr>
+                <tr className="border-t"><td className="p-2">エンジニア職（エンジニア・PM）</td><td className="p-2">933万円</td><td className="p-2">926万円</td></tr>
+                <tr className="border-t"><td className="p-2">30代エンジニア</td><td className="p-2">924万円</td><td className="p-2">915万円</td></tr>
+                <tr className="border-t"><td className="p-2">30代（全職種）</td><td className="p-2">883万円</td><td className="p-2">872万円</td></tr>
+                <tr className="border-t"><td className="p-2">40代（全職種）</td><td className="p-2">1,052万円</td><td className="p-2">1,003万円</td></tr>
+                <tr className="border-t"><td className="p-2">マネジメント職</td><td className="p-2">1,300万円</td><td className="p-2">1,220万円</td></tr>
+              </tbody>
+            </table>
           </div>
           <p className="text-sm text-slate-600 mt-4 leading-relaxed">
-            年代別の市場水準を把握する参考として、レバテックが公表する正社員SEの年代別平均年収（2025年）は30代約499万円・40代約618万円です。クラウド／AWS領域は需要が高く、専門性次第で市場水準を上回る提示が得られる可能性があります。<Link href="/knowledge/salary-30s/" className="text-petrol hover:underline">30代の年収戦略</Link>・<Link href="/knowledge/salary-40s/" className="text-petrol hover:underline">40代の年収戦略</Link>も参考にしてください。
+            同ページでは、30代のエンジニアのうちG05以上のグレードに到達している割合が34.5%、同じグレードのスペシャリストとマネージャーの年収差は小さい（G05で1,048万円と1,093万円）と公開しています。参考として、レバテックが公表する正社員SEの年代別平均年収（2025年）は30代約499万円・40代約618万円です。集計の対象や方法が異なるため単純な比較はできませんが、クラスメソッドの公開値はこれを大きく上回っています。<Link href="/knowledge/salary-30s/" className="text-petrol hover:underline">30代の年収戦略</Link>・<Link href="/knowledge/salary-40s/" className="text-petrol hover:underline">40代の年収戦略</Link>も参考にしてください。
           </p>
+          <p className="text-xs text-slate-400 mt-2">出典：<a href="https://careers.classmethod.jp/feature/salary/" className="underline" target="_blank" rel="noopener noreferrer">クラスメソッド採用サイト「待遇実績」</a>（当サイト2026年12月19日確認）。賞与は2026年に年3回（夏季・冬季・決算月）支給と記載されています。</p>
         </section>
 
         <section id="flow" className="mb-10">
@@ -217,13 +234,14 @@ export default function ClassmethodCompanyPage() {
             クラスメソッド公式採用ページで案内されている一般的な流れです。最新の内容は<a href="https://careers.classmethod.jp/" className="text-petrol hover:underline" target="_blank" rel="noopener noreferrer">公式採用ページ</a>でご確認ください。
           </p>
           <ol className="space-y-2 text-sm text-slate-600 list-decimal list-inside border border-slate-200 rounded-lg p-5">
-            <li>書類選考</li>
-            <li>カジュアル面談（任意・ポジションにより）</li>
-            <li>面接（複数回。技術力・クラウド理解・カルチャーフィットを確認）</li>
-            <li>技術面接・スキル確認（ポジションにより）</li>
-            <li>オファー面談</li>
+            <li>応募（履歴書・職務経歴書を指定のメールアドレスへ送付）</li>
+            <li>書類選考（採用担当）</li>
+            <li>採用担当者との一次面接（原則オンライン）</li>
+            <li>リーダー・チームメンバー・担当者との二次面接（中途採用は、現場で一緒に働く可能性のあるメンバーが同席し、実技試験やQAを実施）</li>
+            <li>オファー通知（内定条件の説明・雇用契約）</li>
+            <li>入社調整</li>
           </ol>
-          <p className="text-xs text-slate-400 mt-2">出典: クラスメソッド公式 採用ページの要約。選考は職種・時期により変動します。</p>
+          <p className="text-xs text-slate-400 mt-2">出典：<a href="https://careers.classmethod.jp/selection/process/" className="underline" target="_blank" rel="noopener noreferrer">クラスメソッド採用サイト「選考プロセス」</a>（2026年12月19日確認）。採用活動は部署単位で行われ、選考前に社員とのカジュアル面談を申し込むこともできます。</p>
         </section>
 
         <section id="interview" className="mb-10">
@@ -250,7 +268,7 @@ export default function ClassmethodCompanyPage() {
               30代40代では、<Link href="/skill/aws/" className="text-petrol hover:underline">AWS</Link>や<Link href="/skill/infrastructure/" className="text-petrol hover:underline">インフラ</Link>の実務に、<Link href="/cert/aws-saa/" className="text-petrol hover:underline">AWS認定ソリューションアーキテクト（SAA）</Link>や<Link href="/cert/aws-sap/" className="text-petrol hover:underline">プロフェッショナル（SAP）</Link>といった上位資格を掛け合わせると、クラウド専業企業での評価につながりやすくなります。
             </p>
             <p>
-              年収は非開示のため、提示水準は求人・面談での確認が前提です。<Link href="/age/40s/" className="text-petrol hover:underline">40代の転職事情</Link>や<Link href="/knowledge/salary-40s/" className="text-petrol hover:underline">40代の年収戦略</Link>も合わせて参考にしてください。
+              公式の待遇実績では40代の平均年収が1,052万円（中央値1,003万円）と公開されています。入社時のグレードは経験により異なるため、個別の提示水準は求人・面談で確認することが前提です。<Link href="/age/40s/" className="text-petrol hover:underline">40代の転職事情</Link>や<Link href="/knowledge/salary-40s/" className="text-petrol hover:underline">40代の年収戦略</Link>も合わせて参考にしてください。
             </p>
           </div>
         </section>

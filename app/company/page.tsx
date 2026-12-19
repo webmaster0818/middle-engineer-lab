@@ -141,7 +141,7 @@ const categories = [
     companies: [
       { slug: "sakura-internet", name: "さくらインターネット", salary: "全社平均741万円(2026/3)", tech: "Linux / KVM / OpenStack / K8s / Terraform", desc: "DC・自社クラウド・GPU基盤を運営する国産インフラです。" },
       { slug: "gmo-pepabo", name: "GMOペパボ", salary: "全社平均551万円(2024/12)", tech: "Ruby / Rails / Go / Linux / K8s", desc: "ホスティング〜EC・minneを運営し、技術発信にも積極的です。" },
-      { slug: "classmethod", name: "クラスメソッド", salary: "非公開(非上場)", tech: "AWS / Terraform / TypeScript / Python", desc: "AWSプレミアティアパートナー・DevelopersIOのクラウド専業です。" },
+      { slug: "classmethod", name: "クラスメソッド", salary: "964万円（公式の待遇実績）", tech: "AWS / Terraform / TypeScript / Python", desc: "AWSプレミアティアパートナー・DevelopersIOのクラウド専業です。" },
       { slug: "future", name: "フューチャー（Future）", salary: "親会社単体841万円(2024/12)", tech: "Java / Go / AWS / GCP / Azure / K8s", desc: "戦略から実装まで一気通貫のITコンサルです。" },
       { slug: "iij", name: "IIJ（インターネットイニシアティブ）", salary: "全社平均747万円(2026/3)", tech: "ネットワーク / クラウド基盤 / セキュリティ / IoT", desc: "日本のインターネットを支えてきたネットワーク・クラウドの老舗です。" },
       { slug: "trendmicro", name: "トレンドマイクロ", salary: "全社平均988万円(2025/12)", tech: "C/C++ / Python / Go / AWS / 脅威解析・機械学習", desc: "サイバーセキュリティのグローバル大手です。専門性と高年収を両立します（東証プライム）。" },
