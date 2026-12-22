@@ -63,7 +63,7 @@ const categories = [
     name: "スキル可視化・スカウト（エンジニア特化）",
     intro: "GitHubや技術発信を解析して企業からオファーが届くタイプです。コードや発信で実力を示せる現役エンジニア向けです。",
     items: [
-      { slug: "findy", name: "Findy", desc: "GitHub連携のスキル偏差値に応じてオファーが届く" },
+      { slug: "findy", name: "Findy", desc: "スカウトと専任アドバイザーへの相談を使い分けられる" },
       { slug: "forkwell", name: "Forkwell", desc: "ポートフォリオ機能と技術コミュニティ" },
       { slug: "lapras", name: "LAPRAS", desc: "GitHub以外の発信もAIで解析する可視化スカウト" },
       { slug: "paiza", name: "paiza転職", desc: "スキルチェックのランクに応じて書類選考免除あり" },

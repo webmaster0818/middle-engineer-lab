@@ -31,7 +31,7 @@ const toc = [
 ];
 
 const basicData: [string, string][] = [
-  ["運営会社", "株式会社grooves"],
+  ["運営会社", "株式会社フォークウェル（利用規約・2026年12月22日確認）"],
   ["サービス種別", "スカウト＋求人掲載（Forkwell Jobs）＋ポートフォリオ＋コミュニティ"],
   ["登録者数", "約59,000〜60,000人（二次情報・時点要確認）"],
   ["求人数", "媒体間で数値が異なり確認不可（質重視の方針）"],
@@ -187,12 +187,12 @@ export default function ForkwellReview() {
           最終更新: 2026年6月 ｜ スカウト＋ポートフォリオ＋コミュニティ型サービスの実力を口コミの傾向と公開データで検証
         </p>
         <p className="text-slate-600 text-sm leading-relaxed mb-4">
-          Forkwell（フォークウェル）は、株式会社groovesが運営する、スカウト・求人掲載（Forkwell Jobs）・ポートフォリオ・技術コミュニティを併せ持つエンジニア向けサービスです。本記事では「評判・口コミ」を実際の口コミプラットフォームの傾向と公開データに基づいて、30代・40代エンジニアの視点で整理します。架空の体験談やスコアの転載は行わず、出典のある情報のみを扱います。
+          Forkwell（フォークウェル）は、株式会社フォークウェルが運営する、スカウト・求人掲載（Forkwell Jobs）・ポートフォリオ・技術コミュニティを併せ持つエンジニア向けサービスです。本記事では「評判・口コミ」を実際の口コミプラットフォームの傾向と公開データに基づいて、30代・40代エンジニアの視点で整理します。架空の体験談やスコアの転載は行わず、出典のある情報のみを扱います。
         </p>
         <DataNote
           surveyedAt="2026年6月"
           sources={[
-            "Forkwell（grooves）公式サイト",
+            "Forkwell公式サイト",
             "X（旧Twitter）等のエンジニア投稿",
             "はてなブックマーク／エンジニアブログ",
             "複数転職メディア集計値",
@@ -470,7 +470,7 @@ export default function ForkwellReview() {
             <li>
               ・
               <a href="https://forkwell.com/" rel="nofollow noopener" target="_blank" className="text-petrol hover:underline">
-                Forkwell（grooves）公式サイト
+                Forkwell公式サイト
               </a>
               — サービス内容・コミュニティ運営の確認元
             </li>
