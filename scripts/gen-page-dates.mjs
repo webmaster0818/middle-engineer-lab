@@ -37,7 +37,8 @@ for (const file of pages) {
     date = TODAY;
   } else {
     try {
-      date = execSync(`git log -1 --format=%cs -- "${file}"`, { encoding: "utf8" }).trim();
+      // コミットメッセージに [link-only] を含むコミット（広告リンクだけの変更）は実編集日に数えない
+      date = execSync(`git log -1 --fixed-strings --invert-grep --grep="[link-only]" --format=%cs -- "${file}"`, { encoding: "utf8" }).trim();
     } catch {
       date = "";
     }

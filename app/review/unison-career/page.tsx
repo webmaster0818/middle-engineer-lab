@@ -3,6 +3,7 @@ import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 import ArticleJsonLd from "@/components/ArticleJsonLd";
 import DataNote from "@/components/DataNote";
+import AffCta from "@/components/AffCta";
 
 const TITLE = "ユニゾンキャリアの評判・口コミは？特徴・料金・対応【2026年】";
 const DESCRIPTION =
@@ -232,6 +233,8 @@ export default function UnisonCareerReview() {
           </p>
         </section>
 
+        <AffCta slug="unison-career" heading="ユニゾンキャリアの公式サイト" />
+
         {/* 強み */}
         <section id="strength" className="mb-10 scroll-mt-20">
           <h2 className="text-xl font-bold text-slate-800 mb-4">ユニゾンキャリアの特徴・強み</h2>
@@ -405,6 +408,7 @@ export default function UnisonCareerReview() {
           >
             公式サイトで無料相談する
           </a>
+          <AffCta slug="unison-career" heading="ユニゾンキャリアの公式サイト" />
         </section>
 
         {/* 評判・口コミの参照元 */}

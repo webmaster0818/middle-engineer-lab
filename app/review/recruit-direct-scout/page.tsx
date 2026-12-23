@@ -3,6 +3,7 @@ import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 import ArticleJsonLd from "@/components/ArticleJsonLd";
 import DataNote from "@/components/DataNote";
+import AffCta from "@/components/AffCta";
 
 const TITLE = "リクルートダイレクトスカウトの評判・口コミ｜30代40代の本音";
 const DESCRIPTION =
@@ -305,6 +306,8 @@ export default function RecruitDirectScoutReview() {
           </p>
         </section>
 
+        <AffCta slug="recruit-direct-scout" heading="リクルートダイレクトスカウトの公式サイト" />
+
         {/* 強み */}
         <section id="strength" className="mb-10 scroll-mt-20">
           <h2 className="text-xl font-bold text-slate-800 mb-4">リクルートダイレクトスカウトの特徴・強み</h2>
@@ -534,6 +537,7 @@ export default function RecruitDirectScoutReview() {
           <a href="https://directscout.recruit.co.jp/" target="_blank" rel="nofollow noopener" className="inline-block bg-white text-petrol-deep font-bold py-3 px-8 rounded-lg hover:bg-petrol-soft transition-colors">
             無料で登録する
           </a>
+          <AffCta slug="recruit-direct-scout" heading="リクルートダイレクトスカウトの公式サイト" />
         </section>
 
         {/* 関連記事 */}

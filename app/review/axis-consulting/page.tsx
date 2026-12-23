@@ -3,6 +3,7 @@ import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 import ArticleJsonLd from "@/components/ArticleJsonLd";
 import DataNote from "@/components/DataNote";
+import AffCta from "@/components/AffCta";
 
 const TITLE = "アクシスコンサルティングの評判｜エンジニアのコンサル転職";
 const DESCRIPTION =
@@ -262,6 +263,8 @@ export default function AxisConsultingReview() {
           </p>
         </section>
 
+        <AffCta slug="axis-agent" heading="アクシスコンサルティング（AXIS Agent）の公式サイト" />
+
         {/* 強み */}
         <section id="strength" className="mb-10 scroll-mt-20">
           <h2 className="text-xl font-bold text-slate-800 mb-4">アクシスコンサルティングの特徴・強み</h2>
@@ -491,6 +494,7 @@ export default function AxisConsultingReview() {
           <a href="https://www.axc.ne.jp/" target="_blank" rel="nofollow noopener" className="inline-block bg-white text-petrol-deep font-bold py-3 px-8 rounded-lg hover:bg-petrol-soft transition-colors">
             無料相談を予約する
           </a>
+          <AffCta slug="axis-agent" heading="アクシスコンサルティング（AXIS Agent）の公式サイト" />
         </section>
 
         {/* 関連記事 */}

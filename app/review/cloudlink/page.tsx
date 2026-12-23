@@ -3,6 +3,7 @@ import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 import ArticleJsonLd from "@/components/ArticleJsonLd";
 import DataNote from "@/components/DataNote";
+import AffCta from "@/components/AffCta";
 
 const TITLE = "クラウドリンク(現AIdea Career)の評判｜30代40代エンジニアの本音";
 const DESCRIPTION =
@@ -270,6 +271,8 @@ export default function CloudLinkReview() {
           </p>
         </section>
 
+        <AffCta slug="aidea-career" heading="AIdea Career（旧クラウドリンク）の公式サイト" />
+
         {/* 強み */}
         <section id="strength" className="mb-10 scroll-mt-20">
           <h2 className="text-xl font-bold text-slate-800 mb-4">特徴・強み（審査を通過した求人のみ紹介）</h2>
@@ -493,6 +496,7 @@ export default function CloudLinkReview() {
           <p className="text-blue-100 text-sm">
             旧サイト（cloud-link.co.jp）は2026年11月17日時点でも接続できません。社名変更後の公式サイトは aidea-career.co.jp です。無料相談は公式サイトからお申し込みください。
           </p>
+          <AffCta slug="aidea-career" heading="AIdea Career（旧クラウドリンク）の公式サイト" />
         </section>
 
         {/* 関連記事 */}

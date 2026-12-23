@@ -3,6 +3,7 @@ import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 import ArticleJsonLd from "@/components/ArticleJsonLd";
 import DataNote from "@/components/DataNote";
+import AffCta from "@/components/AffCta";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/review/recruit-it/" },
@@ -209,6 +210,8 @@ export default function RecruitItReview() {
           </p>
         </section>
 
+        <AffCta slug="recruit-agent" heading="リクルートエージェントの公式サイト" />
+
         {/* 強み */}
         <section id="strengths" className="mb-10 scroll-mt-20">
           <h2 className="text-xl font-bold text-slate-800 mb-4">リクルートエージェントITの特徴・強み</h2>
@@ -348,6 +351,7 @@ export default function RecruitItReview() {
           <h2 className="text-xl font-bold mb-3">リクルートエージェントITに無料相談する</h2>
           <p className="text-blue-100 text-sm mb-4">国内最大級の求人から、ご自身に合うIT求人を探してみませんか？</p>
           <a href="https://www.r-agent.com/" target="_blank" rel="nofollow noopener" className="inline-block bg-white text-petrol-deep font-bold py-3 px-8 rounded-lg hover:bg-petrol-soft transition-colors">無料カウンセリングを予約する</a>
+          <AffCta slug="recruit-agent" heading="リクルートエージェントの公式サイト" />
         </section>
 
         {/* 評判・口コミの参照元 */}
