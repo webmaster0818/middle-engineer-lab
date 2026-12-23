@@ -27,7 +27,7 @@ const table = [
   { name: "Findy", type: "①スキル評価型", point: "GitHub連携のスキル偏差値で評価。掲載企業800社以上を厳選（公式・2024年7月）。求人数は非明示", target: "モダン言語の即戦力・Web自社開発", review: "/review/findy/" },
   { name: "paiza", type: "①スキル評価型", point: "コーディングテスト（スキルチェック）のランクで評価。テストによる実力の証明が可能", target: "コードで実力を示したいエンジニア", review: "/review/paiza/" },
   { name: "LAPRAS", type: "②発信AI解析型", point: "GitHub/Qiita/note/X/connpassをAI解析しポートフォリオを自動生成。導入企業700社以上（二次）", target: "技術記事・OSS・登壇など発信が多い人", review: "/review/lapras/" },
-  { name: "Forkwell", type: "③コミュニティ型", point: "ポートフォリオ＋勉強会200本超のコミュニティ。登録 約59,000〜60,000人（二次）。質重視", target: "発信・学習文化に共感する中〜上級", review: "/review/forkwell/" },
+  { name: "Forkwell", type: "③コミュニティ型", point: "ポートフォリオ＋勉強会のコミュニティ（connpass の終了イベント507件・2026年12月23日確認）", target: "発信・学習文化に共感する中〜上級", review: "/review/forkwell/" },
   { name: "リクルートダイレクトスカウト", type: "④ハイクラス型", point: "ヘッドハンター/企業スカウト。公開求人約59.3万件・年収800万以上約34.7万件（二次2026年2月）。完全無料・審査なし", target: "年収600〜2,000万のミドル〜ハイクラス全業種", review: "/review/recruit-direct-scout/" },
   { name: "dodaX", type: "④ハイクラス型", point: "ヘッドハンター約7,300人（2025年4月）。公開求人106,491件・800万以上95,069件（二次2026年5月）。完全無料", target: "年収800万超のハイクラス全業種", review: "/review/doda-x/" },
   { name: "ビズリーチ", type: "④ハイクラス型", point: "導入企業45,800社以上（累計）・登録ヘッドハンター9,500人以上（2026年7月末時点・公式）。審査あり・有料プラン前提機能あり", target: "年収750万以上が目安のハイクラス", review: "/review/bizreach-it/" },
@@ -46,7 +46,7 @@ const faqs = [
 const types = [
   { id: "t1", num: "①", title: "スキル評価型", color: "blue", desc: "コードやテスト結果という客観指標で実力を可視化するタイプです。", services: "Findy（GitHub偏差値）／paiza（コーディングテストのランク）", fit: "現役でコードを書き、客観的な実力で評価されたいエンジニア" },
   { id: "t2", num: "②", title: "発信AI解析型", color: "indigo", desc: "GitHubだけでなくWeb全体の発信をAIが解析し、ポートフォリオを自動生成するタイプです。", services: "LAPRAS（GitHub/Qiita/note/X/connpassを自動クロール）", fit: "技術記事・OSS・登壇など、発信のアウトプットが多い人" },
-  { id: "t3", num: "③", title: "コミュニティ型", color: "green", desc: "ポートフォリオと勉強会・コミュニティでの活動を軸に、質の高いマッチングを重視するタイプです。", services: "Forkwell（勉強会200本超のコミュニティ＋Forkwell Jobs）", fit: "発信・学習文化に共感し、量より質を重視する中〜上級者" },
+  { id: "t3", num: "③", title: "コミュニティ型", color: "green", desc: "ポートフォリオと勉強会・コミュニティでの活動を軸に、質の高いマッチングを重視するタイプです。", services: "Forkwell（勉強会のコミュニティ＋Forkwell Jobs）", fit: "発信・学習文化に共感し、量より質を重視する中〜上級者" },
   { id: "t4", num: "④", title: "ハイクラス型", color: "amber", desc: "ヘッドハンターや企業から高年収スカウトが届くタイプです。IT特化ではありませんが、年収レンジを上げる用途で有効です。", services: "リクルートダイレクトスカウト／dodaX／ビズリーチ", fit: "年収600万円以上、特に管理職・上方転職を狙うミドル〜ハイクラス層" },
   { id: "t5", num: "⑤", title: "共感型", color: "rose", desc: "給与・条件より、事業フェーズやカルチャーへの共感を軸にカジュアル面談から始めるタイプです。", services: "Wantedly（給与待遇は原則非記載）", fit: "スタートアップ/ベンチャーで事業に共感して参画したい層" },
 ];

@@ -18,10 +18,10 @@ export const metadata: Metadata = {
 const toc = [
   { id: "summary", label: "要点（どんな人向けか）" },
   { id: "type", label: "Forkwellの仕組みと他サービスとの違い" },
-  { id: "basic", label: "基本データ表（2026年6月時点）" },
+  { id: "basic", label: "基本データ表" },
   { id: "strength", label: "特徴・強み" },
-  { id: "good", label: "良い評判の傾向" },
-  { id: "bad", label: "悪い評判の傾向と対処法" },
+  { id: "good", label: "口コミの確認状況" },
+  { id: "bad", label: "使う前に確認したい点と対処法" },
   { id: "middle", label: "30代・40代エンジニアの活用戦略" },
   { id: "fit", label: "向いている人／向いていない人" },
   { id: "flow", label: "登録からスカウト・内定までの流れ" },
@@ -33,43 +33,42 @@ const toc = [
 const basicData: [string, string][] = [
   ["運営会社", "株式会社フォークウェル（利用規約・2026年12月22日確認）"],
   ["サービス種別", "スカウト＋求人掲載（Forkwell Jobs）＋ポートフォリオ＋コミュニティ"],
-  ["登録者数", "約59,000〜60,000人（二次情報・時点要確認）"],
   ["求人数", "媒体間で数値が異なり確認不可（質重視の方針）"],
-  ["コミュニティ", "勉強会・イベントを200本超開催（コミュニティ運営に強み）"],
+  ["コミュニティ", "Forkwell Community（connpass）の終了イベント507件（2026年12月23日確認）"],
   ["得意領域", "中〜上級エンジニア・Web自社開発"],
-  ["対応エリア", "首都圏中心"],
+  ["対応エリア", "求人により異なる（当サイトでは未集計）"],
   ["料金", "求職者無料"],
 ];
 
 const goodReviews = [
   {
-    title: "スカウト文面の質が高い",
-    body: "X（旧Twitter）やエンジニアブログ等では、Forkwell経由で届くスカウトはテンプレートの一斉送信ではなく、プロフィールやポートフォリオを読み込んだ個別性の高い文面が多いという傾向の声が見られます。やり取りの初手で温度感が伝わりやすいという感想があります。",
+    title: "口コミサイトの掲載状況",
+    body: "2026年12月23日に、コエテコ・みん評で Forkwell の口コミページを確認しましたが、該当するページはありませんでした（いずれも「ページが見つかりません」と表示）。件数や評価を出典つきで示せる口コミが確認できないため、当サイトでは評判の傾向をまとめていません。",
   },
   {
-    title: "コミュニティ・勉強会との接点",
-    body: "Forkwellは技術勉強会やイベントを多数（200本超とされる）運営しており、学習や情報交換の場として価値を感じたという傾向の声が確認できます。転職活動と並行して技術コミュニティに触れられる点を評価する声があります。",
+    title: "公式で確認できたコミュニティの規模",
+    body: "株式会社フォークウェルが主催する Forkwell Community（connpass）には、終了したイベントが507件掲載されています（2026年12月23日確認）。参加者の満足度などの評価は、当サイトでは確認していません。",
   },
   {
-    title: "ポートフォリオで実績を整理できる",
-    body: "はてなブックマーク等では、ポートフォリオ機能で自分の経歴やスキルを整理でき、そのまま企業に見てもらえる導線が便利だったという傾向の感想が見られます。発信や学習を継続している人ほど相性が良いという声があります。",
+    title: "ポートフォリオ機能",
+    body: "経歴・スキル・成果物をポートフォリオとしてまとめ、企業に見てもらう機能があります。使いやすさについての利用者の評価は、出典つきで確認できていません。",
   },
 ];
 
 const badReviews = [
   {
-    title: "求人数が大手より少ない",
-    body: "質を重視する方針もあり、求人の絶対数は大手総合サービスより少ないという傾向の声が見られます。希望条件によっては選択肢が限られたという感想があります。",
+    title: "求人数は自分の条件で確かめる",
+    body: "求人数は媒体ごとに数値が異なり、当サイトでは確認できていません。大手総合サービスと比べた多さは、希望条件で検索して件数を確かめるのが確実です（当サイトの見方）。",
     cope: "Forkwell単独ではなく、求人数の多いレバテックキャリアやGitHub中心のFindyと併用し、母数を補うのが現実的です。Forkwellは質の高いスカウトと出会う枠として割り切ります。",
   },
   {
-    title: "スカウトが来ないことがある",
-    body: "プロフィールやポートフォリオの充実度が低いと、スカウトがほとんど届かなかったという傾向の声がX等で見られます。発信や実績の蓄積が前提になりやすい傾向があります。",
+    title: "プロフィールが少ないとスカウトは届きにくい",
+    body: "スカウトは企業がプロフィールやポートフォリオを見て送る仕組みのため、記入が少ないと企業の目に留まりにくくなります（当サイトの見方）。",
     cope: "ポートフォリオを具体的に作り込み、使用技術・成果物・関わったプロジェクトを明記します。コミュニティへの参加で接点を増やすのも有効です。届かない場合は他サービスを並走させます。",
   },
   {
-    title: "首都圏に求人が集中している",
-    body: "Web自社開発・首都圏の求人が中心で、地方在住者やリモート以外を希望する人には選択肢が少なかったという傾向の声があります。",
+    title: "勤務地は求人ごとに確かめる",
+    body: "勤務地の分布は当サイトでは集計していません。地方在住の方は、勤務地とリモート可の条件で検索して件数を確かめてください。",
     cope: "フルリモート可の求人に絞るか、地方求人も扱う総合型エージェントを併用します。地域を最優先する場合はForkwellをサブに据えます。",
   },
 ];
@@ -79,7 +78,7 @@ const fitYes = [
   "テンプレでない質の高いスカウトを受け取りたい",
   "コミュニティ・勉強会を通じて情報交換したい",
   "ポートフォリオで実績を整理してアピールしたい",
-  "Web自社開発・首都圏勤務またはリモートを希望",
+  "Web自社開発の求人を中心に探したい",
 ];
 
 const fitNo = [
@@ -103,7 +102,7 @@ const flow = [
   {
     step: "STEP3",
     title: "スカウト受信／求人検索",
-    body: "企業からのスカウトを受け取るほか、Forkwell Jobsで自分から求人を探して応募することもできます。スカウト文面の個別性が高い傾向があります。",
+    body: "企業からのスカウトを受け取るほか、Forkwell Jobsで自分から求人を探して応募することもできます。",
   },
   {
     step: "STEP4",
@@ -132,7 +131,7 @@ const faqs = [
   },
   {
     q: "40代でも使えますか？",
-    a: "技術発信や学習を継続している中〜上級層であれば、年齢より中身が評価されやすい傾向があります。ただし求人が首都圏のWeb自社開発に偏るため、求人の幅を確保するには総合型エージェントの併用が堅実です。",
+    a: "年代による利用制限は、公式の案内では確認できません。ポートフォリオで経験や成果物を具体的に示せる方ほど、スカウトの判断材料が増えます（当サイトの見方）。求人の幅を確保するには、総合型エージェントの併用が堅実です。",
   },
   {
     q: "登録は無料ですか？",
@@ -140,7 +139,7 @@ const faqs = [
   },
   {
     q: "登録者数や求人数はどのくらいですか？",
-    a: "登録者数は約59,000〜60,000人とされますが二次情報で時点の確認が必要です。求人数は媒体間で数値が異なっており確認できませんでした。質を重視する方針のため、数の多さより求人の中身で判断するのが適しています。",
+    a: "登録者数・求人数は、公式で確認できる数値が無いため掲載していません（2026年12月23日確認）。数の多さより、希望条件で検索した求人の中身で判断するのが適しています。",
   },
 ];
 
@@ -184,18 +183,17 @@ export default function ForkwellReview() {
           Forkwellの評判・口コミ【30代・40代エンジニア向け】
         </h1>
         <p className="text-slate-500 text-sm mb-6">
-          最終更新: 2026年6月 ｜ スカウト＋ポートフォリオ＋コミュニティ型サービスの実力を口コミの傾向と公開データで検証
+          最終更新: 2026年12月23日 ｜ スカウト＋ポートフォリオ＋コミュニティ型サービスを公開データで整理
         </p>
         <p className="text-slate-600 text-sm leading-relaxed mb-4">
-          Forkwell（フォークウェル）は、株式会社フォークウェルが運営する、スカウト・求人掲載（Forkwell Jobs）・ポートフォリオ・技術コミュニティを併せ持つエンジニア向けサービスです。本記事では「評判・口コミ」を実際の口コミプラットフォームの傾向と公開データに基づいて、30代・40代エンジニアの視点で整理します。架空の体験談やスコアの転載は行わず、出典のある情報のみを扱います。
+          Forkwell（フォークウェル）は、株式会社フォークウェルが運営する、スカウト・求人掲載（Forkwell Jobs）・ポートフォリオ・技術コミュニティを併せ持つエンジニア向けサービスです。本記事では、公式で確認できた事実と口コミサイトの掲載状況をもとに、30代・40代エンジニアの視点で使い方を整理します。架空の体験談やスコアの転載は行わず、出典のある情報のみを扱います。
         </p>
         <DataNote
-          surveyedAt="2026年6月"
+          surveyedAt="2026年12月23日"
           sources={[
             "Forkwell公式サイト",
-            "X（旧Twitter）等のエンジニア投稿",
-            "はてなブックマーク／エンジニアブログ",
-            "複数転職メディア集計値",
+            "Forkwell Community（connpass）",
+            "コエテコ・みん評（掲載状況の確認）",
           ]}
         />
 
@@ -207,8 +205,8 @@ export default function ForkwellReview() {
               <span className="font-bold">総合評価：発信・学習文化に合う中〜上級層の『質重視』の転職に向きます</span>。要約すると「ポートフォリオやコミュニティを活かして、質の高いスカウトと出会いたい中〜上級エンジニア」向けのサービスです。
             </p>
             <ul className="text-sm text-blue-900 space-y-1">
-              <li>・スカウト文面の質とコミュニティ（勉強会200本超）が強みで、求人の量より質を重視しています。</li>
-              <li>・登録者は約59,000〜60,000人とされます（二次情報・時点要確認）。求人数は確認不可です。</li>
+              <li>・スカウト・求人掲載に加えて技術コミュニティを運営しており、connpass の終了イベントは507件です（2026年12月23日確認）。</li>
+              <li>・登録者数・求人数は公式で確認できる数値が無いため掲載していません。口コミサイトにも Forkwell のページは見つかりませんでした（2026年12月23日確認）。</li>
               <li>・求人数の多さを最優先する人・地方・非Web志向の方には適していません。単独での利用より併用をおすすめします。</li>
             </ul>
           </div>
@@ -254,7 +252,7 @@ export default function ForkwellReview() {
         {/* 基本データ */}
         <section id="basic" className="mb-10 scroll-mt-20">
           <h2 className="text-xl font-bold text-slate-800 mb-4">
-            基本データ表（2026年6月時点）
+            基本データ表
           </h2>
           <div className="bg-slate-50 rounded-xl border border-slate-200 overflow-hidden">
             <table className="w-full text-sm">
@@ -273,7 +271,7 @@ export default function ForkwellReview() {
             </table>
           </div>
           <p className="text-xs text-slate-400 mt-2">
-            ※登録者数は二次情報で幅があり時点の確認が必要です。求人数は媒体間で数値が異なっており確認できなかったため、断定を避けています。
+            ※登録者数・求人数は、公式で確認できる数値が無いため掲載していません（2026年12月23日確認）。
           </p>
         </section>
 
@@ -284,13 +282,13 @@ export default function ForkwellReview() {
             <div className="bg-petrol-soft rounded-lg p-5">
               <h3 className="font-bold text-blue-800 mb-2">1. スカウト文面の質</h3>
               <p className="text-sm text-petrol-deep">
-                プロフィールやポートフォリオを読み込んだ個別性の高いスカウトが届く傾向があり、一斉送信のテンプレに疲れた人から評価されています。最初のやり取りで企業の本気度が伝わりやすいのが特徴です。
+                企業がプロフィールやポートフォリオを見てスカウトを送る仕組みです。文面の質についての利用者の評価は、出典つきで確認できていません。
               </p>
             </div>
             <div className="bg-petrol-soft rounded-lg p-5">
               <h3 className="font-bold text-blue-800 mb-2">2. コミュニティ・勉強会の運営</h3>
               <p className="text-sm text-petrol-deep">
-                Forkwellは技術勉強会やイベントを多数（200本超とされる）運営しており、学習・情報交換の場としての価値があります。転職活動と並行して技術コミュニティに触れられる点は、継続学習を重視するミドル層と相性が良いといえます。
+                株式会社フォークウェルは Forkwell Community（connpass）で勉強会を開いており、終了したイベントは507件です（2026年12月23日確認）。転職活動と並行して技術コミュニティに触れられる点は、継続学習を重視するミドル層と相性が良いと当サイトは考えています。
               </p>
             </div>
             <div className="bg-petrol-soft rounded-lg p-5">
@@ -310,14 +308,14 @@ export default function ForkwellReview() {
 
         {/* 良い評判 */}
         <section id="good" className="mb-10 scroll-mt-20">
-          <h2 className="text-xl font-bold text-slate-800 mb-4">良い評判の傾向（出典明記）</h2>
+          <h2 className="text-xl font-bold text-slate-800 mb-4">口コミの確認状況（2026年12月23日）</h2>
           <p className="text-sm text-slate-600 mb-4">
-            以下は口コミプラットフォーム上の声を傾向としてまとめたものです（原文転載・スコア転載ではありません）。
+            当サイトが確認した口コミサイトの掲載状況と、公式で確かめられた事実です。
           </p>
           <div className="space-y-4">
             {goodReviews.map((r, i) => (
               <div key={i} className="border border-green-200 rounded-lg p-5">
-                <h3 className="font-bold text-green-700 mb-2 text-sm">◎ {r.title}</h3>
+                <h3 className="font-bold text-green-700 mb-2 text-sm">{r.title}</h3>
                 <p className="text-sm text-slate-600 leading-relaxed">{r.body}</p>
               </div>
             ))}
@@ -326,9 +324,9 @@ export default function ForkwellReview() {
 
         {/* 悪い評判と対処法 */}
         <section id="bad" className="mb-10 scroll-mt-20">
-          <h2 className="text-xl font-bold text-slate-800 mb-4">悪い評判の傾向と対処法</h2>
+          <h2 className="text-xl font-bold text-slate-800 mb-4">使う前に確認したい点と対処法</h2>
           <p className="text-sm text-slate-600 mb-4">
-            公平性のため、ネガティブな傾向の声と、それぞれへの現実的な対処法もまとめます。
+            以下は口コミではなく、サービスの仕組みから当サイトが整理した注意点と対処法です。
           </p>
           <div className="space-y-4">
             {badReviews.map((r, i) => (
@@ -363,7 +361,7 @@ export default function ForkwellReview() {
             </p>
             <p>
               <span className="font-bold text-slate-700">40代の場合：</span>
-              継続学習や発信を続けている中〜上級層であれば、年齢より中身で評価されやすいのが強みです。ただし求人が首都圏のWeb自社開発に偏るため、選択肢の幅は
+              継続学習や発信を続けている方は、ポートフォリオで経験を具体的に示せる点を活かせます（当サイトの見方）。勤務地や業種の幅は
               <Link href="/compare/40s-agents/" className="text-petrol hover:underline">40代向けエージェント</Link>
               で補完するのが堅実です。マネジメント経験を前面に出したい場合は
               <Link href="/compare/highclass/" className="text-petrol hover:underline">ハイクラス向けサービス</Link>
@@ -450,22 +448,21 @@ export default function ForkwellReview() {
         <section id="sources" className="mb-10 scroll-mt-20">
           <h2 className="text-xl font-bold text-slate-800 mb-4">評判・口コミの参照元</h2>
           <p className="text-sm text-slate-600 mb-4">
-            本記事の「評判・口コミの傾向」は、特定の口コミデータベースではなく、現役エンジニアの発信が集まる以下のプラットフォーム上の投稿・記事を傾向として参照したものです（原文・スコアの転載は行っていません）。個別の投稿を断定的な出典として提示することは避けています。
+            本記事の事実は、次の公式ページで確認しています。口コミサイト（コエテコ・みん評）には、2026年12月23日時点で Forkwell の口コミページがありませんでした。
           </p>
           <ul className="space-y-2 text-sm text-slate-600">
             <li>
+
               ・
-              <a href="https://x.com/" rel="nofollow noopener" target="_blank" className="text-petrol hover:underline">
-                X（旧Twitter）
+
+              <a href="https://forkwell.connpass.com/" rel="nofollow noopener" target="_blank" className="text-petrol hover:underline">
+
+                Forkwell Community（connpass）
+
               </a>
-              — 現役エンジニアによる利用体験の投稿
-            </li>
-            <li>
-              ・
-              <a href="https://b.hatena.ne.jp/" rel="nofollow noopener" target="_blank" className="text-petrol hover:underline">
-                はてなブックマーク
-              </a>
-              — エンジニアブログ・技術記事のブックマーク
+
+              — 終了イベント507件（2026年12月23日確認）
+
             </li>
             <li>
               ・
@@ -476,7 +473,7 @@ export default function ForkwellReview() {
             </li>
           </ul>
           <p className="text-xs text-slate-400 mt-3">
-            ※プラットフォーム上の個別投稿は削除・変更される場合があります。登録者数・求人数は媒体間で数値が異なり確認できなかったため、本文でも断定を避けています。最終リンク確認：2026年7月です。
+            ※登録者数・求人数は公式で確認できる数値が無いため、本文でも掲載していません。最終確認：2026年12月23日です。
           </p>
         </section>
 
