@@ -28,7 +28,7 @@ const table = [
   { name: "paiza", type: "①スキル評価型", point: "コーディングテスト（スキルチェック）のランクで評価。テストによる実力の証明が可能", target: "コードで実力を示したいエンジニア", review: "/review/paiza/" },
   { name: "LAPRAS", type: "②発信AI解析型", point: "GitHub/Qiita/note/X/connpassをAI解析しポートフォリオを自動生成。導入企業700社以上（二次）", target: "技術記事・OSS・登壇など発信が多い人", review: "/review/lapras/" },
   { name: "Forkwell", type: "③コミュニティ型", point: "ポートフォリオ＋勉強会のコミュニティ（connpass の終了イベント507件・2026年12月23日確認）", target: "発信・学習文化に共感する中〜上級", review: "/review/forkwell/" },
-  { name: "リクルートダイレクトスカウト", type: "④ハイクラス型", point: "ヘッドハンター/企業スカウト。公開求人約59.3万件・年収800万以上約34.7万件（二次2026年2月）。完全無料・審査なし", target: "年収600〜2,000万のミドル〜ハイクラス全業種", review: "/review/recruit-direct-scout/" },
+  { name: "リクルートダイレクトスカウト", type: "④ハイクラス型", point: "ヘッドハンター/企業スカウト。年収800万円以上の求人247,589件（公式の検索件数・2026年12月24日確認）。完全無料・審査なし", target: "年収600〜2,000万のミドル〜ハイクラス全業種", review: "/review/recruit-direct-scout/" },
   { name: "dodaX", type: "④ハイクラス型", point: "ヘッドハンター約7,300人（2025年4月）。公開求人106,491件・800万以上95,069件（二次2026年5月）。完全無料", target: "年収800万超のハイクラス全業種", review: "/review/doda-x/" },
   { name: "ビズリーチ", type: "④ハイクラス型", point: "導入企業45,800社以上（累計）・登録ヘッドハンター9,500人以上（2026年7月末時点・公式）。審査あり・有料プラン前提機能あり", target: "年収750万以上が目安のハイクラス", review: "/review/bizreach-it/" },
   { name: "Wantedly", type: "⑤共感型", point: "共感軸のビジネスSNS。カジュアル面談前提で給与待遇は原則非記載。ユーザー400万人＋（二次）", target: "スタートアップ/ベンチャー志向", review: "/review/wantedly/" },
@@ -70,7 +70,7 @@ export default function ScoutAgentsPage() {
 
       <article className="max-w-4xl mx-auto px-4 py-10">
         <h1 className="text-2xl md:text-3xl font-bold text-slate-800 mb-4">エンジニア向けスカウト型転職サービス比較｜タイプ別おすすめ</h1>
-        <p className="text-slate-500 text-sm mb-6">最終更新: 2026年6月 ｜ スキル評価型・発信AI解析型・コミュニティ型・ハイクラス型・共感型を整理</p>
+        <p className="text-slate-500 text-sm mb-6">最終更新: 2026年12月24日 ｜ スキル評価型・発信AI解析型・コミュニティ型・ハイクラス型・共感型を整理</p>
 
         <p className="text-slate-600 leading-relaxed mb-4">「エンジニア スカウト おすすめ」で検索する方の多くは、種類が多すぎてどれに登録すべきか迷っています。スカウト型サービスは一括りにできず、評価される軸がサービスごとに異なります。本記事は30代・40代のITエンジニア向けに、主要なスカウト型サービスを5タイプに分類し、それぞれの特徴・対象・選び方を整理します。怪しいスカウトの見分け方やスカウトを増やすコツ、各社の個別レビューへの導線までまとめました。</p>
 

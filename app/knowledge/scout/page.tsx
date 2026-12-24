@@ -181,6 +181,7 @@ export default function ScoutPage() {
               <li>・ハイクラス志向：<Link href="/review/bizreach-it/" className="font-semibold underline">ビズリーチ</Link>（年収1,000万円以上の求人が5割以上・2026年1月末時点・公式）</li>
               <li>・ベンチャー・直接やり取り：<Link href="/review/green/" className="font-semibold underline">Green</Link>（カジュアル面談中心）</li>
               <li>・実力で評価されたい：<Link href="/review/paiza/" className="font-semibold underline">paiza転職</Link>（スキルチェックのランク）</li>
+              <li>・無料で年収800万円以上の求人を広く見たい：<Link href="/review/recruit-direct-scout/" className="font-semibold underline">リクルートダイレクトスカウト</Link>（登録・利用とも無料）</li>
             </ul>
           </div>
         </section>

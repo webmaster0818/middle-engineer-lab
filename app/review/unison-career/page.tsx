@@ -4,10 +4,11 @@ import Breadcrumb from "@/components/Breadcrumb";
 import ArticleJsonLd from "@/components/ArticleJsonLd";
 import DataNote from "@/components/DataNote";
 import AffCta from "@/components/AffCta";
+import PlacementStats from "@/components/PlacementStats";
 
-const TITLE = "ユニゾンキャリアの評判・口コミは？特徴・料金・対応【2026年】";
+const TITLE = "ユニゾンキャリアの評判・口コミ｜就職者600人・早期離職30人の届出データ";
 const DESCRIPTION =
-  "ユニゾンキャリア（株式会社ユニゾン・テクノロジー）の評判・特徴を30代40代ミドルエンジニア目線で検証します。IT/Web専門の転職支援の強み、料金、向く人・向かない人、利用の流れ、FAQを出典を明記して解説します。";
+  "ユニゾンキャリア（株式会社ユニゾン・テクノロジー）の評判を、厚生労働省に届け出た就職者数（令和6年度600人）と早期離職者数、公式の成功者インタビュー21件の内訳から検証します。30代・40代エンジニアの使い方と注意点も整理します。";
 const URL = "/review/unison-career/";
 const OFFICIAL_URL = "https://unison-career.jp/";
 
@@ -19,7 +20,8 @@ export const metadata: Metadata = {
 
 const toc = [
   { id: "summary", label: "要点（どんな人向けか）" },
-  { id: "basic", label: "基本データ表（2026年6月時点）" },
+  { id: "basic", label: "基本データ表" },
+  { id: "placement", label: "就職者数と早期離職（厚生労働省）" },
   { id: "strength", label: "特徴・強み" },
   { id: "reputation", label: "口コミ・評判の掲載状況" },
   { id: "caution", label: "注意点と対処法" },
@@ -32,11 +34,12 @@ const toc = [
 const basicData: [string, string][] = [
   ["サービス名", "ユニゾンキャリア"],
   ["運営会社", "株式会社ユニゾン・テクノロジー（2021年設立／東京都渋谷区）"],
-  ["許可番号", "有料職業紹介 13-ユ-313348（公式・会社情報）"],
+  ["許可番号", "有料職業紹介 13-ユ-313348（許可年月日 2021年7月1日・厚生労働省）"],
+  ["就職者数", "令和6年度600人・令和5年度400人（厚生労働省への届出）"],
   ["サービス種別", "IT/Web業界専門の転職エージェント（担当が求人を提案する伴走型）"],
   ["得意領域", "IT/Web系エンジニア・Web業界職種（公式）"],
   ["対象者", "未経験〜経験者まで幅広く対応（公式記載）"],
-  ["対応エリア", "要確認（運営は東京。具体的な対応エリアは公式に明記なし）"],
+  ["対応エリア", "届出上の取扱地域は国内（全職種）。公式サイトに具体的な対応エリアの明記はなし"],
   ["サポート", "キャリア相談・求人紹介・選考対策（求職者無料）"],
   ["料金", "相談・登録は無料（費用は採用企業側が負担）"],
 ];
@@ -107,6 +110,10 @@ const flow = [
 
 const faqs = [
   {
+    q: "ユニゾンキャリアは怪しい会社ではありませんか？",
+    a: "2021年7月1日に有料職業紹介事業の許可（13-ユ-313348）を受けた会社です。厚生労働省の人材サービス総合サイトには、令和6年度の就職者600人、6か月以内の離職者30人が登録されています。第三者サイトの評点は当サイトで確認できていないため、面談で自分の経験に近い事例を具体的に聞いて判断してください。",
+  },
+  {
     q: "ユニゾンキャリアの料金はかかりますか？",
     a: "求職者は無料です。相談・求人紹介・選考対策まで費用はかかりません。費用は採用企業側が負担する一般的なエージェントの仕組みです。",
   },
@@ -165,20 +172,21 @@ export default function UnisonCareerReview() {
 
       <article className="max-w-4xl mx-auto px-4 py-10">
         <h1 className="text-2xl md:text-3xl font-bold text-slate-800 mb-4">
-          ユニゾンキャリアの評判・口コミは？特徴・料金・対応【2026年】
+          ユニゾンキャリアの評判・口コミ【届出データと公式事例21件で検証】
         </h1>
         <p className="text-slate-500 text-sm mb-6">
-          最終更新: 2026年11月23日 ｜ IT/Web専門エージェントを公式情報で検証
+          最終更新: 2026年12月24日 ｜ 厚生労働省への届出データと公式情報で検証
         </p>
         <p className="text-slate-600 text-sm leading-relaxed mb-4">
           ユニゾンキャリアは、株式会社ユニゾン・テクノロジーが運営するIT/Web業界専門の転職エージェントです。本記事では公式情報をもとに、30代・40代ミドルエンジニアの視点で特徴・料金・向き不向きを整理します。架空の体験談や星評価は掲載せず、出典のある情報のみを扱います。
         </p>
         <DataNote
-          surveyedAt="2026年6月"
+          surveyedAt="2026年11月23日（公式サイト）・12月24日（厚生労働省）"
           sources={[
             "ユニゾンキャリア公式サイト",
             "株式会社ユニゾン・テクノロジー 会社情報",
             "公式 転職成功者インタビュー（2026年11月23日確認）",
+            "厚生労働省 人材サービス総合サイト（2026年12月24日確認）",
           ]}
         />
 
@@ -191,6 +199,7 @@ export default function UnisonCareerReview() {
             </p>
             <ul className="text-sm text-blue-900 space-y-1">
               <li>・IT/Web業界専門で、未経験〜経験者まで幅広く対応しています（公式）。</li>
+              <li>・国への届出では、令和6年度の就職者は600人、6か月以内の離職者は30人です。</li>
               <li>・相談・登録・選考対策は無料です。費用は採用企業側が負担します。</li>
               <li>・一方で、ミドル・ハイクラス特化のサービスではありません。年収・役職を重視する場合はハイクラス系との併用をおすすめします。</li>
             </ul>
@@ -213,7 +222,7 @@ export default function UnisonCareerReview() {
 
         {/* 基本データ */}
         <section id="basic" className="mb-10 scroll-mt-20">
-          <h2 className="text-xl font-bold text-slate-800 mb-4">基本データ表（2026年6月時点）</h2>
+          <h2 className="text-xl font-bold text-slate-800 mb-4">基本データ表</h2>
           <div className="bg-slate-50 rounded-xl border border-slate-200 overflow-hidden">
             <table className="w-full text-sm">
               <tbody>
@@ -234,6 +243,11 @@ export default function UnisonCareerReview() {
         </section>
 
         <AffCta slug="unison-career" heading="ユニゾンキャリアの公式サイト" />
+
+        <PlacementStats company="unison">
+          <p>就職者数は令和4年度の40人から令和6年度の600人へ増えており、実績が積み上がったのはこの2〜3年です。6か月以内に離職した人は令和5年度・令和6年度とも30人と登録されています。令和7年度の値は、2026年12月1日現在の登録では空欄でした。</p>
+          <p>公式サイトが掲げる定着率は「2025年1月〜8月に入社した方の3ヶ月以上継続率」で、国の届出の「6か月以内の離職」とは期間が異なります。両者をそのまま比べることはできません。</p>
+        </PlacementStats>
 
         {/* 強み */}
         <section id="strength" className="mb-10 scroll-mt-20">

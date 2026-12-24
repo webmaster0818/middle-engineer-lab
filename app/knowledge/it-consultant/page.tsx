@@ -226,7 +226,7 @@ export default function ItConsultantPage() {
           </div>
           <p className="text-xs text-slate-500 mt-2">※ 当サイトが職種の違いを整理したものです。実際の担当範囲は企業・案件ごとに異なります。</p>
           <p className="text-slate-600 leading-relaxed mt-4">
-            エンジニアからITコンサルタントへの移り方は<Link href="/career/engineer-to-consultant/" className="text-blue-600 hover:underline">エンジニアからITコンサルへの転職</Link>、コンサル業界に強い転職エージェントは<Link href="/compare/consulting-agents/" className="text-blue-600 hover:underline">ITコンサル転職に強いエージェント</Link>でご紹介しています。
+            エンジニアからITコンサルタントへの移り方は<Link href="/career/engineer-to-consultant/" className="text-blue-600 hover:underline">エンジニアからITコンサルへの転職</Link>、コンサル業界に強い転職エージェントは<Link href="/compare/consulting-agents/" className="text-blue-600 hover:underline">ITコンサル転職に強いエージェント</Link>でご紹介しています。コンサル特化型の就職者数と入社先の内訳は<Link href="/review/axis-consulting/" className="text-blue-600 hover:underline">アクシスコンサルティングの評判</Link>をご覧ください。
           </p>
         </section>
 

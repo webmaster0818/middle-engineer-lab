@@ -4,10 +4,11 @@ import Breadcrumb from "@/components/Breadcrumb";
 import ArticleJsonLd from "@/components/ArticleJsonLd";
 import DataNote from "@/components/DataNote";
 import AffCta from "@/components/AffCta";
+import PlacementStats from "@/components/PlacementStats";
 
-const TITLE = "アクシスコンサルティングの評判｜エンジニアのコンサル転職";
+const TITLE = "アクシスコンサルティング（AXIS Agent）の評判｜年653人の就職実績";
 const DESCRIPTION =
-  "アクシスコンサルティング（AXIS Agent）の評判・口コミを30代40代エンジニア目線で検証します。コンサル業界特化の強み、非公開求人約78%、ITコンサル・PM・DXへのキャリアチェンジ用途、純開発志向には不向きな点までデータと出典を明記して解説します。";
+  "アクシスコンサルティング（AXIS Agent）の評判を、厚生労働省に届け出た就職者数653人・早期離職1.1％、決算資料の入社決定の内訳（コンサル約7割・事業会社約3割）、公式の転職事例から検証します。エンジニアのコンサル転職向けです。";
 const URL = "/review/axis-consulting/";
 
 export const metadata: Metadata = {
@@ -18,11 +19,13 @@ export const metadata: Metadata = {
 
 const toc = [
   { id: "summary", label: "要点（どんな人向けか）" },
-  { id: "basic", label: "基本データ表（2026年11月14日確認）" },
+  { id: "basic", label: "基本データ表（2026年12月24日確認）" },
+  { id: "placement", label: "就職者数と早期離職（厚生労働省）" },
+  { id: "results", label: "入社先の内訳（決算資料）" },
   { id: "scope", label: "コンサル特化＝純開発志向には不向き" },
   { id: "strength", label: "特徴・強み" },
-  { id: "good", label: "良い評判の傾向" },
-  { id: "bad", label: "悪い評判の傾向と対処法" },
+  { id: "voices", label: "評判の根拠と公式の転職事例" },
+  { id: "caution", label: "注意点" },
   { id: "salary", label: "30代・40代の年収相場データ" },
   { id: "middle", label: "エンジニアからコンサルへのキャリアチェンジ視点" },
   { id: "fit", label: "向いている人／向いていない人" },
@@ -35,27 +38,14 @@ const basicData: [string, string][] = [
   ["運営会社", "アクシスコンサルティング株式会社（2002年設立・2023年東証グロース上場）"],
   ["サービス名", "AXIS Agent（旧称：アクシスコンサルティング）"],
   ["サービス類型", "コンサル業界特化の転職エージェント（CxO層ネットワーク）"],
-  ["非公開求人比率", "約78%（公式トップ・2026年11月14日確認／公開求人の総数は記載なし）"],
+  ["非公開求人比率", "約78%（公式トップ・2026年12月24日確認／公開求人の総数は記載なし）"],
   ["支援実績（公式）", "創業から20年間で現役コンサルタント10,000人以上・転職志望者約100,000名を支援／BIG4コンサルタントの3人に1人が登録（2026年5月時点）"],
   ["対象", "コンサルファーム転職／ポストコンサル／IT・DXコンサル／CxO"],
   ["得意領域", "コンサル業界の知識・選考対策、非公開ハイクラス求人"],
-  ["対応エリア", "東京中心（二次情報）"],
+  ["許可番号", "有料職業紹介 13-ユ-010759（許可年月日 2002年7月1日）"],
+  ["キャリアアドバイザー", "公式の紹介ページに84名を掲載（2026年12月24日）"],
+  ["対応エリア", "東京本社。関西への転職の案内ページがあり、遠方の人は電話などでの面談に対応（公式）"],
   ["料金", "求職者無料"],
-];
-
-const goodReviews = [
-  {
-    title: "サポートが手厚い",
-    body: "OpenWork等では、面談から選考、内定後までのサポートが丁寧で、コンサル未経験からの挑戦でも伴走してもらえたという傾向の声が見られます。キャリアチェンジに不安のある層との相性が良いという感想が確認できます。",
-  },
-];
-
-const badReviews = [
-  {
-    title: "東京中心で地方は選択肢が限られる",
-    body: "コンサルファームの求人が東京に集中する性質上、地方在住・地方勤務希望では選択肢が限られると感じたという傾向の声がOpenWork等で見られます。",
-    cope: "リモート前提のコンサルポジションを面談で確認するか、地方の事業会社も視野に入れるなら総合型・IT特化型を併用します。",
-  },
 ];
 
 const fitYes = [
@@ -69,7 +59,7 @@ const fitYes = [
 const fitNo = [
   "純粋な開発職にこだわり、コードを書き続けたい（IT特化型が向く）",
   "コンサル業界に関心がなく、事業会社のエンジニアを探している",
-  "地方勤務を最優先したい（東京中心のため）",
+  "コンサル・事業会社の企画職以外の求人を幅広く見たい",
   "コンサル特有の働き方（高負荷・論理思考の徹底）に抵抗がある",
 ];
 
@@ -116,11 +106,15 @@ const faqs = [
   },
   {
     q: "非公開求人はどのくらいありますか？",
-    a: "非公開求人の比率は約78%とされています（公開求人の総数は確認不可）。CxO層ネットワークを通じて、表に出ないコンサル・ポストコンサルのハイクラス求人を扱う点が特徴です。",
+    a: "非公開求人の比率は約78%とされています（公開求人の総数は公式に記載なし）。CxO層ネットワークを通じて、表に出ないコンサル・ポストコンサルのハイクラス求人を扱う点が特徴です。",
   },
   {
     q: "地方在住でも使えますか？",
-    a: "コンサルファームの求人は東京に集中する性質があり、地方勤務希望では選択肢が限られることがあります（二次情報）。リモート前提のポジションを面談で確認するか、地方の事業会社も視野に入れるなら総合型・IT特化型の併用を検討してください。",
+    a: "公式FAQでは、遠方の人も電話などで面談や相談ができると案内しています。関西への転職を扱う専用の案内ページもあります。それ以外の地域で勤務したい場合は、希望地の求人があるかを面談で確認してください。",
+  },
+  {
+    q: "アクシスコンサルティングの評判は信頼できますか？",
+    a: "当サイトで件数と点数を確認できた利用者の口コミサイトはありません。代わりに、厚生労働省への届出では令和7年度の就職者653人に対し6か月以内の離職は7人（1.1％）、決算資料では2026年6月期の第3四半期累計で496人の入社が決まっています。",
   },
   {
     q: "登録は無料ですか？",
@@ -170,21 +164,20 @@ export default function AxisConsultingReview() {
 
       <article className="max-w-4xl mx-auto px-4 py-10">
         <h1 className="text-2xl md:text-3xl font-bold text-slate-800 mb-4">
-          アクシスコンサルティング（AXIS Agent）の評判・口コミ【エンジニアのコンサル転職】
+          アクシスコンサルティング（AXIS Agent）の評判・口コミ【就職実績と決算資料で検証】
         </h1>
         <p className="text-slate-500 text-sm mb-6">
-          最終更新: 2026年11月14日 ｜ コンサル業界特化エージェントの実力を口コミの傾向と公開データで検証
+          最終更新: 2026年12月24日 ｜ 厚生労働省への届出データと決算資料で検証
         </p>
         <p className="text-slate-600 text-sm leading-relaxed mb-4">
-          アクシスコンサルティング（サービス名：AXIS Agent）は、コンサル業界に特化した転職エージェントです。CxO層ネットワークを背景に、コンサルファーム転職・ポストコンサル・IT／DXコンサル・CxOポジションを扱います。本記事では「評判・口コミ」を口コミプラットフォームの傾向と公開データに基づき、コンサルへのキャリアチェンジを考える30代・40代エンジニア視点で整理します。架空の体験談は掲載せず、出典のある情報のみを扱います。
+          アクシスコンサルティング（サービス名：AXIS Agent）は、コンサル業界に特化した転職エージェントです。CxO層ネットワークを背景に、コンサルファーム転職・ポストコンサル・IT／DXコンサル・CxOポジションを扱います。本記事では、国への届出と上場企業としての決算資料から就職実績を確認し、コンサルへのキャリアチェンジを考える30代・40代エンジニアの視点で整理します。
         </p>
         <DataNote
-          surveyedAt="2026年11月14日"
+          surveyedAt="2026年12月24日"
           sources={[
             "アクシスコンサルティング（AXIS Agent）公式",
-            "OpenWork",
-            "厚生労働省 job tag",
-            "複数転職メディア集計値",
+            "厚生労働省 人材サービス総合サイト・job tag",
+            "アクシスコンサルティング 2026年6月期 第3四半期決算短信",
           ]}
         />
 
@@ -197,8 +190,8 @@ export default function AxisConsultingReview() {
             </p>
             <ul className="text-sm text-blue-900 space-y-1">
               <li>・コンサル業界特化の選考対策（ケース面接等）とCxO層ネットワークが強みです。非公開求人比率は約78%です。</li>
-              <li>・年収を一段上げる手段としてのコンサル転身と相性が良いといえます。サポートが手厚い点が特徴です。</li>
-              <li>・<span className="font-bold">純粋な開発職にこだわる人には不向き</span>。コンサル以外・地方中心・経歴次第で断られる点に注意が必要です。</li>
+              <li>・令和7年度の就職者は653人、6か月以内の離職は7人（1.1％）です（厚生労働省への届出）。</li>
+              <li>・<span className="font-bold">純粋な開発職にこだわる人には不向き</span>。入社先の約7割はコンサルティング会社です。</li>
             </ul>
           </div>
         </section>
@@ -220,7 +213,7 @@ export default function AxisConsultingReview() {
         {/* 基本データ */}
         <section id="basic" className="mb-10 scroll-mt-20">
           <h2 className="text-xl font-bold text-slate-800 mb-4">
-            基本データ表（2026年11月14日確認）
+            基本データ表（2026年12月24日確認）
           </h2>
           <div className="bg-slate-50 rounded-xl border border-slate-200 overflow-hidden">
             <table className="w-full text-sm">
@@ -239,8 +232,25 @@ export default function AxisConsultingReview() {
             </table>
           </div>
           <p className="text-xs text-slate-400 mt-2">
-            ※非公開求人比率約78%と支援実績は公式トップの記載です（2026年11月14日確認）。公開求人の総数は公式に記載がありません。設立（2002年）・上場（2023年3月28日 東証グロース）は日本取引所グループの上場資料によります。対応エリアの東京中心も二次情報です。社名・サービス名（アクシスコンサルティング／AXIS Agent）は併記しています。
+            ※非公開求人比率約78%と支援実績は公式トップの記載です（2026年12月24日確認）。公開求人の総数は公式に記載がありません。設立（2002年）・上場（2023年3月28日 東証グロース）は日本取引所グループの上場資料によります。社名・サービス名（アクシスコンサルティング／AXIS Agent）は併記しています。
           </p>
+        </section>
+
+        <PlacementStats company="axis">
+          <p>令和2年度からの6年間、就職者は年466〜661人で推移し、6か月以内の離職は毎年11人以下です。離職の割合は0.6〜1.7％で、割合を算出できる3社の中で最も低い値です。</p>
+          <p>企業が払う手数料の実績率は50.3％と高めです。年収の高いコンサルタント職の採用支援が中心であることを反映した水準と考えられます。求職者の負担はありません。</p>
+        </PlacementStats>
+
+        {/* 入社先の内訳 */}
+        <section id="results" className="mb-10 scroll-mt-20">
+          <h2 className="text-xl font-bold text-slate-800 mb-4">入社先の内訳（2026年6月期 第3四半期決算短信）</h2>
+          <div className="overflow-x-auto rounded-xl border border-slate-200 mb-4"><table className="w-full text-sm"><thead><tr className="bg-slate-100"><th className="px-3 py-2 text-left font-medium text-slate-700 border-b border-slate-200">入社先</th><th className="px-3 py-2 text-left font-medium text-slate-700 border-b border-slate-200">前年同期</th><th className="px-3 py-2 text-left font-medium text-slate-700 border-b border-slate-200">2026年6月期</th><th className="px-3 py-2 text-left font-medium text-slate-700 border-b border-slate-200">増減</th></tr></thead><tbody>
+            <tr><th className="px-3 py-2 text-left font-medium text-slate-700 border-b border-slate-200">コンサルティング会社</th><td className="px-3 py-2 text-slate-600 border-b border-slate-200 align-top">303人</td><td className="px-3 py-2 text-slate-600 border-b border-slate-200 align-top">345人（69.6％）</td><td className="px-3 py-2 text-slate-600 border-b border-slate-200 align-top">＋42人</td></tr>
+            <tr><th className="px-3 py-2 text-left font-medium text-slate-700 border-b border-slate-200">事業会社</th><td className="px-3 py-2 text-slate-600 border-b border-slate-200 align-top">120人</td><td className="px-3 py-2 text-slate-600 border-b border-slate-200 align-top">151人（30.4％）</td><td className="px-3 py-2 text-slate-600 border-b border-slate-200 align-top">＋31人</td></tr>
+            <tr><th className="px-3 py-2 text-left font-medium text-slate-700 border-b border-slate-200">合計</th><td className="px-3 py-2 text-slate-600 border-b border-slate-200 align-top">423人</td><td className="px-3 py-2 text-slate-600 border-b border-slate-200 align-top">496人</td><td className="px-3 py-2 text-slate-600 border-b border-slate-200 align-top">＋73人（17.3％）</td></tr>
+          </tbody></table></div>
+          <p className="text-sm text-slate-600 leading-relaxed mb-4">運営会社は上場企業のため、入社決定の人数を決算資料で公開しています。2025年7月〜2026年3月の9か月間に496人の入社が決まり、約7割がコンサルティング会社、約3割が事業会社でした。割合は当サイトで計算した値です。</p>
+          <p className="text-sm text-slate-600 leading-relaxed mb-4">同じ資料では、マネージャー以上の採用支援案件を安定して確保していると説明されています。未経験からの応募では、管理職層より紹介できる求人が絞られる可能性があるため、面談で応募できる職位を確認してください。</p>
         </section>
 
         {/* コンサル特化＝純開発には不向き */}
@@ -272,7 +282,7 @@ export default function AxisConsultingReview() {
             <div className="bg-petrol-soft rounded-lg p-5">
               <h3 className="font-bold text-blue-800 mb-2">1. コンサル業界特化の選考対策</h3>
               <p className="text-sm text-petrol-deep">
-                ケース面接・フェルミ推定・志望動機の整理など、コンサルファーム特有の選考に踏み込んだ対策を受けられるのが最大の価値です。一般的な総合エージェントでは得にくい、ファームごとの傾向に基づく支援が期待できます。
+                ケース面接・フェルミ推定・志望動機の整理など、コンサルファーム特有の選考に踏み込んだ対策を受けられるのが最大の価値です。一般的な総合エージェントでは得にくい、ファームごとの傾向に基づく支援が期待できます。公式FAQには、コンサルティング会社の面接を想定した模擬面接を行うと書かれています。
               </p>
             </div>
             <div className="bg-petrol-soft rounded-lg p-5">
@@ -282,49 +292,29 @@ export default function AxisConsultingReview() {
               </p>
             </div>
             <div className="bg-petrol-soft rounded-lg p-5">
-              <h3 className="font-bold text-blue-800 mb-2">3. キャリアチェンジへの手厚いサポート</h3>
+              <h3 className="font-bold text-blue-800 mb-2">3. 平均3年以上の支援期間と面接のフィードバック</h3>
               <p className="text-sm text-petrol-deep">
-                コンサル未経験からの挑戦でも伴走してもらえるサポート体制が、口コミでも評価されています。エンジニアからのキャリアチェンジという不安の大きい転職と相性が良いといえます。運営は2023年東証グロース上場のアクシスコンサルティング株式会社です。
+                公式は平均の転職支援期間を3年以上と案内しており、すぐに転職しない段階から相談できます。模擬面接や、面接後に合否の理由と次回の留意点を伝える支援も公式FAQに記載があります。
               </p>
             </div>
           </div>
         </section>
 
-        {/* 良い評判 */}
-        <section id="good" className="mb-10 scroll-mt-20">
-          <h2 className="text-xl font-bold text-slate-800 mb-4">良い評判の傾向（出典明記）</h2>
-          <p className="text-sm text-slate-600 mb-4">
-            以下は口コミプラットフォーム上の声を傾向としてまとめたものです（原文転載・スコア転載ではありません）。
-          </p>
-          <div className="space-y-4">
-            {goodReviews.map((r, i) => (
-              <div key={i} className="border border-green-200 rounded-lg p-5">
-                <h3 className="font-bold text-green-700 mb-2 text-sm">◎ {r.title}</h3>
-                <p className="text-sm text-slate-600 leading-relaxed">{r.body}</p>
-              </div>
-            ))}
-          </div>
+        {/* 評判の根拠 */}
+        <section id="voices" className="mb-10 scroll-mt-20">
+          <h2 className="text-xl font-bold text-slate-800 mb-4">評判の根拠と公式の転職事例</h2>
+          <p className="text-sm text-slate-600 leading-relaxed mb-4">以前は社員向けの口コミサイトをもとに評判の傾向を掲載していましたが、転職支援の利用者の評価ではなく件数も示せないため削除しました。現時点で、件数と点数を確認できた利用者の口コミサイトはありません。</p>
+          <p className="text-sm text-slate-600 leading-relaxed mb-4">利用者の声として確認できるのは、公式サイトの「転職（キャリア）事例・体験談」です。一覧の1〜3ページ目に載っている54本のうち、エンジニア・プログラマー・SEのタグがついた事例は27本で、半数を占めます。二次請け・三次請けのSEからITコンサルタントへ移った事例や、1年の離職期間を挟んだ事例も含まれます。</p>
+          <p className="text-sm text-slate-600 leading-relaxed mb-4">いずれも運営会社が選んで掲載した成功事例であり、古い年代の事例も含まれます。利用者全体の評価を表すものではありません。</p>
         </section>
 
-        {/* 悪い評判と対処法 */}
-        <section id="bad" className="mb-10 scroll-mt-20">
-          <h2 className="text-xl font-bold text-slate-800 mb-4">悪い評判の傾向と対処法</h2>
-          <p className="text-sm text-slate-600 mb-4">
-            公平性のため、ネガティブな傾向の声と、それぞれへの現実的な対処法もまとめます。
-          </p>
+        {/* 注意点 */}
+        <section id="caution" className="mb-10 scroll-mt-20">
+          <h2 className="text-xl font-bold text-slate-800 mb-4">注意点</h2>
           <div className="space-y-4">
-            {badReviews.map((r, i) => (
-              <div key={i} className="border border-slate-200 rounded-lg p-5">
-                <h3 className="font-bold text-red-600 mb-2 text-sm">△ {r.title}</h3>
-                <p className="text-sm text-slate-600 leading-relaxed mb-3">{r.body}</p>
-                <div className="bg-amber-50 border border-amber-200 rounded p-3">
-                  <p className="text-xs text-amber-800 leading-relaxed">
-                    <span className="font-bold">対処法：</span>
-                    {r.cope}
-                  </p>
-                </div>
-              </div>
-            ))}
+            <div className="border border-slate-200 rounded-lg p-5"><h3 className="font-bold text-slate-800 mb-2 text-sm">純粋な開発職の求人は多くありません</h3><p className="text-sm text-slate-600 leading-relaxed">入社先の約7割はコンサルティング会社で、事業会社の求人もDX推進やIT戦略などの企画職が中心です。開発を続けたい場合は、IT特化のエージェントを併用してください。</p></div>
+            <div className="border border-slate-200 rounded-lg p-5"><h3 className="font-bold text-slate-800 mb-2 text-sm">公開求人だけでは比較しにくいサービスです</h3><p className="text-sm text-slate-600 leading-relaxed">求人の約78％が非公開で、公開求人も基本的に社名を伏せて掲載されています（公式FAQ）。登録前に求人の質を見比べることは難しいため、面談で紹介できる企業名と職位を確認してください。</p></div>
+            <div className="border border-slate-200 rounded-lg p-5"><h3 className="font-bold text-slate-800 mb-2 text-sm">転職の案内以外の連絡が届くことがあります</h3><p className="text-sm text-slate-600 leading-relaxed">公式FAQでは、企業からの依頼にもとづくヘッドハンティングも行っていると説明しています。登録していない人に連絡が届く場合があるのはこのためです。</p></div>
           </div>
         </section>
 
@@ -474,14 +464,12 @@ export default function AxisConsultingReview() {
 
         {/* 評判・口コミの参照元 */}
         <section id="sources" className="mb-10 scroll-mt-20">
-          <h2 className="text-xl font-bold text-slate-800 mb-4">評判・口コミの参照元</h2>
-          <p className="text-sm text-slate-600 mb-4 leading-relaxed">
-            本記事の「良い評判／悪い評判の傾向」は、以下のクチコミサイトで公開されているアクシスコンサルティング（AXIS Agent）の情報を参照し、傾向として要約したものです（原文・スコアの転載ではありません）。各リンクは2026年7月17日時点で実在を確認しています。
-          </p>
-          <ul className="space-y-2 text-sm text-slate-600">
-            <li>
-              <a href="https://www.openwork.jp/company.php?m_id=a0C30000003CJ1M" target="_blank" rel="nofollow noopener" className="text-petrol-deep underline hover:text-petrol">OpenWork（アクシスコンサルティングの社員クチコミページ）</a>
-            </li>
+          <h2 className="text-xl font-bold text-slate-800 mb-4">出典（2026年12月24日確認）</h2>
+          <ul className="space-y-2 text-sm text-slate-600 list-disc pl-5">
+            <li><a href="https://www.axc.ne.jp/" target="_blank" rel="nofollow noopener" className="text-petrol-deep underline hover:text-petrol">AXIS Agent 公式サイト（実績・非公開求人の比率）</a></li>
+            <li><a href="https://www.axc.ne.jp/faq/" target="_blank" rel="nofollow noopener" className="text-petrol-deep underline hover:text-petrol">AXIS Agent よくあるご質問</a></li>
+            <li><a href="https://www.axc.ne.jp/column/career-change-case/" target="_blank" rel="nofollow noopener" className="text-petrol-deep underline hover:text-petrol">AXIS Agent 転職（キャリア）事例・体験談</a></li>
+            <li><a href="https://www2.jpx.co.jp/disc/93440/140120260513531630.pdf" target="_blank" rel="nofollow noopener" className="text-petrol-deep underline hover:text-petrol">アクシスコンサルティング株式会社 2026年6月期 第3四半期決算短信（PDF）</a></li>
           </ul>
         </section>
 

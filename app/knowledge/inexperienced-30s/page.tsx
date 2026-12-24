@@ -210,7 +210,7 @@ export default function Inexperienced30sPage() {
             </div>
           </div>
           <p className="text-slate-600 leading-relaxed text-sm mt-4">
-            未経験向けの求人に強いエージェントの比較は<Link href="/compare/inexperienced/" className="text-petrol hover:underline">未経験向けエージェント比較</Link>を参照してください。
+            未経験向けの求人に強いエージェントの比較は<Link href="/compare/inexperienced/" className="text-petrol hover:underline">未経験向けエージェント比較</Link>を参照してください。未経験者の支援にも対応する専門エージェントの就職者数と早期離職は、<Link href="/review/unison-career/" className="text-petrol hover:underline">ユニゾンキャリアの評判</Link>で整理しています。
           </p>
         </section>
 

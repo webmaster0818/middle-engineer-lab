@@ -504,6 +504,7 @@ export default function SesIdentifyKnowledgePage() {
           <ul className="list-disc pl-6 text-slate-600 leading-7">
             <li>SESの仕組み・年収傾向・会社選びのチェックポイント：<Link href="/employment/ses/" className="text-blue-600 hover:underline">SESエンジニアの実態</Link></li>
             <li>SESから自社開発・社内SEへの転職：<Link href="/industry/ses-exit/" className="text-blue-600 hover:underline">SESから脱出する方法</Link></li>
+            <li>SES出身者の転職事例と定着率を公開している転職エージェント：<Link href="/review/cloudlink/" className="text-blue-600 hover:underline">AIdea Career（旧クラウドリンク）の評判</Link></li>
             <li>求人票の明示事項11項目：<Link href="/knowledge/job-posting/" className="text-blue-600 hover:underline">求人票の見方</Link></li>
             <li>準委任と請負の違い・偽装請負の基本：<Link href="/employment/gyomu-itaku/" className="text-blue-600 hover:underline">業務委託エンジニアとは</Link></li>
             <li>派遣で働く場合の正社員への道：<Link href="/employment/dispatch/" className="text-blue-600 hover:underline">派遣エンジニアから正社員になる道</Link></li>

@@ -203,6 +203,8 @@ export default function SesExitPage() {
             <Link href="/review/levtech/" className="text-petrol hover:underline">レバテックキャリアの評判</Link>
             ・
             <Link href="/review/mynavi-it/" className="text-petrol hover:underline">マイナビIT AGENTの評判</Link>
+            ・
+            <Link href="/review/cloudlink/" className="text-petrol hover:underline">AIdea Career（旧クラウドリンク）の評判</Link>
             も参考になります。
           </p>
         </section>

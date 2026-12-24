@@ -4,10 +4,11 @@ import Breadcrumb from "@/components/Breadcrumb";
 import ArticleJsonLd from "@/components/ArticleJsonLd";
 import DataNote from "@/components/DataNote";
 import AffCta from "@/components/AffCta";
+import PlacementStats from "@/components/PlacementStats";
 
-const TITLE = "リクルートダイレクトスカウトの評判・口コミ｜30代40代の本音";
+const TITLE = "リクルートダイレクトスカウトの評判・口コミ｜アプリの口コミ42件を集計";
 const DESCRIPTION =
-  "リクルートダイレクトスカウトはレジュメを登録して待つハイクラススカウト型です。30代40代エンジニア目線で評判・口コミ、高年収求人、スカウトが来ない原因、リクルートエージェントとの違いを出典を明記して解説します。";
+  "リクルートダイレクトスカウトの評判を、App Store の口コミ42件の集計（平均1.9・スカウトの多さと操作性への不満が中心）と、IT求人107,898件の年収別内訳、会員規約で整理します。30代・40代エンジニア向けです。";
 const URL = "/review/recruit-direct-scout/";
 
 export const metadata: Metadata = {
@@ -18,132 +19,107 @@ export const metadata: Metadata = {
 
 const toc = [
   { id: "summary", label: "要点（どんな人向けか）" },
-  { id: "type", label: "リクルートエージェントとの違い（最重要）" },
-  { id: "basic", label: "基本データ表（2026年6月時点）" },
-  { id: "strength", label: "特徴・強み" },
-  { id: "good", label: "良い評判の傾向" },
-  { id: "bad", label: "悪い評判の傾向と対処法" },
-  { id: "middle", label: "30代・40代エンジニアの活用戦略" },
+  { id: "reviews", label: "アプリの口コミ42件の集計" },
+  { id: "jobs", label: "年収別の求人数（IT・全職種）" },
+  { id: "basic", label: "基本データ表（2026年12月24日確認）" },
+  { id: "rules", label: "登録前に確認したい規約" },
+  { id: "type", label: "リクルートエージェントとの違い" },
+  { id: "placement", label: "就職者数と早期離職（厚生労働省）" },
+  { id: "middle", label: "30代・40代エンジニアの使い方" },
   { id: "fit", label: "向いている人／向いていない人" },
-  { id: "flow", label: "登録からスカウト・内定までの流れ" },
+  { id: "flow", label: "登録から面談までの流れ" },
   { id: "compare", label: "他サービスとの使い分け" },
-  { id: "sources", label: "評判・口コミの参照元" },
+  { id: "sources", label: "出典" },
   { id: "faq", label: "よくある質問" },
 ];
 
 const basicData: [string, string][] = [
-  ["運営会社", "リクルート系（正式な運営会社名は要確認）"],
-  ["サービス種別", "ハイクラススカウト型（レジュメを登録してスカウトを待つ）"],
-  ["スカウト主体", "ヘッドハンター・企業からのスカウト"],
-  ["公開求人数", "約59.3万件（二次情報・2026年2月時点）"],
-  ["年収800万円以上求人", "約34.7万件（二次情報・2026年2月時点）"],
-  ["新規登録", "毎月約2万人が新規登録（二次情報）"],
-  ["対象年収帯", "年収600〜2,000万円のミドル〜ハイクラス・全業種"],
-  ["転職後平均年収", "約950万円（二次情報）"],
-  ["IT特化", "IT特化ではありません（IT求人も扱う総合ハイクラス）"],
-  ["料金", "求職者無料"],
+  ["運営会社", "株式会社インディードリクルートパートナーズ（2025年4月1日に株式会社リクルートより分割して創業・従業員5,283人／2026年4月1日現在）"],
+  ["許可番号", "有料職業紹介 13-ユ-317880"],
+  ["サービス種別", "レジュメを登録し、企業または転職エージェントからスカウトを受け取る転職スカウトサービス"],
+  ["求人数（検索画面）", "年収600万円以上 399,069件／800万円以上 247,589件／1,000万円以上 121,945件（全職種・2026年12月24日）"],
+  ["ITの求人数", "107,898件（職種「IT」・2026年12月24日）"],
+  ["スカウトに返信した後", "企業の担当者またはエージェントとの面談を必ず受けられる（公式Q&A）"],
+  ["匿名性", "返信するまで氏名・生年月日・住所などは表示されない（公式Q&A）"],
+  ["アプリの評価", "App Store 4.41（評価1,264件・2026年12月24日）。文章つきの口コミ42件に限ると平均1.9"],
+  ["利用できない人", "日本以外に居住している人（長期の海外出張を含む・会員規約）"],
 ];
 
-const goodReviews = [
-  {
-    title: "高年収・非公開の求人に出会える",
-    body: "みん評やエンジニア向けブログ等では、年収800万円以上のレンジの求人やヘッドハンター経由の非公開求人に出会えたという傾向の声が見られます。現職の年収では届かなかった層のポジションを提示されたという感想があります。",
-  },
-  {
-    title: "登録して待つだけで市場価値が分かる",
-    body: "OpenWork等の口コミの傾向として、レジュメを登録しておくだけでスカウトが届き、自分の経歴がどの年収帯・どんな企業から評価されるかを把握できたという声が見られます。在職中で忙しくても受け身で進められる点が評価されています。",
-  },
-  {
-    title: "求人量が多く選択肢が広い",
-    body: "公開求人約59.3万件・年収800万円以上約34.7万件（いずれも二次情報・2026年2月）という規模感もあり、全業種にわたって選択肢が広いという傾向の声が確認できます。エンジニア以外の周辺職種への可能性も見えます。",
-  },
+const reviewTally: [string, string, string][] = [
+  ["操作・画面・検索のしにくさ", "16件", "文字サイズを変えられない、辞退済みの求人が一覧に残る、「気になる」を後から見返せない"],
+  ["スカウトや通知の量が多い", "14件", "必要なメッセージが埋もれる、メール・SMS・LINEが続く"],
+  ["希望と合わないスカウト", "8件", "希望と違う職種が届く、フルリモートを勤務地に指定できない"],
+  ["企業からの直接スカウトが少ない", "7件", "届くのはほとんどが転職エージェントからで、企業の直接スカウトは少ない"],
+  ["不具合（更新・認証・動作）", "5件", "更新を繰り返し求められる、認証メールが届かない"],
 ];
 
-const badReviews = [
-  {
-    title: "経歴次第でスカウトが来ない",
-    body: "ハイクラス向けのため、現時点の年収や経歴によってはスカウトがほとんど届かなかったという傾向の声がみん評等で見られます。待ち型ゆえに自分から動けず手応えがないと感じることがあります。",
-    cope: "レジュメを具体的に書き込み（実績・数値・マネジメント範囲を明記）、希望条件を広めに設定します。スカウトが来にくい場合は、担当が能動的に求人提案するエージェント型（リクルートエージェント等）を併用して受け身一辺倒を避けます。",
-  },
-  {
-    title: "ヘッドハンターの質にばらつきがある",
-    body: "個人のヘッドハンターが介在する仕組みのため、提案の質や連絡の丁寧さに差があったという傾向の声が見られます。担当によって体験が変わりやすい傾向があります。",
-    cope: "複数のヘッドハンターからのスカウトを比較し、実績や提案内容で見極めます。合わないと感じたら無理に進めず、別のスカウトや他サービスを使います。",
-  },
-  {
-    title: "現職に転職活動が知られないか不安",
-    body: "レジュメを公開する性質上、現職の関係者に見られないか不安だという傾向の声があります。",
-    cope: "多くのスカウトサービスには特定企業へのレジュメ公開をブロックする設定があるため、現職や関連会社をブロック対象に登録しておくとよいでしょう。最新の設定方法は公式サイトで確認します。",
-  },
+const jobsBySalary: [string, string, string][] = [
+  ["年収600万円以上", "81,263件（75.3％）", "399,069件"],
+  ["年収800万円以上", "55,804件（51.7％）", "247,589件"],
+  ["年収1,000万円以上", "32,125件（29.8％）", "121,945件"],
 ];
 
 const fitYes = [
-  "年収600万円以上で、さらに上を狙いたい30代・40代",
-  "在職中で、受け身でも転職活動を進めたい",
-  "自分の市場価値・想定年収を客観的に確認したい",
-  "IT以外も含めて幅広い選択肢を見たい",
-  "マネジメント・専門性で評価される経歴がある",
+  "年収800万円以上のIT求人を広く見たい30代・40代",
+  "転職時期は未定で、どのような声がかかるかを先に知りたい",
+  "届いたスカウトを自分で選別する時間を取れる",
+  "IT以外の業種・職種も含めて検討したい",
 ];
 
 const fitNo = [
-  "現年収が低めで、ハイクラス求人の対象に届きにくい傾向がある",
-  "IT特化のサポートや技術に詳しい担当を最優先したい",
-  "担当者に手取り足取り伴走してほしいです（待ち型が苦手）",
-  "未経験・第二新卒からのIT転職を考えている",
+  "企業の採用担当からの直接スカウトだけを受けたい",
+  "メッセージの量を抑えて転職活動を進めたい",
+  "技術に詳しい担当者と二人三脚で進めたい（IT特化のエージェント型が向く）",
+  "海外に居住している、または長期の海外出張中である",
 ];
 
 const flow = [
   {
     step: "STEP1",
-    title: "無料登録・レジュメ作成",
-    body: "公式サイトから登録し、職務経歴（レジュメ）を入力します。実績・数値・マネジメント範囲を具体的に書くほどスカウトの質が上がります。在職中・情報収集目的の登録も可能です。",
+    title: "会員登録・レジュメ作成",
+    body: "リクルートIDで登録し、経験・能力・希望条件を選んでレジュメを作ります。企業やエージェントが検索するのはこのレジュメのため、使用技術・担当工程・チームの人数を具体的に入れます。",
   },
   {
     step: "STEP2",
-    title: "公開設定・ブロック設定",
-    body: "レジュメの公開範囲を設定します。現職や関連会社に知られたくない場合は、ブロック設定で特定企業への公開を防ぎます。",
+    title: "ブロック設定",
+    body: "現職や関連会社をブロック対象に指定します。反映には一定の時間がかかり、社名変更や組織再編があった会社には匿名の情報が公開される場合があると規約に書かれています。",
   },
   {
     step: "STEP3",
-    title: "スカウト受信",
-    body: "ヘッドハンターや企業からスカウトが届きます。年収800万円以上の求人も多く（約34.7万件・二次情報・2026年2月）、現職の年収帯を超えるポジションの打診が来ることがあります。",
+    title: "スカウトの受信と選別",
+    body: "届いたスカウトの送り主が企業かエージェントかを確認し、求人票の年収幅・勤務地・リモート可否を見て返信するものを決めます。",
   },
   {
     step: "STEP4",
-    title: "面談・選考",
-    body: "興味のあるスカウトに返信し、ヘッドハンターや企業と面談・選考に進みます。担当ヘッドハンターが選考対策や条件交渉をサポートする場合があります（質にばらつきあり）。",
-  },
-  {
-    step: "STEP5",
-    title: "内定・条件確認・入社",
-    body: "内定後は条件を確認して入社します。複数スカウトを比較し、年収・役割・働き方を総合的に判断するとよいでしょう。",
+    title: "返信・面談",
+    body: "返信すると氏名などの個人情報が相手に公開され、チャットでやり取りが始まります。公式は、返信後は企業担当者またはエージェントとの面談を必ず受けられると案内しています。",
   },
 ];
 
 const faqs = [
   {
-    q: "リクルートダイレクトスカウトとリクルートエージェントは何が違いますか？",
-    a: "仕組みが根本的に異なります。リクルートエージェントは担当キャリアアドバイザーが付き、ご自身に合う求人を能動的に提案・伴走する『エージェント型』です。一方リクルートダイレクトスカウトは、レジュメを登録してヘッドハンターや企業からのスカウトを『待つ』ハイクラススカウト型です。前者は伴走重視、後者は受け身で高年収を狙う用途に向きます。同じリクルート系でも別サービスとして使い分けてください。",
+    q: "リクルートダイレクトスカウトの評判は悪いのですか？",
+    a: "App Store の評価は4.41（1,264件）ですが、文章つきの口コミ42件（2024年5月〜2026年12月）に限ると平均1.9で、27件が星1でした。不満は操作性、スカウトの多さ、希望と合わない求人に集まっています。星だけの評価と文章つきの口コミで差が大きいため、両方を見て判断してください。",
   },
   {
-    q: "IT・エンジニアの転職に使えますか？",
-    a: "使えますが、IT特化サービスではなく全業種を扱う総合ハイクラス型です。そのため、技術に精通した担当の細かいサポートや技術面接対策を重視する場合は、IT特化のレバテックキャリアやリクルートエージェントのIT部門を併用するのが現実的です。リクルートダイレクトスカウトは高年収求人の母数と市場価値の確認に強みがあります。",
+    q: "スカウトが多すぎる場合、止められますか？",
+    a: "会員規約には「本サービスの利用中は、スカウトの受信を停止することはできません」と書かれています。量を減らすには、希望職種・勤務地・年収の条件を絞る、合わない企業やエージェントをブロックするといった方法になります。",
   },
   {
-    q: "スカウトが来ません。原因は？",
-    a: "ハイクラス向けのため、現年収や経歴が対象帯に届いていない、レジュメの記載が薄い、希望条件が狭すぎる、などが考えられます。実績を数値で具体化し、希望を広めに設定してください。待ち型で手応えがない場合は、能動的に提案するエージェント型の併用が有効です。",
+    q: "リクルートエージェントとは何が違いますか？",
+    a: "リクルートダイレクトスカウトは、レジュメを登録して企業やほかの転職エージェントからのスカウトを受け取るサービスです。リクルートエージェントは、担当のキャリアアドバイザーが求人を紹介し、書類や面接の準備を支援します。運営会社はどちらも株式会社インディードリクルートパートナーズです。",
   },
   {
-    q: "求人数や年収帯のデータは正確ですか？",
-    a: "本記事の公開求人約59.3万件・年収800万円以上約34.7万件・毎月約2万人新規登録などはいずれも二次情報（2026年2月時点）で、変動が大きい数値です。最新かつ正確な数値は公式サイトでご確認ください。当サイトでは確認できた範囲で出典・時点を明記しています。",
+    q: "ITエンジニア向けの求人はどのくらいありますか？",
+    a: "2026年12月24日に検索画面で確認した職種「IT」の求人は107,898件です。このうち年収800万円以上で絞ると55,804件、1,000万円以上では32,125件でした。求人票の年収幅のうち上限が条件を満たすだけの求人も含まれる可能性があるため、下限の金額も確認してください。",
   },
   {
-    q: "現職にバレませんか？",
-    a: "レジュメを公開する性質上の不安はありますが、特定企業への公開をブロックする設定を使うことで、現職や関連会社に見られるリスクを下げられます。設定の最新の手順は公式サイトでご確認ください。",
+    q: "現職の会社に知られませんか？",
+    a: "スカウトに返信するまで、氏名・生年月日・住所は表示されません。ただし年齢・都道府県・職務経験は表示されるため、内容から推測される可能性は残ります。ブロック機能も、設定直後や社名変更があった会社には公開される場合があると規約に書かれています。",
   },
   {
-    q: "登録は無料ですか？",
-    a: "求職者は無料です。費用は採用企業側が負担する仕組みです（確認できた範囲）。",
+    q: "登録したまま放置するとどうなりますか？",
+    a: "会員規約では、1年以上ログインしない状態が続くと、アカウントやメッセージが削除される場合があるとされています。",
   },
 ];
 
@@ -184,35 +160,34 @@ export default function RecruitDirectScoutReview() {
 
       <article className="max-w-4xl mx-auto px-4 py-10">
         <h1 className="text-2xl md:text-3xl font-bold text-slate-800 mb-4">
-          リクルートダイレクトスカウトの評判・口コミ【30代・40代向け】
+          リクルートダイレクトスカウトの評判・口コミ【アプリの口コミ42件を集計】
         </h1>
         <p className="text-slate-500 text-sm mb-6">
-          最終更新: 2026年6月 ｜ ハイクラススカウト型サービスの実力を口コミの傾向と公開データで検証
+          最終更新: 2026年12月24日 ｜ App Store の口コミ・求人検索の件数・会員規約で検証
         </p>
         <p className="text-slate-600 text-sm leading-relaxed mb-4">
-          リクルートダイレクトスカウトは、レジュメを登録してヘッドハンターや企業からのスカウトを待つ、ハイクラス向けのスカウト型サービスです。本記事では「評判・口コミ」を口コミプラットフォームの傾向と公開データに基づき、30代・40代エンジニアの視点で整理します。なお<span className="font-bold">同じリクルート系でも、担当が求人を提案するエージェント型の「リクルートエージェント」とは仕組みが別物</span>です（後述）。架空の体験談やスコアの転載は行わず、出典のある情報のみを扱います。
+          リクルートダイレクトスカウトは、レジュメを登録して企業や転職エージェントからのスカウトを受け取るサービスです。本記事では、App Store に投稿された文章つきの口コミ42件の内容を分類し、年収別の求人数と会員規約もあわせて、30代・40代のエンジニアが登録前に知っておきたい点を整理します。
         </p>
         <DataNote
-          surveyedAt="2026年6月"
+          surveyedAt="2026年12月24日"
           sources={[
-            "リクルートダイレクトスカウト公式サイト",
-            "みん評／OpenWork等の口コミ",
-            "エンジニア向けブログ",
-            "複数転職メディア集計値（2026年2月時点の二次情報を含む）",
+            "リクルートダイレクトスカウト公式サイト・会員規約",
+            "App Store の口コミ（2024年5月2日〜2026年12月17日の42件）",
+            "厚生労働省 人材サービス総合サイト",
           ]}
         />
 
         {/* 要点 */}
         <section id="summary" className="mb-10 scroll-mt-20">
           <div className="bg-petrol-soft border border-[var(--line)] rounded-xl p-6">
-            <h2 className="text-lg font-bold text-blue-900 mb-3">このような方におすすめ</h2>
+            <h2 className="text-lg font-bold text-blue-900 mb-3">評判の要点</h2>
             <p className="text-sm text-blue-900 mb-3">
-              <span className="font-bold">総合評価：年収600万円超のミドルが、受け身で高年収を狙う・市場価値を測るのに向きます</span>。要約すると「在職中でも登録して待つだけで、高年収のスカウトと自分の市場価値を確認したいハイクラス層」向けのサービスです。
+              <span className="font-bold">求人の量と年収帯は強みですが、届くスカウトを自分で選別する手間がかかるサービスです</span>。どのような声がかかるかを確かめたい方に向いています。
             </p>
             <ul className="text-sm text-blue-900 space-y-1">
-              <li>・公開求人約59.3万件・年収800万円以上約34.7万件（二次情報・2026年2月）と母数が大きい点が特徴です。</li>
-              <li>・IT特化ではない総合ハイクラス型です。IT特化の細かいサポートは別サービスでの補完をおすすめします。</li>
-              <li>・エージェント型のリクルートエージェントとは仕組みが別物です（待ち型 vs 伴走型）。</li>
+              <li>・ITの求人は107,898件で、年収800万円以上に絞っても55,804件あります（2026年12月24日・公式の検索画面）。</li>
+              <li>・App Store の文章つきの口コミ42件は平均1.9です。操作性（16件）とスカウトの多さ（14件）への不満が目立ちます。</li>
+              <li>・企業ではなくエージェントからのスカウトが中心という指摘が7件ありました。</li>
             </ul>
           </div>
         </section>
@@ -231,10 +206,55 @@ export default function RecruitDirectScoutReview() {
           </ol>
         </nav>
 
+        {/* 口コミの集計 */}
+        <section id="reviews" className="mb-10 scroll-mt-20">
+          <h2 className="text-xl font-bold text-slate-800 mb-4">App Store の口コミ42件の集計</h2>
+          <p className="text-sm text-slate-600 leading-relaxed mb-4">2026年12月24日時点で、App Store の評価は4.41（1,264件）です。一方、文章つきで公開されている口コミは42件（2024年5月2日〜2026年12月17日）あり、星の内訳は星5が4件、星4が3件、星3が5件、星2が3件、星1が27件で、平均は1.9でした。</p>
+          <p className="text-sm text-slate-600 leading-relaxed mb-4">当サイトで口コミの内容を読み、挙がっている点を分類した結果は次のとおりです（1件が複数の分類に入る場合があります）。</p>
+          <div className="overflow-x-auto rounded-xl border border-slate-200 mb-4">
+            <table className="w-full text-sm">
+              <thead><tr className="bg-slate-100">{["内容", "件数", "主な指摘"].map((h) => (<th key={h} className="px-3 py-2 text-left font-medium text-slate-700 border-b border-slate-200 whitespace-nowrap">{h}</th>))}</tr></thead>
+              <tbody>
+                {reviewTally.map(([a, b, c]) => (
+                  <tr key={a}>
+                    <th className="px-3 py-2 text-left font-medium text-slate-700 border-b border-slate-200 align-top">{a}</th>
+                    <td className="px-3 py-2 text-slate-600 border-b border-slate-200 align-top whitespace-nowrap">{b}</td>
+                    <td className="px-3 py-2 text-slate-600 border-b border-slate-200 align-top">{c}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="text-sm text-slate-600 leading-relaxed mb-4">良い評価（星4〜5の7件）では、やり取りのしやすさ、辞退や応募を1回の操作で済ませられる点、レジュメを詳しく書くと声がかかる点が挙げられていました。同じ画面でも、使いやすいという声と使いにくいという声の両方があります。</p>
+          <p className="text-sm text-slate-600 leading-relaxed mb-4">不満の多くは求人の質そのものより「量と選別の手間」に関するものです。会員規約でもスカウトの受信は停止できないとされているため、登録時に希望条件を絞り、通知の設定を先に見直すと負担を抑えやすくなります。</p>
+          <p className="text-xs text-slate-500 leading-relaxed">口コミの原文は転載していません。文章つきの口コミは不満を持った利用者が投稿しやすい傾向があり、利用者全体の評価を表すものではありません。</p>
+        </section>
+
+        {/* 年収別の求人数 */}
+        <section id="jobs" className="mb-10 scroll-mt-20">
+          <h2 className="text-xl font-bold text-slate-800 mb-4">年収別の求人数（2026年12月24日に検索画面で確認）</h2>
+          <div className="overflow-x-auto rounded-xl border border-slate-200 mb-4">
+            <table className="w-full text-sm">
+              <thead><tr className="bg-slate-100">{["年収の条件", "職種「IT」", "全職種"].map((h) => (<th key={h} className="px-3 py-2 text-left font-medium text-slate-700 border-b border-slate-200">{h}</th>))}</tr></thead>
+              <tbody>
+                {jobsBySalary.map(([a, b, c]) => (
+                  <tr key={a}>
+                    <th className="px-3 py-2 text-left font-medium text-slate-700 border-b border-slate-200">{a}</th>
+                    <td className="px-3 py-2 text-slate-600 border-b border-slate-200">{b}</td>
+                    <td className="px-3 py-2 text-slate-600 border-b border-slate-200">{c}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="text-sm text-slate-600 leading-relaxed mb-4">括弧内は、職種「IT」の求人107,898件に対する割合を当サイトで計算した値です。IT求人の約半数が年収800万円以上の条件に該当し、全職種の年収1,000万円以上の求人121,945件のうち26.3％をITが占めています。</p>
+          <p className="text-sm text-slate-600 leading-relaxed mb-4">求人票の年収は「600万円〜1,000万円」のように幅で示されるため、上限だけが条件を満たす求人も件数に含まれる可能性があります。応募前に下限の金額を確認してください。</p>
+        </section>
+
         {/* 違い（最重要） */}
         <section id="type" className="mb-10 scroll-mt-20">
           <h2 className="text-xl font-bold text-slate-800 mb-4">
-            リクルートエージェントとの違い（最重要）
+            リクルートエージェントとの違い
           </h2>
           <div className="bg-amber-50 border border-amber-200 rounded-lg p-5 mb-4">
             <p className="text-sm text-amber-900 leading-relaxed">
@@ -252,9 +272,10 @@ export default function RecruitDirectScoutReview() {
               </thead>
               <tbody>
                 {([
-                  ["型", "スカウト型（待つ）", "エージェント型（提案・伴走）"],
-                  ["主体", "ヘッドハンター・企業がスカウト", "担当アドバイザーが求人提案"],
-                  ["年収帯", "ミドル〜ハイクラス中心", "幅広い層に対応"],
+                  ["型", "スカウト型（待つ）", "エージェント型（求人を提案）"],
+                  ["運営会社", "インディードリクルートパートナーズ", "インディードリクルートパートナーズ"],
+                  ["主体", "企業・転職エージェントがスカウト", "担当アドバイザーが求人提案"],
+                  ["年収帯", "年収600万円以上の求人が399,069件（公式の検索件数）", "幅広い層に対応"],
                   ["進め方", "受け身でも進められる", "担当者と能動的に進める"],
                   ["向く人", "高年収狙い・市場価値確認", "伴走・幅広い求人紹介を希望"],
                 ] as [string, string, string][]).map(([a, b, c], i) => (
@@ -283,7 +304,7 @@ export default function RecruitDirectScoutReview() {
         {/* 基本データ */}
         <section id="basic" className="mb-10 scroll-mt-20">
           <h2 className="text-xl font-bold text-slate-800 mb-4">
-            基本データ表（2026年6月時点）
+            基本データ表（2026年12月24日確認）
           </h2>
           <div className="bg-slate-50 rounded-xl border border-slate-200 overflow-hidden">
             <table className="w-full text-sm">
@@ -302,80 +323,26 @@ export default function RecruitDirectScoutReview() {
             </table>
           </div>
           <p className="text-xs text-slate-400 mt-2">
-            ※求人数・登録者数・転職後平均年収などは二次情報（2026年2月時点を含む）で、変動が大きい数値です。運営会社の正式名称を含め、最新の正確な情報は公式サイトでご確認ください。当サイトは確認できた範囲で出典・時点を併記しています。
+            ※求人数は公式の検索画面で表示された件数で、日々変わります。運営会社の情報は同社の会社概要、利用条件は会員規約によります。以前掲載していた求人総数・毎月の登録者数・転職後の平均年収は、公式で確認できない二次情報のため削除しました。
           </p>
         </section>
 
         <AffCta slug="recruit-direct-scout" heading="リクルートダイレクトスカウトの公式サイト" />
 
-        {/* 強み */}
-        <section id="strength" className="mb-10 scroll-mt-20">
-          <h2 className="text-xl font-bold text-slate-800 mb-4">リクルートダイレクトスカウトの特徴・強み</h2>
+        {/* 規約 */}
+        <section id="rules" className="mb-10 scroll-mt-20">
+          <h2 className="text-xl font-bold text-slate-800 mb-4">登録前に確認したい会員規約の内容</h2>
           <div className="space-y-4">
-            <div className="bg-petrol-soft rounded-lg p-5">
-              <h3 className="font-bold text-blue-800 mb-2">1. 高年収・非公開求人の母数</h3>
-              <p className="text-sm text-petrol-deep">
-                公開求人約59.3万件、うち年収800万円以上が約34.7万件（いずれも二次情報・2026年2月）とされ、ハイクラス求人の母数が大きいのが特徴です。ヘッドハンター経由の非公開求人にも出会える可能性があります。
-              </p>
-            </div>
-            <div className="bg-petrol-soft rounded-lg p-5">
-              <h3 className="font-bold text-blue-800 mb-2">2. 登録して待つだけの受け身運用</h3>
-              <p className="text-sm text-petrol-deep">
-                レジュメを登録しておけばスカウトが届く待ち型のため、在職中で忙しいミドル層でも負担なく進められます。毎月約2万人が新規登録するとされ（二次情報）、利用者の裾野は広いといえます。
-              </p>
-            </div>
-            <div className="bg-petrol-soft rounded-lg p-5">
-              <h3 className="font-bold text-blue-800 mb-2">3. 市場価値・想定年収の可視化</h3>
-              <p className="text-sm text-petrol-deep">
-                どの年収帯・どんな企業から声がかかるかで、自分の市場価値を客観的に把握できます。転職後平均年収は約950万円とされ（二次情報）、現職より上のレンジを狙う交渉材料の確認に使えます。
-              </p>
-            </div>
-            <div className="bg-petrol-soft rounded-lg p-5">
-              <h3 className="font-bold text-blue-800 mb-2">4. 全業種対応で選択肢が広い</h3>
-              <p className="text-sm text-petrol-deep">
-                IT特化ではなく全業種を扱うため、エンジニア職に限らずPM・テックリード・事業会社のDX人材など、周辺の高年収ポジションまで視野に入れられます。キャリアの選択肢を広く確認したい人に向きます。
-              </p>
-            </div>
+            <div className="border border-slate-200 rounded-lg p-5"><h3 className="font-bold text-slate-800 mb-2 text-sm">スカウトの受信は停止できません</h3><p className="text-sm text-slate-600 leading-relaxed">会員規約の第1条に、利用中はスカウトの受信を停止できないと書かれています。受け取りをやめたい場合は、アカウントを削除することになります。</p></div>
+            <div className="border border-slate-200 rounded-lg p-5"><h3 className="font-bold text-slate-800 mb-2 text-sm">ブロックした会社にも情報が公開される場合があります</h3><p className="text-sm text-slate-600 leading-relaxed">第6条では、社名変更や組織再編があった会社、設定した直後の会社には、匿名の会員情報が公開されることがあるとされています。個人事業主など法人番号のない相手は指定できません。</p></div>
+            <div className="border border-slate-200 rounded-lg p-5"><h3 className="font-bold text-slate-800 mb-2 text-sm">面談や推薦は保証されていません</h3><p className="text-sm text-slate-600 leading-relaxed">第8条に、スカウトの受信や転職エージェントからの推薦を保証するものではないと書かれています。声がかからない時期があることを前提に、ほかの方法と並行して進めるのが安全です。</p></div>
+            <div className="border border-slate-200 rounded-lg p-5"><h3 className="font-bold text-slate-800 mb-2 text-sm">提供した情報の削除は相手先に依頼します</h3><p className="text-sm text-slate-600 leading-relaxed">返信して企業やエージェントに渡った情報の削除は、運営会社ではなく相手先に直接依頼する必要があります（第6条）。</p></div>
           </div>
         </section>
 
-        {/* 良い評判 */}
-        <section id="good" className="mb-10 scroll-mt-20">
-          <h2 className="text-xl font-bold text-slate-800 mb-4">良い評判の傾向（出典明記）</h2>
-          <p className="text-sm text-slate-600 mb-4">
-            以下は口コミプラットフォーム上の声を傾向としてまとめたものです（原文転載・スコア転載ではありません）。
-          </p>
-          <div className="space-y-4">
-            {goodReviews.map((r, i) => (
-              <div key={i} className="border border-green-200 rounded-lg p-5">
-                <h3 className="font-bold text-green-700 mb-2 text-sm">◎ {r.title}</h3>
-                <p className="text-sm text-slate-600 leading-relaxed">{r.body}</p>
-              </div>
-            ))}
-          </div>
-        </section>
-
-        {/* 悪い評判と対処法 */}
-        <section id="bad" className="mb-10 scroll-mt-20">
-          <h2 className="text-xl font-bold text-slate-800 mb-4">悪い評判の傾向と対処法</h2>
-          <p className="text-sm text-slate-600 mb-4">
-            公平性のため、ネガティブな傾向の声と、それぞれへの現実的な対処法もまとめます。
-          </p>
-          <div className="space-y-4">
-            {badReviews.map((r, i) => (
-              <div key={i} className="border border-slate-200 rounded-lg p-5">
-                <h3 className="font-bold text-red-600 mb-2 text-sm">△ {r.title}</h3>
-                <p className="text-sm text-slate-600 leading-relaxed mb-3">{r.body}</p>
-                <div className="bg-amber-50 border border-amber-200 rounded p-3">
-                  <p className="text-xs text-amber-800 leading-relaxed">
-                    <span className="font-bold">対処法：</span>
-                    {r.cope}
-                  </p>
-                </div>
-              </div>
-            ))}
-          </div>
-        </section>
+        <PlacementStats company="irp">
+          <p>運営会社は2025年4月に設立されたため、登録値は令和7年度の1年分です。就職者87,754人には、リクルートエージェントなど同社が行う職業紹介の全体が含まれ、リクルートダイレクトスカウトだけの人数は公表されていません。</p>
+        </PlacementStats>
 
         {/* 30代40代視点 */}
         <section id="middle" className="mb-10 scroll-mt-20">
@@ -384,28 +351,23 @@ export default function RecruitDirectScoutReview() {
           </h2>
           <div className="space-y-4 text-sm text-slate-600 leading-relaxed">
             <p>
-              当サイトはミドルエンジニアの転職を扱う立場から、年代別に使い方を整理します。リクルートダイレクトスカウトは「待ち型」で「ハイクラス」が前提のため、ある程度の経験・年収がある30代・40代ほど効果を発揮します。
-            </p>
-            <p>
               <span className="font-bold text-slate-700">30代の場合：</span>
-              年収600万円前後を超えてきた層なら、上方のスカウトを受けながら市場価値を測るのに向きます。すぐ転職しなくても、想定年収の相場観を得る目的で登録しておく価値があります。技術面の細かいサポートが欲しいときは、IT特化サービスを併用することをおすすめします。
+              開発経験を軸に年収を上げたい時期です。IT求人の約75％が年収600万円以上の条件に該当するため、現在の年収より上の求人を探す場として使えます。レジュメには使用技術だけでなく、担当工程と成果を書くと、送り主が求人との適合を判断しやすくなります。
             </p>
             <p>
               <span className="font-bold text-slate-700">40代の場合：</span>
-              マネジメントや専門性で評価されやすい年代であり、年収700万円超の40代やマネージャーの上方転職と相性が良いサービスです。「40代は書類で不利」という不安に対し、待ち型で声がかかる経験は心理的にも有効です。ただしIT特化ではない点を踏まえ、技術面接対策などは
+              年齢はスカウトの送り主に表示されます。マネジメントの人数や予算規模、特定業界の知見を先頭に書くと、年齢だけで判断されにくくなります。年収の水準は
+              <Link href="/knowledge/salary-40s/" className="text-petrol hover:underline">40代エンジニアの年収相場</Link>
+              で確認できます。
+            </p>
+            <p>
+              技術面接の対策や条件交渉を任せたい場合は、
               <Link href="/review/recruit-it/" className="text-petrol hover:underline">リクルートエージェント（IT）</Link>
               や
               <Link href="/review/levtech/" className="text-petrol hover:underline">レバテックキャリア</Link>
-              で補完するのが堅実です。年収相場は
-              <Link href="/knowledge/salary-40s/" className="text-petrol hover:underline">40代エンジニアの年収相場</Link>
-              もあわせてご確認ください。
-            </p>
-            <p>
-              いずれの年代でも、待ち型に依存しすぎず、能動的に動けるエージェント型と組み合わせるのが堅実です。
+              などのエージェント型と併用してください。スカウトの見分け方は
               <Link href="/knowledge/scout/" className="text-petrol hover:underline">スカウト型サービスの使い方</Link>
-              や
-              <Link href="/compare/highclass/" className="text-petrol hover:underline">ハイクラス向けエージェント比較</Link>
-              も参考にしてください。
+              で解説しています。
             </p>
           </div>
         </section>
@@ -443,7 +405,7 @@ export default function RecruitDirectScoutReview() {
 
         {/* 流れ */}
         <section id="flow" className="mb-10 scroll-mt-20">
-          <h2 className="text-xl font-bold text-slate-800 mb-4">登録からスカウト・内定までの流れ</h2>
+          <h2 className="text-xl font-bold text-slate-800 mb-4">登録から面談までの流れ</h2>
           <div className="space-y-3">
             {flow.map((f, i) => (
               <div key={i} className="flex gap-4 border border-slate-200 rounded-lg p-4">
@@ -481,34 +443,12 @@ export default function RecruitDirectScoutReview() {
 
         {/* 評判・口コミの参照元 */}
         <section id="sources" className="mb-10 scroll-mt-20">
-          <h2 className="text-xl font-bold text-slate-800 mb-4">評判・口コミの参照元</h2>
-          <p className="text-sm text-slate-600 mb-4 leading-relaxed">
-            本記事の「良い評判・悪い評判の傾向」は、以下の口コミ・評判メディアの公開情報を参照し、傾向として要約したものです（原文・スコアの転載は行っていません）。最終確認日：2026年7月17日。
-          </p>
-          <ul className="space-y-2 text-sm">
-            <li className="border border-slate-200 rounded-lg px-4 py-3">
-              <a
-                href="https://jobs.qiita.com/directscout-recruit/"
-                rel="nofollow noopener"
-                target="_blank"
-                className="text-petrol hover:underline font-medium"
-              >
-                リクルートダイレクトスカウトの評判・口コミ（Qiita Job Change）
-              </a>
-            </li>
-            <li className="border border-slate-200 rounded-lg px-4 py-3">
-              <a
-                href="https://minhyo.jp/"
-                rel="nofollow noopener"
-                target="_blank"
-                className="text-petrol hover:underline font-medium"
-              >
-                みん評（口コミサイト・トップ）
-              </a>
-              <span className="text-xs text-slate-400 block mt-1">
-                ※本サービス専用の口コミページは確認できなかったため、口コミサイトのトップを掲載しています。
-              </span>
-            </li>
+          <h2 className="text-xl font-bold text-slate-800 mb-4">出典（2026年12月24日確認）</h2>
+          <ul className="space-y-2 text-sm text-slate-600 list-disc pl-5">
+            <li><a href="https://directscout.recruit.co.jp/" rel="nofollow noopener" target="_blank" className="text-petrol hover:underline">リクルートダイレクトスカウト公式サイト（Q&amp;A・求人検索の件数）</a></li>
+            <li><a href="https://cdn.p.recruit.co.jp/terms/rds-t-1003/index.html" rel="nofollow noopener" target="_blank" className="text-petrol hover:underline">リクルートダイレクトスカウト会員規約</a></li>
+            <li><a href="https://www.indeedrecruit-partners.co.jp/about/profile/" rel="nofollow noopener" target="_blank" className="text-petrol hover:underline">株式会社インディードリクルートパートナーズ 会社概要</a></li>
+            <li><a href="https://apps.apple.com/jp/app/id6479983775" rel="nofollow noopener" target="_blank" className="text-petrol hover:underline">App Store「リクルートダイレクトスカウト」の評価と口コミ</a></li>
           </ul>
         </section>
 
@@ -532,7 +472,7 @@ export default function RecruitDirectScoutReview() {
         <section className="bg-gradient-to-r from-blue-600 to-blue-800 text-white rounded-xl p-8 mb-10 text-center">
           <h2 className="text-xl font-bold mb-3">リクルートダイレクトスカウトで市場価値を確認する</h2>
           <p className="text-blue-100 text-sm mb-4">
-            レジュメを登録して、ご自身にどんな高年収スカウトが届くか確かめてみませんか？
+            レジュメを登録して、ご自身にどのようなスカウトが届くか確かめてみませんか？
           </p>
           <a href="https://directscout.recruit.co.jp/" target="_blank" rel="nofollow noopener" className="inline-block bg-white text-petrol-deep font-bold py-3 px-8 rounded-lg hover:bg-petrol-soft transition-colors">
             無料で登録する

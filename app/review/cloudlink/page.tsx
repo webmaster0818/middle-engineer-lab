@@ -4,10 +4,11 @@ import Breadcrumb from "@/components/Breadcrumb";
 import ArticleJsonLd from "@/components/ArticleJsonLd";
 import DataNote from "@/components/DataNote";
 import AffCta from "@/components/AffCta";
+import PlacementStats from "@/components/PlacementStats";
 
-const TITLE = "クラウドリンク(現AIdea Career)の評判｜30代40代エンジニアの本音";
+const TITLE = "クラウドリンク（現AIdea Career）の評判・口コミ｜就職375人の実績";
 const DESCRIPTION =
-  "クラウドリンク（2026年4月1日にAIdea Career株式会社へ社名変更）の評判・口コミを30代40代エンジニア目線で検証します。公式の公表値（平均年収 前職比 約126%など）、求人審査の仕組み、連絡がしつこい等の評判を出典を明記して解説します。";
+  "クラウドリンク（2026年4月にAIdea Careerへ社名変更）の評判を、厚生労働省に届け出た就職者数375人・早期離職3.2％、公式の利用者の声8件の年代と職種、口コミ満足度93％の算出方法から検証します。";
 const URL = "/review/cloudlink/";
 
 export const metadata: Metadata = {
@@ -19,10 +20,11 @@ export const metadata: Metadata = {
 const toc = [
   { id: "summary", label: "要点（どんな人向けか）" },
   { id: "rename", label: "社名変更について（クラウドリンク→AIdea Career）" },
-  { id: "basic", label: "基本データ表（2026年11月17日確認）" },
+  { id: "basic", label: "基本データ表（2026年12月24日確認）" },
   { id: "strength", label: "特徴・強み（審査を通過した求人のみ紹介）" },
-  { id: "good", label: "良い評判の傾向" },
-  { id: "bad", label: "悪い評判の傾向と対処法" },
+  { id: "placement", label: "就職者数と早期離職（厚生労働省）" },
+  { id: "voices", label: "利用者の声8件の内訳と口コミ満足度" },
+  { id: "caution", label: "注意点と対処法" },
   { id: "sesexit", label: "SES・客先常駐からの脱出という観点" },
   { id: "middle", label: "30代・40代エンジニアの活用戦略" },
   { id: "fit", label: "向いている人／向いていない人" },
@@ -34,41 +36,38 @@ const toc = [
 const basicData: [string, string][] = [
   ["運営会社", "AIdea Career株式会社（旧：株式会社Cloud Link。2017年8月に大阪で設立し、2026年4月1日に社名変更）"],
   ["所在地", "東京本社：東京都港区六本木6-10-1 六本木ヒルズ森タワー37F（大阪・名古屋・福岡に支社）"],
-  ["許可番号", "有料職業紹介事業 27-ユ-302290"],
+  ["許可番号", "有料職業紹介事業 27-ユ-302290（許可年月日 2018年1月1日）"],
+  ["就職者数", "令和7年度375人・令和6年度355人（厚生労働省への届出）"],
   ["サービス名", "AIdea Career（アイデアキャリア）※旧称「クラウドリンク」"],
   ["サービス種別", "AI・IT/機電エンジニア専門の転職エージェント"],
   ["最大の特徴", "年収・休日数・労働環境等の審査を通過した求人のみを紹介（公式の案内）。以前紹介されていた「自社内開発求人100%」の表記は、2026年11月17日時点の公式サイトでは確認できませんでした"],
   ["総求人数", "総数は公式で明示されていません（サービスページの記載は「10,000社以上の企業ネットワーク」）"],
-  ["公式の実績値", "平均年収 前職比 約126%（2019年9月〜2026年8月に同社経由で転職し、年収が上がった方の増加額から算出）／入社後定着率 約96%／内定まで平均約20日（いずれも同社公表値）"],
+  ["公式の実績値", "平均年収 前職比 約126%（2019年9月〜2026年8月に同社経由で転職し、年収が上がった方の増加額から算出）／入社後定着率 約96%（2025年4月〜2026年3月に転職し、6か月以上就業している人の割合）／内定まで平均約20日（いずれも同社公表値）"],
   ["対象", "AI・IT/機電系のエンジニア（対象年齢・年収帯の条件は公式で確認できず）"],
   ["料金", "求職者は無料（企業からの成功報酬で運営していると公式FAQに記載）"],
 ];
 
-const goodReviews = [
-  {
-    title: "自社開発の求人でSESから脱却できた",
-    body: "IT・Web系の口コミメディアでは、自社内開発の求人を紹介してもらい、客先常駐（SES）から社内SE・自社開発へ働き方を変えられたという傾向の声が見られます。「SES脱出」という目的に合っていたという感想が確認できます。",
-  },
-  {
-    title: "面接手配が迅速で在職中でも進めやすい",
-    body: "面接の日程調整や手配が早く、在職中でもテンポよく選考を進められたという傾向の声がエンジニア向け口コミで見られます。",
-  },
-  {
-    title: "IT専門コンサルが親身",
-    body: "IT専門のコンサルタントが技術的な経歴の見せ方まで親身に相談に乗ってくれたという傾向の声が見られます。自社開発への転換という目的を共有しやすい点が評価されています。",
-  },
+const voices: [string, string, string][] = [
+  ["56歳・男性", "開発・事業統括", "開発責任者"],
+  ["36歳・男性", "ネットワーク保守", "Webエンジニア"],
+  ["54歳・男性", "ネットワーク保守", "Webエンジニア"],
+  ["53歳・男性", "設備保全", "Webエンジニア"],
+  ["32歳・女性", "ソフトアプリ開発", "Webエンジニア"],
+  ["27歳・女性", "アプリ開発", "Webエンジニア"],
+  ["56歳・男性", "ネットワーク設計", "Webエンジニア"],
+  ["35歳・男性", "インフラエンジニア", "Webエンジニア"],
 ];
 
 const badReviews = [
   {
-    title: "連絡がしつこいと感じる場合がある",
-    body: "連絡の頻度が多く、しつこいと感じたという傾向の声が一部のエンジニア向け口コミで見られます。熱心さの裏返しでもありますが、ペースが合わないと負担に感じることがあります。",
-    cope: "初回の面談時に、希望する連絡手段・頻度・時間帯を具体的に伝えておくと調整してもらえます。返信が難しい時期はその旨を共有しておくと行き違いを防げます。",
+    title: "求人の総数が公表されていない",
+    body: "公式は、審査を通過した求人のみを案内する方針を示しており、総求人数は公表していません。令和7年度の就職者は375人で、年間8万人を超えるリクルートエージェントなどの大手とは規模が異なります。",
+    cope: "大手のエージェントと併用し、紹介された求人の条件を比べてください。高年収のIT求人を広く見たい場合は、レバテックキャリアとの併用が有効です。",
   },
   {
-    title: "求人の網羅性は大手に劣るという声がある",
-    body: "求人の総数・網羅性は大手総合エージェントに劣るという傾向の声が見られます。公式も「求人数で勝負しない」として審査を通過した求人のみを掲載する方針を示しており、総求人数は公式で明示されていません。",
-    cope: "「自社開発への転換」という目的に絞って使い、求人の幅は大手と併用して補うのが現実的です。年収を一段上げたい場合は、高年収IT求人を扱う正社員転職のレバテックキャリア（/review/levtech/）との併用が有効です。",
+    title: "SES・派遣の事業も行ってきた会社である",
+    body: "同社は2022年にSES事業へ参入し、同年10月に別会社へ分けています。現在も労働者派遣を行っており、派遣労働者12人・マージン率31.90%（2025年8月〜2026年7月）を公開しています。",
+    cope: "SESからの脱却が目的の場合は、正社員の職業紹介であること、入社後に客先常駐がないことを求人ごとに書面で確認してください。",
   },
   {
     title: "年収アップ実績は自社公表値である点に注意",
@@ -89,7 +88,7 @@ const fitNo = [
   "とにかく求人の網羅性・数を最優先したい（→大手併用）",
   "年収を大きく上げることが最優先（→レバテックキャリア併用）",
   "フリーランス・業務委託で働きたい（→フリーランス系）",
-  "連絡頻度が多いのが苦手で調整も避けたい",
+  "求人の総数を見てから登録先を決めたい",
 ];
 
 const flow = [
@@ -111,7 +110,7 @@ const flow = [
   {
     step: "STEP4",
     title: "面接対策・選考",
-    body: "面接対策を受けて選考に臨みます。面接手配が迅速なため、在職中でもテンポよく進めやすくなります。",
+    body: "面接対策を受けて選考に臨みます。公式の案内では、模擬面接や想定質問の共有を受けられます。",
   },
   {
     step: "STEP5",
@@ -135,11 +134,15 @@ const faqs = [
   },
   {
     q: "連絡がしつこいという評判は本当ですか？",
-    a: "連絡頻度が多くしつこいと感じたという傾向の声が一部にあります。熱心さの裏返しでもありますが、ペースが合わない場合は初回面談で希望の連絡手段・頻度・時間帯を伝えておくと調整してもらえます。",
+    a: "件数を確認できる利用者の口コミが見つからなかったため、当サイトでは事実かどうかを判断できません。公式は、登録後3営業日以内にアドバイザーから連絡すると案内しています。利用者の声には、電話だけでなくLINEで進められたというものがあるため、初回に希望の連絡手段と時間帯を伝えてください。",
+  },
+  {
+    q: "40代・50代でも利用できますか？",
+    a: "対象年齢の条件は公式に記載がありません。公式サイトの利用者の声8件のうち4件は53〜56歳の方で、50代の転職事例が半数を占めます。40代の事例は掲載されていないため、面談で同年代の実績を確認してください。",
   },
   {
     q: "年収はどのくらい上がりますか？",
-    a: "公式サイトでは「平均年収 前職比 約126%」と公表されています（2019年9月〜2026年8月に同社経由で転職し、年収が上がった方の増加額をもとに算出）。年収が上がらなかった方を含む数値ではなく、第三者の統計でもないため参考値として捉えてください。年収を大きく上げたい場合は高年収IT求人を扱うレバテックキャリア（/review/levtech/）の併用が有効です。",
+    a: "公式サイトでは「平均年収 前職比 約126%」と公表されています（2019年9月〜2026年8月に同社経由で転職し、年収が上がった方の増加額をもとに算出）。年収が上がらなかった方を含む数値ではなく、第三者の統計でもないため参考値として捉えてください。年収を大きく上げたい場合は高年収IT求人を扱うレバテックキャリアの併用が有効です。",
   },
   {
     q: "求人数は多いですか？",
@@ -191,17 +194,16 @@ export default function CloudLinkReview() {
           クラウドリンク（現AIdea Career）の評判・口コミ【30代・40代エンジニア向け】
         </h1>
         <p className="text-slate-500 text-sm mb-6">
-          最終更新: 2026年11月17日 ｜ 公式の公表値と口コミの傾向から、SES脱出・自社開発転職での使い方を検証
+          最終更新: 2026年12月24日 ｜ 厚生労働省への届出データと公式の公表値で検証
         </p>
         <p className="text-slate-600 text-sm leading-relaxed mb-4">
-          クラウドリンクは、AI・IT/機電エンジニア専門の転職エージェントです。運営会社の株式会社Cloud Linkは<span className="font-bold">2026年4月1日に「AIdea Career株式会社」へ社名変更</span>しました。本記事では評判・口コミを実際の口コミプラットフォームの傾向と公開データに基づいて、30代・40代エンジニアの視点で整理します。架空の体験談は掲載せず、出典のある情報のみを扱います。
+          クラウドリンクは、AI・IT/機電エンジニア専門の転職エージェントです。運営会社の株式会社Cloud Linkは<span className="font-bold">2026年4月1日に「AIdea Career株式会社」へ社名変更</span>しました。本記事では、国に届け出た就職者数と離職者数、公式サイトに掲載された利用者の声の内訳から、30代・40代エンジニアの視点で評判を整理します。
         </p>
         <DataNote
-          surveyedAt="2026年11月17日"
+          surveyedAt="2026年12月24日"
           sources={[
             "AIdea Career公式サイト（aidea-career.co.jp／jobs.aidea-career.co.jp）の公表値",
-            "IT・Web系口コミプラットフォーム",
-            "複数転職メディア集計値",
+            "厚生労働省 人材サービス総合サイト",
           ]}
         />
 
@@ -214,8 +216,9 @@ export default function CloudLinkReview() {
             </p>
             <ul className="text-sm text-blue-900 space-y-1">
               <li>・年収・休日数・労働環境等の審査を通過した求人のみを掲載する方針です（公式）。</li>
-              <li>・公式の公表値は平均年収 前職比 約126%、入社後定着率 約96%です（自社集計＝参考値）。</li>
-              <li>・一方で求人の網羅性は大手に劣ります。年収最大化なら高年収IT求人のレバテックキャリア併用が有効です。</li>
+              <li>・令和7年度の就職者は375人、6か月以内の離職は12人（3.2％）です（厚生労働省への届出）。</li>
+              <li>・公式の利用者の声8件のうち4件は50代の方で、転職先はWebエンジニアが7件です。</li>
+              <li>・総求人数は公表されていません。年収最大化なら高年収IT求人のレバテックキャリア併用が有効です。</li>
             </ul>
           </div>
         </section>
@@ -251,7 +254,7 @@ export default function CloudLinkReview() {
 
         {/* 基本データ */}
         <section id="basic" className="mb-10 scroll-mt-20">
-          <h2 className="text-xl font-bold text-slate-800 mb-4">基本データ表（2026年11月17日確認）</h2>
+          <h2 className="text-xl font-bold text-slate-800 mb-4">基本データ表（2026年12月24日確認）</h2>
           <div className="bg-slate-50 rounded-xl border border-slate-200 overflow-hidden">
             <table className="w-full text-sm">
               <tbody>
@@ -267,7 +270,7 @@ export default function CloudLinkReview() {
             </table>
           </div>
           <p className="text-xs text-slate-400 mt-2">
-            ※出典（確認日 2026年11月17日）：会社名・所在地・沿革は<a href="https://aidea-career.co.jp/about-us/" target="_blank" rel="noopener" className="underline">公式 About Us</a>、社名変更は<a href="https://aidea-career.co.jp/269/" target="_blank" rel="noopener" className="underline">公式ニュース</a>、実績値・料金・企業ネットワーク数は<a href="https://aidea-career.co.jp/service/" target="_blank" rel="noopener" className="underline">公式 Service</a>、許可番号は<a href="https://jobs.aidea-career.co.jp/occupations" target="_blank" rel="noopener" className="underline">取扱規定の範囲等の明示</a>。実績値はいずれも同社の自社集計です。
+            ※出典（確認日 2026年12月24日。社名変更・求人の表記は11月17日）：会社名・所在地・沿革は<a href="https://aidea-career.co.jp/about-us/" target="_blank" rel="noopener" className="underline">公式 About Us</a>、社名変更は<a href="https://aidea-career.co.jp/269/" target="_blank" rel="noopener" className="underline">公式ニュース</a>、実績値・料金・企業ネットワーク数は<a href="https://aidea-career.co.jp/service/" target="_blank" rel="noopener" className="underline">公式 Service</a>、許可番号は<a href="https://jobs.aidea-career.co.jp/occupations" target="_blank" rel="noopener" className="underline">取扱規定の範囲等の明示</a>。実績値はいずれも同社の自社集計です。
           </p>
         </section>
 
@@ -284,15 +287,15 @@ export default function CloudLinkReview() {
               </p>
             </div>
             <div className="bg-petrol-soft rounded-lg p-5">
-              <h3 className="font-bold text-blue-800 mb-2">2. 面接手配が迅速</h3>
+              <h3 className="font-bold text-blue-800 mb-2">2. 内定まで平均約20日</h3>
               <p className="text-sm text-petrol-deep">
-                面接の日程調整・手配が早く、在職中でもテンポよく選考を進めやすいという傾向の声があります。働きながらSES脱出を目指す層に向いています。
+                公式は、登録から内定までの平均日数を約20日と公表しています（2019年9月〜2025年11月の実績から試算）。面談はオンラインまたは電話で30〜60分のため、在職中でも進められます。
               </p>
             </div>
             <div className="bg-petrol-soft rounded-lg p-5">
-              <h3 className="font-bold text-blue-800 mb-2">3. IT専門コンサルが親身</h3>
+              <h3 className="font-bold text-blue-800 mb-2">3. 国の届出でも確認できる定着率</h3>
               <p className="text-sm text-petrol-deep">
-                IT専門のコンサルタントが、技術的な経歴の見せ方や自社開発への転換という目的を共有しながら親身に相談に乗ってくれる点が評価されています。
+                公式の入社後定着率は約96%です。厚生労働省への届出では、令和7年度に無期雇用で就職した375人のうち6か月以内の離職は12人で、残った人の割合は96.8％となり、公式の値とほぼ一致します。
               </p>
             </div>
             <div className="bg-petrol-soft rounded-lg p-5">
@@ -304,27 +307,37 @@ export default function CloudLinkReview() {
           </div>
         </section>
 
-        {/* 良い評判 */}
-        <section id="good" className="mb-10 scroll-mt-20">
-          <h2 className="text-xl font-bold text-slate-800 mb-4">良い評判の傾向（出典明記）</h2>
-          <p className="text-sm text-slate-600 mb-4">
-            以下は口コミプラットフォーム上の声を傾向としてまとめたものです（原文転載・スコア転載ではありません）。
-          </p>
-          <div className="space-y-4">
-            {goodReviews.map((r, i) => (
-              <div key={i} className="border border-green-200 rounded-lg p-5">
-                <h3 className="font-bold text-green-700 mb-2 text-sm">◎ {r.title}</h3>
-                <p className="text-sm text-slate-600 leading-relaxed">{r.body}</p>
-              </div>
-            ))}
+        <PlacementStats company="aidea">
+          <p>就職者数は令和2年度の52人から令和7年度の375人へ、5年で約7倍に増えています。6か月以内の離職の割合は2.8〜5.6％の範囲で推移し、直近は3.2％です。</p>
+        </PlacementStats>
+
+        {/* 利用者の声 */}
+        <section id="voices" className="mb-10 scroll-mt-20">
+          <h2 className="text-xl font-bold text-slate-800 mb-4">利用者の声8件の内訳と「口コミ満足度93%」の見方</h2>
+          <p className="text-sm text-slate-600 leading-relaxed mb-4">公式サイトの「お客様の声」には8件が掲載されています（2026年12月24日確認）。年齢と職種の内訳は次のとおりです。</p>
+          <div className="overflow-x-auto rounded-xl border border-slate-200 mb-4">
+            <table className="w-full text-sm">
+              <thead><tr className="bg-slate-100">{["年齢・性別", "転職前", "転職後"].map((h) => (<th key={h} className="px-3 py-2 text-left font-medium text-slate-700 border-b border-slate-200">{h}</th>))}</tr></thead>
+              <tbody>
+                {voices.map(([a, b, c], i) => (
+                  <tr key={i}>
+                    <th className="px-3 py-2 text-left font-medium text-slate-700 border-b border-slate-200">{a}</th>
+                    <td className="px-3 py-2 text-slate-600 border-b border-slate-200">{b}</td>
+                    <td className="px-3 py-2 text-slate-600 border-b border-slate-200">{c}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
           </div>
+          <p className="text-sm text-slate-600 leading-relaxed mb-4">50代が4件、30代が3件、20代が1件で、40代の事例はありません。転職先は7件がWebエンジニアです。ネットワーク保守やインフラの担当者が開発職へ移った事例が中心で、運営会社が選んだ成功事例である点に注意してください。</p>
+          <p className="text-sm text-slate-600 leading-relaxed mb-4">公式が掲げる「口コミ満足度 約93%」は、2017年8月〜2026年8月に寄せられたGoogle口コミのうち、星4以上の割合です。平均点ではなく、件数も公式サイトには書かれていません。</p>
         </section>
 
         {/* 悪い評判 */}
-        <section id="bad" className="mb-10 scroll-mt-20">
-          <h2 className="text-xl font-bold text-slate-800 mb-4">悪い評判の傾向と対処法</h2>
+        <section id="caution" className="mb-10 scroll-mt-20">
+          <h2 className="text-xl font-bold text-slate-800 mb-4">注意点と対処法</h2>
           <p className="text-sm text-slate-600 mb-4">
-            公平性のため、ネガティブな傾向の声と、それぞれへの現実的な対処法もまとめます。
+            公式の公表資料から分かる注意点と、登録時の対処法をまとめます。
           </p>
           <div className="space-y-4">
             {badReviews.map((r, i) => (
@@ -375,7 +388,7 @@ export default function CloudLinkReview() {
             </p>
             <p>
               <span className="font-bold text-slate-700">40代の場合：</span>
-              客先常駐の負担（移動・環境変化）が体力的にこたえる年代でもあり、社内SE化による労働環境の安定は大きな価値になります。マネジメントや特定領域の専門性を強みに、自社開発の中核ポジションを狙う戦略が現実的です。求人の網羅性は大手に劣るという声があるため、大手との併用を前提にすると失敗しにくくなります。
+              客先常駐の負担（移動・環境変化）が体力的にこたえる年代でもあり、社内SE化による労働環境の安定は大きな価値になります。マネジメントや特定領域の専門性を強みに、自社開発の中核ポジションを狙う戦略が現実的です。総求人数が公表されていないため、大手との併用を前提にすると比較しやすくなります。
             </p>
             <p>
               年収を大きく上げることが最優先なら、高年収レンジに強い
@@ -440,7 +453,7 @@ export default function CloudLinkReview() {
         <section id="compare" className="mb-10 scroll-mt-20">
           <h2 className="text-xl font-bold text-slate-800 mb-4">他社との比較・使い分け</h2>
           <p className="text-sm text-slate-600 leading-relaxed mb-4">
-            クラウドリンク（現AIdea Career）は審査を通過した求人に絞って紹介する方針が特徴ですが、求人の網羅性は大手に劣るという声があります。目的特化で使い、求人の幅や年収レンジは大手との併用で補うのが基本です。
+            クラウドリンク（現AIdea Career）は審査を通過した求人に絞って紹介する方針が特徴で、総求人数は公表していません。目的特化で使い、求人の幅や年収レンジは大手との併用で補うのが基本です。
           </p>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
             <Link href="/review/levtech/" className="block border border-slate-200 rounded-lg px-4 py-3 text-sm font-medium text-slate-700 hover:bg-slate-50 hover:border-petrol transition-colors">
@@ -476,17 +489,12 @@ export default function CloudLinkReview() {
 
         {/* 評判・口コミの参照元 */}
         <section id="sources" className="mb-10 scroll-mt-20">
-          <h2 className="text-xl font-bold text-slate-800 mb-4">評判・口コミの参照元</h2>
-          <p className="text-sm text-slate-600 mb-4 leading-relaxed">
-            本記事の「良い評判／悪い評判の傾向」は、以下のIT・Web系の口コミ・評判メディアで公開されているクラウドリンク（現AIdea Career）の情報を参照し、傾向として要約したものです（原文・スコアの転載ではありません）。各リンクは2026年11月17日時点で実在を確認しています。
-          </p>
-          <ul className="space-y-2 text-sm text-slate-600">
-            <li>
-              <a href="https://studio-tale.co.jp/career-stories/guide/crowd-link-review-and-features/" target="_blank" rel="nofollow noopener" className="text-petrol hover:underline">studio-tale（クラウドリンクの評判・特徴の解説ページ）</a>
-            </li>
-            <li>
-              <a href="https://tenshoku.asiro.co.jp/engineer/166229/" target="_blank" rel="nofollow noopener" className="text-petrol hover:underline">キャリアアップステージ（クラウドリンク／現AIdea Careerの評判・口コミページ）</a>
-            </li>
+          <h2 className="text-xl font-bold text-slate-800 mb-4">出典（2026年12月24日確認）</h2>
+          <ul className="space-y-2 text-sm text-slate-600 list-disc pl-5">
+            <li><a href="https://aidea-career.co.jp/service/" target="_blank" rel="nofollow noopener" className="text-petrol hover:underline">AIdea Career公式 提供サービス（公表値と算出方法）</a></li>
+            <li><a href="https://aidea-career.co.jp/voice/" target="_blank" rel="nofollow noopener" className="text-petrol hover:underline">AIdea Career公式 お客様の声</a></li>
+            <li><a href="https://aidea-career.co.jp/about-us/" target="_blank" rel="nofollow noopener" className="text-petrol hover:underline">AIdea Career公式 会社概要・沿革</a></li>
+            <li><a href="https://aidea-career.co.jp/marginrate/" target="_blank" rel="nofollow noopener" className="text-petrol hover:underline">AIdea Career公式 マージン率等に係る情報提供について</a></li>
           </ul>
         </section>
 
