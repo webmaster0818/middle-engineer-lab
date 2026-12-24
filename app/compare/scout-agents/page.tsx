@@ -24,7 +24,7 @@ const toc = [
 ];
 
 const table = [
-  { name: "Findy", type: "①スキル評価型", point: "GitHub連携のスキル偏差値で評価。掲載企業800社以上を厳選（公式・2024年7月）。求人数は非明示", target: "モダン言語の即戦力・Web自社開発", review: "/review/findy/" },
+  { name: "Findy", type: "①スキル評価型", point: "GitHub連携のスキル偏差値で評価。掲載企業数・求人数は公式サイトに記載なし（2026年12月24日確認）", target: "モダン言語の即戦力・Web自社開発", review: "/review/findy/" },
   { name: "paiza", type: "①スキル評価型", point: "コーディングテスト（スキルチェック）のランクで評価。テストによる実力の証明が可能", target: "コードで実力を示したいエンジニア", review: "/review/paiza/" },
   { name: "LAPRAS", type: "②発信AI解析型", point: "GitHub/Qiita/note/X/connpassをAI解析しポートフォリオを自動生成。導入企業700社以上（二次）", target: "技術記事・OSS・登壇など発信が多い人", review: "/review/lapras/" },
   { name: "Forkwell", type: "③コミュニティ型", point: "ポートフォリオ＋勉強会のコミュニティ（connpass の終了イベント507件・2026年12月23日確認）", target: "発信・学習文化に共感する中〜上級", review: "/review/forkwell/" },
