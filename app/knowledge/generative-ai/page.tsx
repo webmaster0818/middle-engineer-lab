@@ -70,7 +70,7 @@ export default function GenerativeAiPage() {
 
       <article className="max-w-4xl mx-auto px-4 py-10">
         <h1 className="text-2xl md:text-3xl font-bold text-slate-800 mb-4">生成AIとは？従来のAIとの違い・種類と、日本の利用率</h1>
-        <p className="text-slate-500 text-sm mb-6">最終更新: 2026年12月22日 | 公式資料の確認日: 2026年12月22日</p>
+        <p className="text-slate-500 text-sm mb-6">最終更新: 2026年12月25日 | 公式資料の確認日: 2026年12月25日</p>
 
         <section className="max-w-3xl mx-auto px-4 pt-2 pb-4">
           <div className="bg-petrol-soft border-l-4 border-petrol-deep rounded-r-xl p-6">
@@ -166,19 +166,19 @@ export default function GenerativeAiPage() {
                 <tr><th className="border border-slate-200 px-3 py-2 text-left">年齢</th><th className="border border-slate-200 px-3 py-2 text-right">日本</th><th className="border border-slate-200 px-3 py-2 text-right">米国</th><th className="border border-slate-200 px-3 py-2 text-right">差（当サイト算出）</th></tr>
               </thead>
               <tbody>
-                <tr><td className="border border-slate-200 px-3 py-2">15〜19歳</td><td className="border border-slate-200 px-3 py-2 text-right">91.7％</td><td className="border border-slate-200 px-3 py-2 text-right">98.1％</td><td className="border border-slate-200 px-3 py-2 text-right">6.4ポイント</td></tr>
-                <tr><td className="border border-slate-200 px-3 py-2">20代</td><td className="border border-slate-200 px-3 py-2 text-right">78.2％</td><td className="border border-slate-200 px-3 py-2 text-right">94.2％</td><td className="border border-slate-200 px-3 py-2 text-right">16.0ポイント</td></tr>
-                <tr><td className="border border-slate-200 px-3 py-2">30代</td><td className="border border-slate-200 px-3 py-2 text-right">56.3％</td><td className="border border-slate-200 px-3 py-2 text-right">88.5％</td><td className="border border-slate-200 px-3 py-2 text-right">32.2ポイント</td></tr>
-                <tr className="bg-petrol-soft font-medium"><td className="border border-slate-200 px-3 py-2">40代</td><td className="border border-slate-200 px-3 py-2 text-right">49.0％</td><td className="border border-slate-200 px-3 py-2 text-right">74.0％</td><td className="border border-slate-200 px-3 py-2 text-right">25.0ポイント</td></tr>
-                <tr><td className="border border-slate-200 px-3 py-2">50代</td><td className="border border-slate-200 px-3 py-2 text-right">44.2％</td><td className="border border-slate-200 px-3 py-2 text-right">53.8％</td><td className="border border-slate-200 px-3 py-2 text-right">9.6ポイント</td></tr>
-                <tr><td className="border border-slate-200 px-3 py-2">60代</td><td className="border border-slate-200 px-3 py-2 text-right">33.5％</td><td className="border border-slate-200 px-3 py-2 text-right">45.2％</td><td className="border border-slate-200 px-3 py-2 text-right">11.7ポイント</td></tr>
+                <tr><td className="border border-slate-200 px-3 py-2">15〜19歳</td><td className="border border-slate-200 px-3 py-2 text-right">91.7％</td><td className="border border-slate-200 px-3 py-2 text-right">81.7％</td><td className="border border-slate-200 px-3 py-2 text-right">日本が10.0高い</td></tr>
+                <tr><td className="border border-slate-200 px-3 py-2">20代</td><td className="border border-slate-200 px-3 py-2 text-right">78.2％</td><td className="border border-slate-200 px-3 py-2 text-right">91.3％</td><td className="border border-slate-200 px-3 py-2 text-right">13.1ポイント</td></tr>
+                <tr><td className="border border-slate-200 px-3 py-2">30代</td><td className="border border-slate-200 px-3 py-2 text-right">56.3％</td><td className="border border-slate-200 px-3 py-2 text-right">87.5％</td><td className="border border-slate-200 px-3 py-2 text-right">31.2ポイント</td></tr>
+                <tr className="bg-petrol-soft font-medium"><td className="border border-slate-200 px-3 py-2">40代</td><td className="border border-slate-200 px-3 py-2 text-right">49.0％</td><td className="border border-slate-200 px-3 py-2 text-right">79.8％</td><td className="border border-slate-200 px-3 py-2 text-right">30.8ポイント</td></tr>
+                <tr><td className="border border-slate-200 px-3 py-2">50代</td><td className="border border-slate-200 px-3 py-2 text-right">44.2％</td><td className="border border-slate-200 px-3 py-2 text-right">62.5％</td><td className="border border-slate-200 px-3 py-2 text-right">18.3ポイント</td></tr>
+                <tr><td className="border border-slate-200 px-3 py-2">60代</td><td className="border border-slate-200 px-3 py-2 text-right">33.5％</td><td className="border border-slate-200 px-3 py-2 text-right">51.0％</td><td className="border border-slate-200 px-3 py-2 text-right">17.5ポイント</td></tr>
                 <tr><td className="border border-slate-200 px-3 py-2">全体</td><td className="border border-slate-200 px-3 py-2 text-right">58.8％</td><td className="border border-slate-200 px-3 py-2 text-right">75.6％</td><td className="border border-slate-200 px-3 py-2 text-right">16.8ポイント</td></tr>
               </tbody>
             </table>
           </div>
           <p className="text-xs text-slate-500 mt-2 mb-4">出典：総務省「令和8年版 情報通信白書」図表Ⅰ-1-1-7。色付きの行は40代です。</p>
           <p className="text-slate-600 leading-relaxed mb-4">
-            日米の差が最も大きいのは30代の32.2ポイント、次が40代の25.0ポイントです。10代の差は6.4ポイントにとどまります。<strong>日本では、働き盛りの30〜40代で利用の広がりが遅れている</strong>ことがわかります。
+            日米の差が最も大きいのは30代の31.2ポイント、次が40代の30.8ポイントです。15〜19歳では日本（91.7％）が米国（81.7％）を10.0ポイント上回っています。<strong>日本では、働き盛りの30〜40代で利用の広がりが遅れている</strong>ことがわかります。
           </p>
           <p className="text-slate-600 leading-relaxed mb-4">
             使った経験がある40代のうち、ほぼ毎日使う人は29.7％（1日合計1時間以上8.9％、1時間未満20.8％）でした。20代の37.9％より低く、50代の18.7％より高い水準です（図表Ⅰ-1-1-9の値を当サイトが合計）。
