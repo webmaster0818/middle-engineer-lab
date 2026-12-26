@@ -525,6 +525,7 @@ export default function ItilFoundationPage() {
             <li>国家試験で運用マネジメントの力を示す：<Link href="/cert/it-service-manager/" className="text-blue-600 hover:underline">ITサービスマネージャ試験の解説</Link></li>
             <li>SMの科目A-1免除にもつながる試験：<Link href="/cert/applied-info/" className="text-blue-600 hover:underline">応用情報技術者試験の解説</Link></li>
             <li>運用・基盤の仕事と転職市場：<Link href="/knowledge/infra-engineer/" className="text-blue-600 hover:underline">インフラエンジニアの仕事と転職</Link></li>
+            <li>ITILそのものの定義と版の変遷：<Link href="/knowledge/itil/" className="text-blue-600 hover:underline">ITILとは（v3〜ITIL 4〜Version 5・ISO/IEC 20000との違い）</Link></li>
             <li>ほかの資格との比較：<Link href="/cert/" className="text-blue-600 hover:underline">IT資格一覧</Link></li>
           </ul>
         </section>

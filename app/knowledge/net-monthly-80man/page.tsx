@@ -183,7 +183,7 @@ export default function NetMonthly80manPage() {
           求人票の「月給80万円」は、税金や社会保険料を差し引く前の額面の金額です。月収80万円（賞与なしで年収960万円）は、厚生年金保険料と給与所得控除がいずれも上限に達し、所得税の基礎控除の加算もなくなる水準です。そのため、月収60万円の水準とは手取りの決まり方が異なります。本記事では、協会けんぽ・日本年金機構・厚生労働省が公表している令和8年度の料率、国税庁が公表している令和9年分の源泉徴収税額表、e-Gov 法令検索に掲載されている所得税法・租税特別措置法・地方税法の条文を2026年12月13日に確認し、月収80万円の手取りを当サイトで計算しました。計算に使ったPythonのプログラムと実行結果も掲載しています。
         </p>
         <p className="text-slate-600 leading-relaxed mb-4">
-          同じ前提条件・同じ方法で計算した<Link href="/knowledge/net-monthly-60man/" className="text-blue-600 hover:underline">月収60万円の手取り</Link>・<Link href="/knowledge/net-monthly-100man/" className="text-blue-600 hover:underline">月収100万円の手取り</Link>もあわせてご覧ください。本記事の月収80万円の値は、月収100万円の手取りのページの比較表に掲載している値と一致しています。
+          同じ前提条件・同じ方法で計算した<Link href="/knowledge/net-monthly-60man/" className="text-blue-600 hover:underline">月収60万円の手取り</Link>・<Link href="/knowledge/net-monthly-75man/" className="text-blue-600 hover:underline">月収75万円の手取り</Link>・<Link href="/knowledge/net-monthly-100man/" className="text-blue-600 hover:underline">月収100万円の手取り</Link>もあわせてご覧ください。本記事の月収80万円の値は、月収100万円の手取りのページの比較表に掲載している値と一致しています。
         </p>
 
         <DataNote

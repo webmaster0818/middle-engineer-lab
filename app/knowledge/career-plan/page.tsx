@@ -222,7 +222,7 @@ export default function CareerPlanPage() {
               </ul>
             </div>
           </div>
-          <p className="text-sm text-slate-600 mt-4">どちらとも言い切れない場合は、まず<Link href="/knowledge/self-analysis/" className="text-petrol underline">自己分析（棚卸し・モチベーショングラフ）</Link>で過去の手応えを振り返るのがおすすめです。</p>
+          <p className="text-sm text-slate-600 mt-4">どちらとも言い切れない場合は、まず<Link href="/knowledge/self-analysis/" className="text-petrol underline">自己分析（棚卸し・モチベーショングラフ）</Link>で過去の手応えを振り返るのがおすすめです。考えた内容を書面にまとめる方法は<Link href="/knowledge/career-plan-sheet/" className="text-petrol underline">キャリアプランシートの書き方</Link>でご説明しています。</p>
         </section>
 
         {/* 4. 計画 */}

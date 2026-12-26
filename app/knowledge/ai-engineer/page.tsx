@@ -307,7 +307,7 @@ export default function AiEngineerKnowledgePage() {
         <section id="difference" className="mb-12 scroll-mt-20">
           <h2 className="text-xl font-bold text-slate-800 mb-4">データサイエンティストとの違い</h2>
           <p className="text-slate-600 leading-relaxed mb-4">
-            職業分類では、AIエンジニアは情報処理・通信技術者（010-99）、データサイエンティストは他に分類されない技術の職業（011-99）に例示されています。デジタルスキル標準ver.2.0では、データサイエンティストの類型に「データサイエンスプロフェッショナル」などのロールがあり、データの処理・解析を行い、その結果を評価して知見を生み出す役割とされています。データサイエンティストの定義とロールの詳細は<Link href="/knowledge/data-scientist/" className="text-blue-600 hover:underline">データサイエンティストとは</Link>でご説明しています。
+            職業分類では、AIエンジニアは情報処理・通信技術者（010-99）、データサイエンティストは他に分類されない技術の職業（011-99）に例示されています。デジタルスキル標準ver.2.0では、データサイエンティストの類型に「データサイエンスプロフェッショナル」などのロールがあり、データの処理・解析を行い、その結果を評価して知見を生み出す役割とされています。データサイエンティストの定義とロールの詳細は<Link href="/knowledge/data-scientist/" className="text-blue-600 hover:underline">データサイエンティストとは</Link>でご説明しています。AIの導入を企画・提案する側の職種は<Link href="/knowledge/ai-consultant/" className="text-blue-600 hover:underline">AIコンサルタントとは</Link>で、募集要項8件をもとに整理しています。
           </p>
           <p className="text-slate-600 leading-relaxed">
             Stack Overflow Developer Survey 2025では、自分の職種を「AI/MLエンジニア」と答えた人は1.4％、「データサイエンティスト」は1.2％でした。一方、開発にAIツールを使っている、または使う予定と答えた人は84％にのぼります。AIツールを使う開発者は多数派になっていますが、AIそのものを作る職種はまだ少数であることがうかがえます。転職の進め方は<Link href="/skill/ai-ml/" className="text-blue-600 hover:underline">AI・機械学習エンジニア転職の進め方</Link>と<Link href="/skill/generative-ai/" className="text-blue-600 hover:underline">生成AIエンジニアの転職ガイド</Link>、エージェントの選び方は<Link href="/compare/ai-agents/" className="text-blue-600 hover:underline">AI・機械学習エンジニアの転職エージェント比較</Link>をご覧ください。

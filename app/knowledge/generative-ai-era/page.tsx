@@ -112,7 +112,7 @@ export default function GenerativeAiEraPage() {
             「生成AIにエンジニアの仕事が奪われる」という言説が広がる一方、現場の感覚はもう少し冷静です。奪われていくのは<strong>定型的な『作業』</strong>であり、残り、むしろ重みを増すのは<strong>課題を定義し出力を判断する『判断』</strong>です。この切り分けを理解すると、30-40代が取るべき戦略が見えてきます。
           </p>
           <p className="text-slate-600 leading-relaxed">
-            本記事は<strong>生成AI時代の生き残りスキル</strong>に特化します。日々の学習戦略全般は<Link href="/knowledge/continuous-learning/" className="text-petrol underline">継続的な学習の進め方</Link>を、補助金を使った学び直し・職種転換は<Link href="/knowledge/reskilling/" className="text-petrol underline">リスキリングの進め方</Link>をあわせてご覧ください。
+            本記事は<strong>生成AI時代の生き残りスキル</strong>に特化します。日々の学習戦略全般は<Link href="/knowledge/continuous-learning/" className="text-petrol underline">継続的な学習の進め方</Link>を、補助金を使った学び直し・職種転換は<Link href="/knowledge/reskilling/" className="text-petrol underline">リスキリングの進め方</Link>をあわせてご覧ください。社外のサービスに頼らず手元で動かす方法は<Link href="/knowledge/local-llm/" className="text-petrol underline">ローカルLLMとは</Link>、提供が終わるサービスの例は<Link href="/knowledge/sora-discontinued/" className="text-petrol underline">Soraの終了日</Link>でご説明しています。
           </p>
         </section>
 
