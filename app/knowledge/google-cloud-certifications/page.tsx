@@ -119,7 +119,7 @@ export default function GoogleCloudCertificationsPage() {
         <section id="list" className="mb-12 scroll-mt-20">
           <h2 className="text-xl font-bold text-slate-800 mb-4">Google Cloud 認定資格の一覧（全15種類）</h2>
           <div className="overflow-x-auto">
-            <table className="w-full text-sm border border-slate-200">
+            <table className="w-full min-w-[720px] text-sm border border-slate-200">
               <thead className="bg-slate-50">
                 <tr><th className="border border-slate-200 px-3 py-2 text-left">資格</th><th className="border border-slate-200 px-3 py-2 text-left">主な対象</th><th className="border border-slate-200 px-3 py-2 text-right">受験料</th><th className="border border-slate-200 px-3 py-2 text-left">試験時間</th><th className="border border-slate-200 px-3 py-2 text-left">有効期間</th><th className="border border-slate-200 px-3 py-2 text-left">公式が推奨する経験</th></tr>
               </thead>
