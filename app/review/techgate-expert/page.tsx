@@ -6,9 +6,13 @@ import DataNote from "@/components/DataNote";
 
 const TITLE = "テックゲートエキスパートの評判・口コミは？特徴・料金・対応【2026年】";
 const DESCRIPTION =
-  "テックゲートエキスパート（株式会社セルバ）の評判・特徴を30代40代ミドルエンジニア目線で検証します。ハイクラスSE・ITコンサル転職の強み、料金、向く人・向かない人、利用の流れ、FAQを出典を明記して解説します。";
+  "テックゲートエキスパート（株式会社セルバ）の公式ページは、2026年12月27日時点でサービス内容が表示されていません。6月の公式ページの記載内容と、同社の求人サイト「テックゲート エンジニア転職」の求人32件の内訳、代わりの選び方を整理しました。";
 const URL = "/review/techgate-expert/";
 const OFFICIAL_URL = "https://www.selva-i.co.jp/tecgate/highclass/";
+const ARCHIVE_URL = "https://web.archive.org/web/20260615170600/https://www.selva-i.co.jp/tecgate/highclass/";
+const TECJOB_URL = "https://tecjob.selva-i.co.jp/";
+const COMPANY_URL = "https://www.selva-i.co.jp/";
+const CHECKED = "2026年12月27日";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/review/techgate-expert/" },
@@ -17,126 +21,129 @@ export const metadata: Metadata = {
 };
 
 const toc = [
-  { id: "summary", label: "要点（どんな人向けか）" },
-  { id: "basic", label: "基本データ表（2026年6月時点）" },
-  { id: "strength", label: "特徴・強み" },
-  { id: "good", label: "良い評判の傾向" },
-  { id: "bad", label: "気になる評判の傾向と対処法" },
+  { id: "summary", label: "要点（現在の公式ページの状態）" },
+  { id: "basic", label: "公式ページに記載されていた内容（2026年6月）" },
+  { id: "strength", label: "同じ会社の「テックゲート エンジニア転職」" },
+  { id: "good", label: "公式の記載で確認できた利点" },
+  { id: "bad", label: "登録前に注意したい点と対処法" },
   { id: "middle", label: "30代・40代エンジニアの活用視点" },
   { id: "fit", label: "向いている人／向いていない人" },
-  { id: "flow", label: "利用の流れ" },
-  { id: "sources", label: "評判・口コミの参照元" },
+  { id: "flow", label: "利用の流れ（2026年6月の公式記載）" },
+  { id: "sources", label: "確認した公式ページと口コミの状況" },
   { id: "faq", label: "よくある質問" },
 ];
 
 const basicData: [string, string][] = [
   ["サービス名", "テックゲートエキスパート"],
   ["運営会社", "株式会社セルバ"],
-  ["許可番号", "厚生労働大臣許可 27-ユ-302296（公式）"],
-  ["サービス種別", "ハイクラスSE・ITエンジニア向け転職エージェント（伴走型）"],
-  ["得意領域", "ハイクラスSE／ITエンジニア→ITコンサルへのキャリアアップ（二次情報）"],
-  ["対象者", "システム開発の実務経験者向け（公式・二次情報）"],
-  ["対応エリア", "全国（47都道府県対応・公式）。フルリモート案件も多数（公式）"],
-  ["サポート", "キャリアプランニング・書類添削・模擬面接・年収交渉・入社日調整（公式）"],
-  ["料金", "相談・登録は無料（公式）。費用は採用企業側が負担"],
-  ["その他", "勤続支援金2万円の記載あり（公式・条件は要確認）"],
+  ["許可番号", "厚生労働大臣許可 27-ユ-302296"],
+  ["サービス内容", "ハイクラスSE・ITエンジニア転職の求人紹介"],
+  ["働き方", "フルリモートの案件も多数あると記載"],
+  ["サポート", "キャリアプランニング、応募書類の添削、模擬面接、日程調整、年収交渉、入社日の調整"],
+  ["勤続支援金", "同社経由で就職した場合に2万円（詳しい条件は別に案内）"],
+  ["年収の例", "経験3年で450万円→600万円、経験6年で650万円→800万円（同社が掲載した例）"],
+];
+
+const tecjobData: [string, string][] = [
+  ["公開求人数", "32件"],
+  ["年収で募集する求人", "5件（平均654万円・中央値650万円）"],
+  ["月給で募集する求人", "24件（平均48.3万円・中央値49.5万円・賞与を含まない）"],
+  ["時給で募集する求人", "3件（平均1,333円・中央値1,200円）"],
+  ["検索できる職種", "サーバーサイド、フロントエンド、インフラ、データベース、セキュリティ、SE・ディレクター、ITコンサルなど"],
+  ["雇用形態", "正社員、契約社員、派遣社員、パート・アルバイト、紹介予定派遣、業務委託"],
+  ["料金", "求人の検索・応募は無料"],
+  ["相談", "アドバイザーへの相談と、非公開求人の紹介あり"],
 ];
 
 const goodReviews = [
   {
-    title: "技術が分かるコンサルタントに相談できる",
-    body: "公式は「技術が分かるキャリアコンサルタント」の配置を掲げており、各転職メディアでも開発環境・使用言語・チーム体制といった現場レベルの相談ができるという紹介が見られます。",
+    title: "応募書類から年収交渉まで支援すると記載されていた",
+    body: "2026年6月の公式ページでは、キャリアプランニング、応募書類の添削、模擬面接、日程調整、年収交渉、入社日の調整まで支援すると案内していました。",
   },
   {
-    title: "ITコンサルへのキャリアアップに強い",
-    body: "各転職メディアでは、ITエンジニアからITコンサルタントへのキャリアアップに特化したサービスとして紹介される傾向があります。中堅規模のITコンサルティングファームとの提携に言及する二次情報もあります。",
-  },
-  {
-    title: "希望条件の交渉・キャリア設計を支援",
-    body: "良い評判の傾向として、キャリアプランの作成や、希望条件を企業と交渉してくれた、細かな希望に合う企業を紹介してくれたという声が各転職メディアで紹介されています。",
+    title: "地方在住者向けにフルリモートの案件を案内していた",
+    body: "同じページのよくある質問では、地方在住でリモート案件があるかという質問に、フルリモートの案件も多数あると回答していました。",
   },
 ];
 
 const badReviews = [
   {
-    title: "実務経験が浅い人には向きにくい",
-    body: "ハイクラス向けの設計のため、実務経験の少ない方には適さない場合があるという指摘が各転職メディアで見られます。",
-    cope: "IT実務経験が浅い場合は、未経験歓迎求人も扱うワークポートなどを併用するのが現実的です。経験を積んでから改めて登録する選択肢もあります。",
+    title: "公式ページから申し込めない",
+    body: "2026年12月27日に公式ページを開くと、サービスの説明と登録フォームがなく、サイト作成ソフトの初期画面が表示されました。サービス終了の告知は確認できず、一時的な不具合か、受付を終えたのかは判断できません。",
+    cope: "申し込みを検討している場合は、運営会社の問い合わせ窓口で受付状況を確認してください。急ぐ場合は、受付中の他のエージェントを先に利用することをおすすめします。",
   },
   {
-    title: "求人数・提携数の公表値が確認しにくい",
-    body: "求人数や提携企業数について、二次情報では複数の数字が言及されるものの、公式での明確な公表値は確認できませんでした。数値は時期により変動します。",
-    cope: "面談時に自分の希望領域（言語・ポジション・年収レンジ）に合う求人が現時点でどの程度あるかを直接確認するとよいでしょう。",
+    title: "同じ会社の求人サイトは、公開求人が32件と少ない",
+    body: "「テックゲート エンジニア転職」の公開求人は32件で、年収を示す求人は5件です。新着求人の欄には、工事現場の管理やデータ入力の派遣求人も表示されていました（2026年12月27日確認）。",
+    cope: "希望する職種・年収の求人があるかを、登録の前にサイトの検索で確認してください。",
   },
   {
-    title: "コンサル志向でない人には合わないことがある",
-    body: "ITコンサルへのキャリアアップ文脈で紹介されることが多く、純粋に開発職を続けたい人には提案がずれる可能性があります。",
-    cope: "開発職を続けたい意向は初回に明確に伝えます。開発職中心ならレバテックキャリアやGeeklyなどIT特化エージェントの併用が有効です。",
+    title: "件数と評価を確認できる口コミが見つかっていない",
+    body: "公式ページに載っていた「利用者の声」は、運営会社が選んで掲載したものです。評判を判断できる件数の第三者の口コミは、当サイトでは確認できていません。",
+    cope: "相談の際に、担当者の経歴、紹介できる求人の件数、勤続支援金の条件を直接確認することをおすすめします。",
   },
 ];
 
 const fitYes = [
-  "システム開発の実務経験がある30代エンジニア",
-  "ITエンジニアからITコンサル・上流へキャリアアップしたい",
-  "技術が分かる担当者と会話しながら進めたい",
-  "全国・フルリモートを含めて求人を探したい",
+  "運営会社に受付状況を確認したうえで相談したい方",
+  "公開求人を自分で検索しながら、必要に応じて相談したい方",
+  "大手のエージェントと併用し、紹介される求人の幅を広げたい方",
 ];
 
 const fitNo = [
-  "IT実務未経験・経験が浅い",
-  "開発職を続けたくコンサル志向はない",
-  "求人数の公表値など定量情報を重視する",
-  "IT以外の職種を探している",
+  "すぐに登録して選考を始めたい方",
+  "多くの求人から比較したい方",
+  "利用者の口コミの件数や評価を重視する方",
 ];
 
 const flow = [
   {
     step: "STEP1",
     title: "無料登録・相談",
-    body: "公式サイトから登録します。在職中でも登録でき、情報収集目的の相談も可能です。",
+    body: "公式ページの登録フォームから申し込む流れでした。現在は、このフォームが表示されていません。",
   },
   {
     step: "STEP2",
     title: "キャリアプランニング・面談",
-    body: "担当コンサルタントと面談し、経験・技術スタック・希望年収やNG条件をすり合わせます。キャリアプランの設計支援を受けられます。",
+    body: "コンサルタントがキャリアプランニングを支援すると案内していました。",
   },
   {
     step: "STEP3",
     title: "求人紹介・選考対策",
-    body: "条件に合う公開・非公開求人の紹介を受け、応募書類添削・模擬面接のサポートを受けます。",
+    body: "条件に合う求人の紹介を受けます。求人サイトに掲載されない求人も扱うと記載していました。",
   },
   {
     step: "STEP4",
     title: "選考・面接",
-    body: "企業ごとの選考に臨みます。スケジュール調整は担当が代行します。",
+    body: "応募書類の添削、模擬面接、日程調整の支援を受けて選考に進みます。",
   },
   {
     step: "STEP5",
     title: "内定・年収交渉・入社",
-    body: "内定後は年収・条件交渉を担当がサポートします。入社日を調整して完了します。",
+    body: "年収交渉と入社日の調整まで支援すると案内していました。",
   },
 ];
 
 const faqs = [
   {
-    q: "テックゲートエキスパートの料金はかかりますか？",
-    a: "求職者は無料です。キャリアプランニング・書類添削・模擬面接・年収交渉まで費用はかかりません。費用は採用企業側が負担する仕組みです。",
+    q: "テックゲートエキスパートは現在も利用できますか？",
+    a: "2026年12月27日時点では、公式ページにサービスの説明と登録フォームが表示されていません。サービス終了の告知も確認できていないため、利用を検討している場合は、運営会社の株式会社セルバに受付状況を確認してください。",
   },
   {
-    q: "未経験でも利用できますか？",
-    a: "システム開発の実務経験者向けのサービスです。実務経験が浅い場合は紹介できる求人が限られることがあるため、未経験歓迎求人も扱うワークポートなどの併用が現実的です。",
+    q: "テックゲートエキスパートとテックゲート エンジニア転職の違いは何ですか？",
+    a: "どちらも株式会社セルバのサービスです。テックゲートエキスパートはハイクラスSE・ITエンジニア向けの求人紹介、テックゲート エンジニア転職は求人を自分で検索できるサイトで、アドバイザーへの相談もできます。後者の公開求人は32件です（2026年12月27日確認）。",
   },
   {
-    q: "ITコンサルへの転職に特化しているのですか？",
-    a: "各転職メディアでは、ITエンジニアからITコンサルタントへのキャリアアップに強いサービスとして紹介される傾向があります。開発職を続けたい場合はその意向を初回に伝え、IT特化エージェントの併用も検討してください。",
+    q: "料金はかかりますか？",
+    a: "テックゲート エンジニア転職は、求人の検索・応募とも無料と案内しています（2026年12月27日確認）。テックゲートエキスパートは現在の公式ページで料金を確認できません。",
   },
   {
-    q: "対応エリアはどこですか？地方でも使えますか？",
-    a: "公式によれば全国（47都道府県）対応で、フルリモート案件も多数とされています。地方在住でもリモート前提なら利用できる可能性があります。",
+    q: "テックゲートエキスパートの口コミはありますか？",
+    a: "2026年6月の公式ページには「利用者の声」が掲載されていましたが、運営会社が選んだものです。評判を判断できる件数の第三者の口コミは、当サイトでは確認できていません。",
   },
   {
-    q: "他社と併用してもいいですか？",
-    a: "併用は可能です。一般に2〜3社の併用が推奨されており、IT特化のレバテックキャリアや、ハイクラス向けのビズリーチ・JACリクルートメントなどと組み合わせると比較材料が増えます。",
+    q: "代わりに使えるエージェントはありますか？",
+    a: "ITエンジニア専門ならレバテックキャリア、コンサルへの転職ならアクシスコンサルティング、ハイクラスならJACリクルートメントが候補です。それぞれの特徴は、このページの下部にある各レビューで解説しています。",
   },
 ];
 
@@ -180,30 +187,27 @@ export default function TechgateExpertReview() {
           テックゲートエキスパートの評判・口コミは？特徴・料金・対応【2026年】
         </h1>
         <p className="text-slate-500 text-sm mb-6">
-          最終更新: 2026年6月 ｜ ハイクラスSE・ITコンサル転職の実力を公式情報と二次情報で検証
+          最終更新: 2026年12月27日 ｜ 公式ページの現在の状態と、2026年6月の公式の記載を確認
         </p>
         <p className="text-slate-600 text-sm leading-relaxed mb-4">
-          テックゲートエキスパートは、株式会社セルバが運営するハイクラスSE・ITエンジニア向けの転職エージェントです。本記事では公式情報と各転職メディアの紹介をもとに、30代・40代ミドルエンジニアの視点で特徴・料金・向き不向きを整理します。架空の体験談や星評価は掲載せず、出典のある情報のみを扱います。
+          テックゲートエキスパートは、株式会社セルバが運営するハイクラスSE・ITエンジニア向けの転職支援サービスです。2026年12月27日時点で、公式ページにはサービス内容と登録フォームが表示されていません。本記事では、公式ページの2026年6月の記載と、同社が運営する「テックゲート エンジニア転職」の現在の求人状況を整理します。
         </p>
         <DataNote
-          surveyedAt="2026年6月"
+          surveyedAt="2026年12月27日"
           sources={[
-            "テックゲートエキスパート公式サイト（株式会社セルバ）",
-            "複数転職メディアの紹介・口コミ集計",
+            "テックゲートエキスパート公式ページ（現在の表示と、2026年6月15日の保存版）",
+            "テックゲート エンジニア転職 公式サイト",
           ]}
         />
 
         {/* 要点 */}
         <section id="summary" className="mb-10 scroll-mt-20">
           <div className="bg-petrol-soft border border-[var(--line)] rounded-xl p-6">
-            <h2 className="text-lg font-bold text-blue-900 mb-3">このような方におすすめ</h2>
-            <p className="text-sm text-blue-900 mb-3">
-              <span className="font-bold">総合評価：実務経験のあるエンジニアの上流・コンサル志向のキャリアアップに強みがあります</span>。要約すると「技術が分かる担当者と、ハイクラス・ITコンサル方面のキャリアアップを狙いたい経験者」向けのエージェントです。
-            </p>
+            <h2 className="text-lg font-bold text-blue-900 mb-3">公式ページにサービス内容が表示されていません（{CHECKED}確認）</h2>
             <ul className="text-sm text-blue-900 space-y-1">
-              <li>・技術が分かるコンサルタントが配置されています（公式）。現場レベルの相談がしやすくなります。</li>
-              <li>・ITエンジニア→ITコンサルのキャリアアップの文脈で紹介される傾向があります（二次情報）。</li>
-              <li>・一方で実務経験が浅い人・純粋な開発職志向の方には適していません。その場合は他サービスとの併用をおすすめします。</li>
+              <li>・公式ページを開くと、サービスの説明と登録フォームがなく、サイト作成ソフトの初期画面が表示されます。終了の告知は確認できていません。</li>
+              <li>・同じ会社の求人サイト「テックゲート エンジニア転職」は公開中です。公開求人は32件です。</li>
+              <li>・急いで転職活動を進める方には、受付中の<Link href="/review/levtech/" className="underline">レバテックキャリア</Link>や<Link href="/review/jac-recruitment/" className="underline">JACリクルートメント</Link>などを先に利用することをおすすめします。</li>
             </ul>
           </div>
         </section>
@@ -224,7 +228,7 @@ export default function TechgateExpertReview() {
 
         {/* 基本データ */}
         <section id="basic" className="mb-10 scroll-mt-20">
-          <h2 className="text-xl font-bold text-slate-800 mb-4">基本データ表（2026年6月時点）</h2>
+          <h2 className="text-xl font-bold text-slate-800 mb-4">公式ページに記載されていた内容（2026年6月時点）</h2>
           <div className="bg-slate-50 rounded-xl border border-slate-200 overflow-hidden">
             <table className="w-full text-sm">
               <tbody>
@@ -240,40 +244,40 @@ export default function TechgateExpertReview() {
             </table>
           </div>
           <p className="text-xs text-slate-400 mt-2">
-            ※許可番号・対応エリア・サポート内容は公式に基づきます。求人数・提携数や勤続支援金の条件などは時期・条件により変動・要確認です。最新情報は公式サイトをご確認ください。
+            出典：<a href={ARCHIVE_URL} rel="nofollow noopener" target="_blank" className="underline">公式ページの2026年6月15日の保存版（Internet Archive）</a>。現在の公式ページでは確認できない内容です。
           </p>
         </section>
 
-        {/* 強み */}
+        {/* 同じ会社のサイト */}
         <section id="strength" className="mb-10 scroll-mt-20">
-          <h2 className="text-xl font-bold text-slate-800 mb-4">テックゲートエキスパートの特徴・強み</h2>
-          <div className="space-y-4">
-            <div className="bg-petrol-soft rounded-lg p-5">
-              <h3 className="font-bold text-blue-800 mb-2">1. 技術が分かるコンサルタント</h3>
-              <p className="text-sm text-petrol-deep">
-                公式は「技術が分かるキャリアコンサルタント」の配置を掲げています。開発環境・使用言語・チーム体制といった現場レベルの相談がしやすい点が、経験者にとっての強みです。
-              </p>
-            </div>
-            <div className="bg-petrol-soft rounded-lg p-5">
-              <h3 className="font-bold text-blue-800 mb-2">2. ハイクラス・ITコンサル方面に強い</h3>
-              <p className="text-sm text-petrol-deep">
-                各転職メディアでは、ITエンジニアからITコンサルタントへのキャリアアップに特化したサービスとして紹介される傾向があります。上流・コンサル志向のミドル層と相性が良いといえます。
-              </p>
-            </div>
-            <div className="bg-petrol-soft rounded-lg p-5">
-              <h3 className="font-bold text-blue-800 mb-2">3. キャリア設計から年収交渉まで伴走</h3>
-              <p className="text-sm text-petrol-deep">
-                公式によればキャリアプランニング・書類添削・模擬面接・年収交渉・入社日調整までサポートします。求職者は無料で利用でき、全国・フルリモート案件にも対応するとされています。
-              </p>
-            </div>
+          <h2 className="text-xl font-bold text-slate-800 mb-4">同じ会社の「テックゲート エンジニア転職」の求人状況</h2>
+          <p className="text-sm text-slate-600 mb-4 leading-relaxed">
+            株式会社セルバの公式サイトは、「ITエンジニアの転職支援」としてこのサイトを案内しています。同サイトが公開している求人の集計は次のとおりです。
+          </p>
+          <div className="bg-slate-50 rounded-xl border border-slate-200 overflow-hidden">
+            <table className="w-full text-sm">
+              <tbody>
+                {tecjobData.map(([label, value], i) => (
+                  <tr key={i} className={i % 2 === 0 ? "bg-white" : "bg-slate-50"}>
+                    <th className="px-4 py-3 text-left font-medium text-slate-700 w-1/3 border-b border-slate-200 align-top">
+                      {label}
+                    </th>
+                    <td className="px-4 py-3 text-slate-600 border-b border-slate-200">{value}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
           </div>
+          <p className="text-xs text-slate-400 mt-2">
+            出典：<a href={TECJOB_URL} rel="nofollow noopener" target="_blank" className="underline">テックゲート エンジニア転職</a>（{CHECKED}時点の公式の集計）
+          </p>
         </section>
 
         {/* 良い評判 */}
         <section id="good" className="mb-10 scroll-mt-20">
-          <h2 className="text-xl font-bold text-slate-800 mb-4">良い評判の傾向（出典明記）</h2>
+          <h2 className="text-xl font-bold text-slate-800 mb-4">公式の記載で確認できた利点</h2>
           <p className="text-sm text-slate-600 mb-4">
-            以下は公式情報および各転職メディアの紹介・口コミ集計を傾向としてまとめたものです（原文転載ではありません）。
+            2026年6月の公式ページの記載にもとづく内容です。現在も同じ支援を受けられるかは確認できていません。
           </p>
           <div className="space-y-4">
             {goodReviews.map((r, i) => (
@@ -287,9 +291,9 @@ export default function TechgateExpertReview() {
 
         {/* 気になる評判 */}
         <section id="bad" className="mb-10 scroll-mt-20">
-          <h2 className="text-xl font-bold text-slate-800 mb-4">気になる評判の傾向と対処法</h2>
+          <h2 className="text-xl font-bold text-slate-800 mb-4">登録前に注意したい点と対処法</h2>
           <p className="text-sm text-slate-600 mb-4">
-            公平性のため、留意点と現実的な対処法もまとめます。
+            2026年12月27日に確認した内容と、現実的な対処法をまとめます。
           </p>
           <div className="space-y-4">
             {badReviews.map((r, i) => (
@@ -314,15 +318,15 @@ export default function TechgateExpertReview() {
           </h2>
           <div className="space-y-4 text-sm text-slate-600 leading-relaxed">
             <p>
-              当サイトはミドルエンジニアの転職を扱う立場から、使い方を整理します。テックゲートエキスパートは実務経験者向けで、上流・ITコンサル方面のキャリアアップ文脈で語られることが多いサービスです。経験を強みにキャリアの幅を広げたいミドル層に向きます。
+              現在は公式ページから申し込めないため、テックゲートエキスパートだけに絞って転職活動を進めることはおすすめしません。受付中のエージェントを主に使い、受付状況を確認できた場合に追加の相談先として検討するのが現実的です。
             </p>
             <p>
               <span className="font-bold text-slate-700">30代の場合：</span>
-              開発経験を上流・コンサルへ展開する選択肢を検討するのに使えます。開発職継続も視野に入れるなら、IT特化のレバテックキャリアなどと併用して提案の方向性を比較するとよいでしょう。
+              開発職を続けるか、上流・コンサルへ移るかで適したサービスが変わります。開発職を続ける場合はIT専門のレバテックキャリア、コンサルを検討する場合はアクシスコンサルティングとの比較をおすすめします。
             </p>
             <p>
               <span className="font-bold text-slate-700">40代の場合：</span>
-              マネジメント・アーキテクト・PMO経験などミドルならではの強みは上流・コンサル方面で評価されやすい領域です。ハイクラス特化のJACリクルートメントやビズリーチと併用し、求人の幅と年収交渉の土台を確保するのが堅実です。
+              マネジメントやPMOの経験を生かす場合は、管理職の求人を扱うJACリクルートメントやビズリーチが候補です。求人サイトを使う場合は、年収を示した求人の件数を先に確認すると、希望に合うかを判断しやすくなります。
             </p>
           </div>
         </section>
@@ -360,7 +364,7 @@ export default function TechgateExpertReview() {
 
         {/* 流れ */}
         <section id="flow" className="mb-10 scroll-mt-20">
-          <h2 className="text-xl font-bold text-slate-800 mb-4">利用の流れ</h2>
+          <h2 className="text-xl font-bold text-slate-800 mb-4">利用の流れ（2026年6月の公式記載）</h2>
           <div className="space-y-3">
             {flow.map((f, i) => (
               <div key={i} className="flex gap-4 border border-slate-200 rounded-lg p-4">
@@ -376,39 +380,29 @@ export default function TechgateExpertReview() {
 
         {/* 評判・口コミの参照元 */}
         <section id="sources" className="mb-10 scroll-mt-20">
-          <h2 className="text-xl font-bold text-slate-800 mb-4">評判・口コミの参照元</h2>
+          <h2 className="text-xl font-bold text-slate-800 mb-4">確認した公式ページと口コミの状況</h2>
           <p className="text-sm text-slate-600 mb-4 leading-relaxed">
-            本記事の特徴・評判の傾向は、公式サイトおよび以下の各転職メディアの公開情報を参照し、傾向として要約したものです（原文の転載は行っていません）。最終確認日：2026年7月17日。
+            次の公式ページを2026年12月27日に確認しました。以前このページで紹介していた「各転職メディアでの評判の傾向」は、件数と出典を示せないため削除しました。
           </p>
           <ul className="space-y-2 text-sm">
             <li className="border border-slate-200 rounded-lg px-4 py-3">
-              <a
-                href={OFFICIAL_URL}
-                rel="nofollow noopener"
-                target="_blank"
-                className="text-petrol hover:underline font-medium"
-              >
-                テックゲートエキスパート公式（株式会社セルバ）
+              <a href={OFFICIAL_URL} rel="nofollow noopener" target="_blank" className="text-petrol hover:underline font-medium">
+                テックゲートエキスパート 公式ページ（現在はサービス内容の表示なし）
               </a>
             </li>
             <li className="border border-slate-200 rounded-lg px-4 py-3">
-              <a
-                href="https://sakufuri.jp/media/tecgate/"
-                rel="nofollow noopener"
-                target="_blank"
-                className="text-petrol hover:underline font-medium"
-              >
-                テックゲートエキスパートの口コミ・評判（サクフリ）
+              <a href={ARCHIVE_URL} rel="nofollow noopener" target="_blank" className="text-petrol hover:underline font-medium">
+                同ページの2026年6月15日の保存版（Internet Archive）
               </a>
             </li>
             <li className="border border-slate-200 rounded-lg px-4 py-3">
-              <a
-                href="https://freedash.jp/techgate-expert/"
-                rel="nofollow noopener"
-                target="_blank"
-                className="text-petrol hover:underline font-medium"
-              >
-                テックゲートエキスパートの評判・口コミ（フリーダッシュ）
+              <a href={TECJOB_URL} rel="nofollow noopener" target="_blank" className="text-petrol hover:underline font-medium">
+                テックゲート エンジニア転職（株式会社セルバ）
+              </a>
+            </li>
+            <li className="border border-slate-200 rounded-lg px-4 py-3">
+              <a href={COMPANY_URL} rel="nofollow noopener" target="_blank" className="text-petrol hover:underline font-medium">
+                株式会社セルバ 公式サイト
               </a>
             </li>
           </ul>
@@ -428,22 +422,6 @@ export default function TechgateExpertReview() {
               </details>
             ))}
           </div>
-        </section>
-
-        {/* CTA */}
-        <section className="bg-gradient-to-r from-blue-600 to-blue-800 text-white rounded-xl p-8 mb-10 text-center">
-          <h2 className="text-xl font-bold mb-3">テックゲートエキスパートに無料相談する</h2>
-          <p className="text-blue-100 text-sm mb-4">
-            まずは無料相談で、上流・ハイクラス方面の選択肢を確認してみませんか？
-          </p>
-          <a
-            href={OFFICIAL_URL}
-            rel="nofollow noopener"
-            target="_blank"
-            className="inline-block bg-white text-petrol-deep font-bold py-3 px-8 rounded-lg hover:bg-petrol-soft transition-colors"
-          >
-            公式サイトで無料相談する
-          </a>
         </section>
 
         {/* 関連記事 */}

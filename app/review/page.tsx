@@ -41,7 +41,7 @@ const categories = [
       { slug: "willof-tech", name: "ウィルオブテック", desc: "上場ウィルグループ運営。専属2名体制で年収アップを支援する経験者向けサービス" },
       { slug: "techclips", name: "TechClips", desc: "現役エンジニアが担当。公開求人677件はほぼ東京都内（12/17確認）" },
       { slug: "unison-career", name: "ユニゾンキャリア", desc: "IT/Web業界専門。未経験〜経験者まで幅広く対応" },
-      { slug: "techgate-expert", name: "テックゲートエキスパート", desc: "株式会社セルバ運営。ハイクラスSE・ITコンサルへのキャリアアップを支援" },
+      { slug: "techgate-expert", name: "テックゲートエキスパート", desc: "株式会社セルバ運営。公式ページのサービス内容が表示されない状態（12/27確認）と、同社の求人サイトの状況を整理" },
       { slug: "edb-agent", name: "EDBエージェント", desc: "エンジニアデータバンク運営。実務経験者のアドバイザーとOB/OG面談" },
       { slug: "techgo", name: "テックゴー（TechGo）", desc: "MyVision運営のIT特化エージェント。模擬面接を何度も実施し、年収交渉を支援" },
       { slug: "kikkake-agent", name: "キッカケエージェント", desc: "エンジニア経験者向けのIT特化エージェント。応募数を絞る厳選マッチング（未経験は対象外）" },
