@@ -429,6 +429,7 @@ export default function UnitySkillPage() {
             {[
               { name: "C#/.NETエンジニアの転職ガイド", href: "/skill/csharp/" },
               { name: "ゲーム業界転職ガイド", href: "/industry/gaming/" },
+              { name: "メタバースとは（総務省の定義・市場規模の予測）", href: "/knowledge/metaverse/" },
               { name: "ポートフォリオの作り方", href: "/knowledge/portfolio/" },
               { name: "40代エンジニアの転職", href: "/age/40s/" },
               { name: "転職エージェントの併用ガイド", href: "/knowledge/multiple-agents/" },

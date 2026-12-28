@@ -162,6 +162,7 @@ export default function SecondNewGradPage() {
           <h2 className="text-lg font-bold text-slate-800 mb-4">関連記事</h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
             {[
+              { name: "第二新卒の志望動機の組み立て方", href: "/knowledge/second-new-grad-motivation/" },
               { name: "SE→Web系エンジニア転職", href: "/career/se-to-web/" },
               { name: "自社開発企業への転職ガイド", href: "/purpose/jigyoukaihatsu/" },
               { name: "技術力を伸ばせる企業の選び方", href: "/purpose/growth/" },

@@ -361,6 +361,7 @@ export default function LinuxSkillPage() {
               { name: "ネットワークエンジニア転職ガイド", href: "/skill/network/" },
               { name: "AWS転職ガイド", href: "/skill/aws/" },
               { name: "LPIC資格ガイド", href: "/cert/lpic/" },
+              { name: "Linuxとは（カーネルとディストリビューション・サポート期限の一覧）", href: "/knowledge/linux/" },
               { name: "運用保守からインフラ・クラウドへの転向", href: "/career/support-to-infra/" },
               { name: "スキル別転職ガイド一覧", href: "/skill/" },
             ].map((item, i) => (

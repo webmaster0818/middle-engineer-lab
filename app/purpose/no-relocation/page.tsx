@@ -229,6 +229,7 @@ export default function NoRelocationPage() {
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
             {[
               { name: "フルリモート勤務ガイド", href: "/purpose/remote-full/" },
+              { name: "人事異動・転勤は断れる？（判例と条文）", href: "/knowledge/refuse-personnel-transfer/" },
               { name: "Uターン・Iターン×IT転職", href: "/purpose/uturnable/" },
               { name: "移住・地方移住可の求人ガイド", href: "/purpose/relocation-friendly/" },
               { name: "東京のITエンジニア求人", href: "/area/tokyo/" },

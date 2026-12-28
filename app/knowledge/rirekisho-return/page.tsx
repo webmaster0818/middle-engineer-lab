@@ -400,6 +400,7 @@ export default function RirekishoReturnPage() {
             <li>選考結果の連絡が届かない場合：<Link href="/knowledge/interview-result-waiting/" className="text-blue-600 hover:underline">面接結果が来ないときの対処法</Link></li>
             <li>履歴書の様式と書き方：<Link href="/knowledge/rirekisho-template/" className="text-blue-600 hover:underline">エンジニアの履歴書テンプレート</Link></li>
             <li>転職サイトに登録した情報の扱い：<Link href="/knowledge/job-site-privacy/" className="text-blue-600 hover:underline">転職活動は会社にバレる？</Link></li>
+            <li>同じ企業への複数応募・再応募：<Link href="/knowledge/same-company-reapply/" className="text-blue-600 hover:underline">同じ企業に再応募はできるか（15社・機関の公式FAQの比較）</Link></li>
             <li>ハローワークの紹介：<Link href="/knowledge/hello-work/" className="text-blue-600 hover:underline">ハローワークのIT転職での使い方</Link></li>
             <li>職業紹介事業者の制度：<Link href="/knowledge/recruitment-agency/" className="text-blue-600 hover:underline">人材紹介会社とは</Link></li>
           </ul>
