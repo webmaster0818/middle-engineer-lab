@@ -122,7 +122,7 @@ export default function DodaXVsRdsPage() {
               <tbody>{comparison.map((row, i) => (<tr key={i} className="hover:bg-slate-50 align-top"><td className="px-3 py-3 border border-slate-200 font-medium">{row.item}</td><td className="px-3 py-3 border border-slate-200">{row.a}</td><td className="px-3 py-3 border border-slate-200">{row.b}</td></tr>))}</tbody>
             </table>
           </div>
-          <p className="text-xs text-slate-500 mt-2">※ 規模・求人数・登録者数は2026年6月時点の公式または転職メディア集計値で、変動が大きく多くが二次情報です。dodaXの求人数は2026年5月時点、リクルートダイレクトスカウトの求人数は2026年2月時点の二次情報です。</p>
+          <p className="text-xs text-slate-500 mt-2">※ 規模・求人数・登録者数は2026年6月時点の公式または転職メディア集計値で、変動が大きく多くが二次情報です。dodaXの求人数（2026年6月時点）・ヘッドハンター数（2026年7月時点）は公式の表示、リクルートダイレクトスカウトの求人数は公式の検索件数（2026年12月24日確認）です。</p>
         </section>
 
         <section id="form" className="mb-12 scroll-mt-20">
