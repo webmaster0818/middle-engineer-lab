@@ -17,9 +17,10 @@ export const metadata: Metadata = {
 
 const toc = [
   { id: "summary", label: "要点（どんな人向けか）" },
-  { id: "basic", label: "基本データ表（2026年12月17日確認）" },
+  { id: "basic", label: "基本データ表（2026年12月31日確認）" },
   { id: "jobs", label: "公開求人677件の集計" },
   { id: "voices", label: "公式の体験談10件の集計" },
+  { id: "cases", label: "公式の転職事例2件の進み方" },
   { id: "strength", label: "特徴・強み" },
   { id: "good", label: "良い評判" },
   { id: "bad", label: "悪い評判と対処法" },
@@ -37,7 +38,7 @@ const basicData: [string, string][] = [
   ["許可番号", "有料職業紹介 13-ユ-308393"],
   ["対象", "ITエンジニア（SIer・SESから事業会社やITコンサルへの転職が中心）"],
   ["紹介先", "事業会社に特化。ITコンサルティングファームの求人も多数（公式）"],
-  ["求人数", "公式の案内は5,000件超。サイトで見られる公開求人は677件（当サイトが数えた件数）"],
+  ["求人数", "公式の案内は5,000件超（紹介できる企業は1,000社以上）。サイトで見られる公開求人は677件・52社（12月17日に当サイトが数えた件数。12月31日の件数表示も677件）"],
   ["求人の年収", "年収500万円以上の求人のみ（公式）"],
   ["実績", "利用者の95%が年収アップ、転職後1年以内の離職者ゼロを更新中（公式。集計した期間と人数の記載はありません）"],
   ["対応エリア", "首都圏（東京・神奈川・埼玉・千葉）が中心"],
@@ -56,7 +57,7 @@ const jobStats: [string, string][] = [
   ["求人を出している企業", "52社。DMM.com 83件、freee 47件、クラスメソッド 45件など上位4社で約3割"],
 ];
 
-// 公式「利用者の声」10件（本人申告・2026-12-17確認）
+// 公式「利用者の声」10件（本人申告・2026-12-31確認）
 const voices: [string, string, string][] = [
   ["49歳・男性", "ITエンジニア → ITコンサル", "800万→1,000万円"],
   ["48歳・女性", "デザイナー → ITコンサルタント", "1,200万→1,400万円"],
@@ -68,6 +69,15 @@ const voices: [string, string, string][] = [
   ["29歳・女性", "テストエンジニア → テスト設計者", "300万→380万円"],
   ["25歳・男性", "ITエンジニア → ITコンサル", "300万→500万円"],
   ["25歳・女性", "データアナリスト → CRMコンサルタント", "350万→460万円"],
+];
+
+// 公式「転職事例」2件（agent.tech-clips.com/cases/4452/・/4499/、2026-12-31確認）
+const cases: [string, string, string][] = [
+  ["相談時の仕事", "外資系SaaS企業のマーケティング（前職は広告代理店で業務改善・PMO）", "地方の受託開発会社のプロジェクトリーダー・PM"],
+  ["面談と練習", "面談3回（模擬面接では別の担当者が面接官役）", "キャリア面談2回と面接練習5回（約3週間・合計約3時間）"],
+  ["応募と書類選考", "4社に応募し、1社が通過", "10社以上に応募し、3分の1ほどが通過"],
+  ["内定までの期間", "約3か月", "約半年（うち数か月は本人が検討した期間）"],
+  ["転職先", "独立系コンサルティング会社（シニアコンサルタント）", "実行支援型のITコンサルティング会社（コンサルタント）"],
 ];
 
 const goodReviews = [
@@ -95,7 +105,7 @@ const badReviews = [
   {
     title: "連絡が遅い・対応が冷たいと感じた（4本中3本）",
     body: "「書類の提出前に1週間以上連絡がなかった」「経歴から転職は難しいとほのめかされ、その後のサポートが減った」という声が引用されています。",
-    cope: "初回の連絡で、希望する連絡手段と時間帯、次の連絡の期日を決めておくと、行き違いを減らせます。",
+    cope: "初回の連絡で、希望する連絡手段と時間帯、次の連絡の期日を決めておくと、行き違いを減らせます。申し込みから1週間たっても連絡がない場合は、入力した電話番号やメールアドレスの誤りが考えられるため、公式サイトはもう一度申し込むよう案内しています。",
   },
   {
     title: "未経験や経験の浅い人は紹介を受けにくい（4本中3本）",
@@ -177,6 +187,14 @@ const faqs = [
     a: "公式サイトは、希望する連絡手段と時間帯を初回に聞き、その範囲で連絡すると説明しています。評判記事では、連絡の多さよりも連絡が遅いという不満が引用されています。",
   },
   {
+    q: "申し込んだのに連絡が来ないときはどうすればよいですか？",
+    a: "公式サイトは、入力した電話番号やメールアドレスが間違っている可能性があるとして、もう一度申し込むよう案内しています（2026年12月31日確認）。",
+  },
+  {
+    q: "内定までの期間と応募数の目安はどのくらいですか？",
+    a: "公式サイトが公開している転職事例2件では、4社に応募して約3か月、10社以上に応募して約半年（うち数か月は本人が検討した期間）で内定しています。書類選考の通過は、4社中1社と、10社以上のうち3分の1ほどでした（2026年12月31日確認）。2件だけの事例のため、目安としてお考えください。",
+  },
+  {
     q: "他社と併用してもいいですか？",
     a: "公式サイトは併用して構わないと案内しています。同じ企業への重複応募だけ避けるよう求めています。",
   },
@@ -222,13 +240,13 @@ export default function TechClipsReview() {
           TechClipsエージェントの評判・口コミ【30代・40代エンジニア向け】
         </h1>
         <p className="text-slate-500 text-sm mb-6">
-          最終更新: 2026年12月17日 ｜ 公開求人677件・公式の体験談10件・評判記事4本で検証
+          最終更新: 2026年12月31日 ｜ 公開求人677件・公式の体験談10件と転職事例2件・評判記事4本で検証
         </p>
         <p className="text-slate-600 text-sm leading-relaxed mb-4">
           TechClips（テッククリップス）エージェントは、担当者が現役エンジニアで技術の話が通じる点が評価されている、<span className="font-bold">ITエンジニア専門の転職エージェント</span>です。不満で最も多いのは、求人が東京・首都圏に集中していることです。当サイトが公開求人677件をすべて確認したところ、勤務地は東京都が671件、記載なしが6件でした。東京都内で事業会社やITコンサルへ移りたい経験者に向いています。
         </p>
         <DataNote
-          surveyedAt="2026年12月17日"
+          surveyedAt="2026年12月31日（公開求人の集計と評判記事は12月17日）"
           sources={[
             "TechClipsエージェント公式サイト（公開求人・利用者の声・サービス紹介）",
             "notari株式会社",
@@ -268,7 +286,7 @@ export default function TechClipsReview() {
 
         {/* 基本データ */}
         <section id="basic" className="mb-10 scroll-mt-20">
-          <h2 className="text-xl font-bold text-slate-800 mb-4">基本データ表（2026年12月17日確認）</h2>
+          <h2 className="text-xl font-bold text-slate-800 mb-4">基本データ表（2026年12月31日確認）</h2>
           <div className="bg-slate-50 rounded-xl border border-slate-200 overflow-hidden">
             <table className="w-full text-sm">
               <tbody>
@@ -284,7 +302,7 @@ export default function TechClipsReview() {
             </table>
           </div>
           <p className="text-xs text-slate-400 mt-2">
-            ※<a href="https://agent.tech-clips.com/services/aboutagent/" target="_blank" rel="nofollow noopener" className="underline">公式サイトのサービス紹介</a>・<a href="https://notari.co.jp/" target="_blank" rel="nofollow noopener" className="underline">運営会社のサイト</a>で2026年12月17日に確認しました。
+            ※<a href="https://agent.tech-clips.com/services/aboutagent/" target="_blank" rel="nofollow noopener" className="underline">公式サイトのサービス紹介</a>・<a href="https://notari.co.jp/" target="_blank" rel="nofollow noopener" className="underline">運営会社のサイト</a>で2026年12月31日に確認しました。
           </p>
         </section>
 
@@ -318,7 +336,7 @@ export default function TechClipsReview() {
         <section id="voices" className="mb-10 scroll-mt-20">
           <h2 className="text-xl font-bold text-slate-800 mb-4">公式の体験談10件で年収はどう変わったか</h2>
           <p className="text-sm text-slate-600 leading-relaxed mb-4">
-            公式サイトの<a href="https://agent.tech-clips.com/voices/" target="_blank" rel="nofollow noopener" className="text-petrol hover:underline">利用者の声</a>に載っている10件を、年齢の高い順に並べました（2026年12月17日確認）。
+            公式サイトの<a href="https://agent.tech-clips.com/voices/" target="_blank" rel="nofollow noopener" className="text-petrol hover:underline">利用者の声</a>に載っている10件を、年齢の高い順に並べました（2026年12月31日確認）。
           </p>
           <div className="bg-slate-50 rounded-xl border border-slate-200 overflow-hidden mb-4">
             <table className="w-full text-sm">
@@ -345,6 +363,40 @@ export default function TechClipsReview() {
           </p>
         </section>
 
+        {/* 公式の転職事例 */}
+        <section id="cases" className="mb-10 scroll-mt-20">
+          <h2 className="text-xl font-bold text-slate-800 mb-4">公式の転職事例2件でわかる面談と選考の進み方</h2>
+          <p className="text-sm text-slate-600 leading-relaxed mb-4">
+            公式サイトは、実際の面談をもとにした<a href="https://agent.tech-clips.com/cases/" target="_blank" rel="nofollow noopener" className="text-petrol hover:underline">転職事例</a>も公開しています。2026年12月31日時点で載っている2件から、面談の回数・応募数・期間を当サイトで整理しました。
+          </p>
+          <div className="bg-slate-50 rounded-xl border border-slate-200 overflow-x-auto mb-4">
+            <table className="w-full text-sm">
+              <thead>
+                <tr className="bg-slate-100 text-slate-700">
+                  <th className="px-3 py-2 text-left font-medium min-w-[5.5rem]">項目</th>
+                  <th className="px-3 py-2 text-left font-medium">30代後半・男性</th>
+                  <th className="px-3 py-2 text-left font-medium">20代後半・男性</th>
+                </tr>
+              </thead>
+              <tbody>
+                {cases.map(([a, b, c], i) => (
+                  <tr key={i} className={i % 2 === 0 ? "bg-white" : "bg-slate-50"}>
+                    <th scope="row" className="px-3 py-3 text-left font-medium text-slate-700 border-b border-slate-200 align-top">{a}</th>
+                    <td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">{b}</td>
+                    <td className="px-3 py-3 text-slate-600 border-b border-slate-200 align-top">{c}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="text-sm text-slate-600 leading-relaxed mb-3">
+            2件とも内定に至った事例ですが、書類選考で見送りになった応募のほうが多く、書類を通過したのは4社中1社と、10社以上のうち3分の1ほどでした。応募先を数社に絞り込みすぎず、期間は3か月から半年を見込んでおくと計画を立てやすくなります。
+          </p>
+          <p className="text-sm text-slate-600 leading-relaxed">
+            転職後の年収は、2件とも記載がありません。公式サイトは、個人が特定されないよう年齢・居住地・企業名・経歴の一部・日程を変更していると説明しています。運営会社が選んだ事例のため、利用者全体の傾向を示すものではありません。
+          </p>
+        </section>
+
         {/* 強み */}
         <section id="strength" className="mb-10 scroll-mt-20">
           <h2 className="text-xl font-bold text-slate-800 mb-4">TechClipsエージェントの特徴・強み</h2>
@@ -364,7 +416,7 @@ export default function TechClipsReview() {
             <div className="bg-petrol-soft rounded-lg p-5">
               <h3 className="font-bold text-blue-800 mb-2">3. 転職するか決めていない段階でも相談できる</h3>
               <p className="text-sm text-petrol-deep">
-                公式サイトは、キャリア設計の相談だけの申し込みも受け付けており、今の会社に残る結論になっても構わないとしています。
+                公式サイトは、キャリア設計の相談だけの申し込みも受け付けており、今の会社に残る結論になっても構わないとしています。公式の転職事例にも、最初の面談では求人を紹介せず、本人が数か月考えてから応募を始めた例があります。
               </p>
             </div>
           </div>
