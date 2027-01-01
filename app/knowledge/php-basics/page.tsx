@@ -33,7 +33,7 @@ const faqs = [
   },
   {
     q: "PHPの最新版はいくつですか？",
-    a: "2026年11月26日時点の最新版は8.6.0（2026年11月19日公開）です。公式のサポート表では、8.4・8.5・8.6が通常のサポート中、8.2と8.3はセキュリティ修正のみの期間です。8.2のセキュリティ修正は2026年12月31日で終わります。",
+    a: "2027年1月1日時点の最新版は8.6.1（2026年12月17日公開）です。公式のサポート表では、8.5・8.6が通常のサポート中、8.3と8.4はセキュリティ修正のみの期間です。8.2は2026年12月31日でサポートが終了しました（最後の版は8.2.37）。",
   },
   {
     q: "PHPの変数はどう書きますか？",
@@ -51,17 +51,17 @@ const faqs = [
 
 const versionRows = [
   { v: "8.1", first: "2021年11月25日", active: "—", security: "2025年12月31日", latest: "8.1.34", status: "サポート終了" },
-  { v: "8.2", first: "2022年12月8日", active: "2024年12月31日", security: "2026年12月31日", latest: "8.2.36", status: "セキュリティ修正のみ" },
-  { v: "8.3", first: "2023年11月23日", active: "2025年12月31日", security: "2027年12月31日", latest: "8.3.37", status: "セキュリティ修正のみ" },
-  { v: "8.4", first: "2024年11月21日", active: "2026年12月31日", security: "2028年12月31日", latest: "8.4.28", status: "通常のサポート" },
-  { v: "8.5", first: "2025年11月20日", active: "2027年12月31日", security: "2029年12月31日", latest: "8.5.13", status: "通常のサポート" },
-  { v: "8.6", first: "2026年11月19日", active: "2028年12月31日", security: "2030年12月31日", latest: "8.6.0", status: "通常のサポート" },
+  { v: "8.2", first: "2022年12月8日", active: "2024年12月31日", security: "2026年12月31日", latest: "8.2.37（最終）", status: "サポート終了" },
+  { v: "8.3", first: "2023年11月23日", active: "2025年12月31日", security: "2027年12月31日", latest: "8.3.38", status: "セキュリティ修正のみ" },
+  { v: "8.4", first: "2024年11月21日", active: "2026年12月31日", security: "2028年12月31日", latest: "8.4.29", status: "セキュリティ修正のみ" },
+  { v: "8.5", first: "2025年11月20日", active: "2027年12月31日", security: "2029年12月31日", latest: "8.5.14", status: "通常のサポート" },
+  { v: "8.6", first: "2026年11月19日", active: "2028年12月31日", security: "2030年12月31日", latest: "8.6.1", status: "通常のサポート" },
 ];
 
 const w3Rows = [
   { v: "8.3", pct: "35.8％", note: "セキュリティ修正のみ" },
-  { v: "8.2", pct: "24.7％", note: "セキュリティ修正のみ（2026年12月31日まで）" },
-  { v: "8.4", pct: "13.7％", note: "通常のサポート" },
+  { v: "8.2", pct: "24.7％", note: "サポート終了（2026年12月31日）" },
+  { v: "8.4", pct: "13.7％", note: "セキュリティ修正のみ" },
   { v: "8.1", pct: "12.2％", note: "サポート終了" },
   { v: "8.5", pct: "8.9％", note: "通常のサポート" },
   { v: "8.0", pct: "4.7％", note: "サポート終了" },
@@ -98,7 +98,7 @@ export default function PhpBasicsPage() {
         <h1 className="text-2xl md:text-3xl font-bold text-slate-800 mb-4">
           PHPの基礎｜変数・配列・if・foreach・関数の書き方と、8.2〜8.6のサポート期限・利用状況
         </h1>
-        <p className="text-slate-500 text-sm mb-6">最終更新: 2026年11月26日 | 公式資料の確認日: 2026年11月26日</p>
+        <p className="text-slate-500 text-sm mb-6">最終更新: 2027年1月1日 | 公式資料の確認日: 2026年11月26日（php.net のサポート表・リリース履歴は2027年1月1日）</p>
 
         <section className="max-w-3xl mx-auto px-4 pt-2 pb-4">
           <div className="bg-petrol-soft border-l-4 border-petrol-deep rounded-r-xl p-6">
@@ -107,8 +107,8 @@ export default function PhpBasicsPage() {
               <strong>PHPは、Web開発に適したオープンソースの汎用スクリプト言語です。変数は「$」で始め、配列は「[]」、条件分岐は「if」、繰り返しは「foreach」、関数は「function」で書きます（公式マニュアル）。</strong>
             </p>
             <ul className="text-sm leading-7 text-slate-700 space-y-1.5">
-              <li>・2026年11月26日時点の最新版は8.6.0（2026年11月19日公開）です</li>
-              <li>・8.2のセキュリティ修正は2026年12月31日で終わります</li>
+              <li>・2027年1月1日時点の最新版は8.6.1（2026年12月17日公開）です</li>
+              <li>・8.2は2026年12月31日でサポートが終了し、8.4は同日からセキュリティ修正のみの期間に入りました</li>
               <li>・サーバー側の言語がわかるWebサイトの67.9％がPHPを使っています（W3Techs）</li>
             </ul>
           </div>
@@ -231,7 +231,7 @@ foreach ($members as $name => $salary) {
                   <th className={th}>通常のサポート</th>
                   <th className={th}>セキュリティ修正</th>
                   <th className={th}>最新の版</th>
-                  <th className={th}>11月26日の状況</th>
+                  <th className={th}>2027年1月1日の状況</th>
                 </tr>
               </thead>
               <tbody>
@@ -248,7 +248,7 @@ foreach ($members as $name => $salary) {
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-slate-500 mt-2">出典：php.net「Supported Versions」「Unsupported Branches」、リリース履歴（8.2.36〜8.6.0はいずれも2026年11月19日公開、8.1.34は2025年12月18日公開）。確認日2026年11月26日。</p>
+          <p className="text-xs text-slate-500 mt-2">出典：php.net「Supported Versions」「Unsupported Branches」、リリース履歴（8.2.37・8.3.38・8.4.29・8.5.14・8.6.1はいずれも2026年12月17日公開、8.1.34は2025年12月18日公開）。確認日2027年1月1日。</p>
           <p className="text-slate-600 leading-relaxed mt-4">
             8.6.0では、部分適用（Partial Function Application）、readonlyプロパティの既定値、clamp()関数などが追加されたと公式に発表されています。これから学ぶ場合は、通常のサポート期間中の8.4以降を使うと、学習中にサポートが終わる心配がありません。
           </p>
@@ -266,7 +266,7 @@ foreach ($members as $name => $salary) {
                 <tr>
                   <th className={th}>バージョン</th>
                   <th className={`${th} text-right`}>PHP 8のサイトに占める割合</th>
-                  <th className={th}>サポート状況（php.net）</th>
+                  <th className={th}>サポート状況（php.net・2027年1月1日）</th>
                 </tr>
               </thead>
               <tbody>
@@ -282,7 +282,7 @@ foreach ($members as $name => $salary) {
           </div>
           <p className="text-xs text-slate-500 mt-2">出典：W3Techs「Usage statistics of PHP Version 8」（2026年11月26日確認）、php.net「Supported Versions」。W3Techsは同社が調べたWebサイトの集計で、日本のサイトだけの数値ではありません。</p>
           <p className="text-slate-600 leading-relaxed mt-4 mb-6">
-            サポートが終わった8.0と8.1を足すと、PHP 8のサイトの16.9％になります。2026年12月31日には8.2（24.7％）のセキュリティ修正も終わるため、2027年1月時点で今のままなら、PHP 8のサイトの41.6％がサポート外のバージョンで動くことになります（いずれも当サイト算出）。PHPの求人では、新規開発だけでなく、こうしたバージョンアップの作業も多いと考えられます。
+            サポートが終わった8.0と8.1を足すと、PHP 8のサイトの16.9％になります。2026年12月31日には8.2（24.7％）のセキュリティ修正も終わったため、11月26日時点の割合のままなら、PHP 8のサイトの41.6％がサポート外のバージョンで動いていることになります（いずれも当サイト算出）。PHPの求人では、新規開発だけでなく、こうしたバージョンアップの作業も多いと考えられます。
           </p>
           <h3 className="font-bold text-slate-800 mb-2">開発者調査での利用率</h3>
           <div className="overflow-x-auto">

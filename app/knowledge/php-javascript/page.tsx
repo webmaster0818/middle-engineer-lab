@@ -74,7 +74,7 @@ export default function PhpJavascriptPage() {
 
       <article className="max-w-4xl mx-auto px-4 py-10">
         <h1 className="text-2xl md:text-3xl font-bold text-slate-800 mb-4">PHPとJavaScriptの違いは？同じ処理の実行結果で比較</h1>
-        <p className="text-slate-500 text-sm mb-6">最終更新: 2026年12月31日 | 公式資料の確認日: 2026年12月31日</p>
+        <p className="text-slate-500 text-sm mb-6">最終更新: 2027年1月1日 | 公式資料の確認日: 2026年12月31日（PHPのサポート期限は2027年1月1日）</p>
 
         <section className="max-w-3xl mx-auto px-4 pt-2 pb-4">
           <div className="bg-petrol-soft border-l-4 border-petrol-deep rounded-r-xl p-6">
@@ -222,15 +222,15 @@ for (const j of hit) {
                 <tr><th className="border border-slate-200 px-3 py-2 text-left">版</th><th className="border border-slate-200 px-3 py-2 text-left">通常の修正</th><th className="border border-slate-200 px-3 py-2 text-left">セキュリティ修正</th></tr>
               </thead>
               <tbody>
-                <tr><td className="border border-slate-200 px-3 py-2">8.2</td><td className="border border-slate-200 px-3 py-2">終了</td><td className="border border-slate-200 px-3 py-2">2026年12月31日まで</td></tr>
+                <tr><td className="border border-slate-200 px-3 py-2">8.2</td><td className="border border-slate-200 px-3 py-2">終了</td><td className="border border-slate-200 px-3 py-2">終了（2026年12月31日）</td></tr>
                 <tr><td className="border border-slate-200 px-3 py-2">8.3</td><td className="border border-slate-200 px-3 py-2">終了</td><td className="border border-slate-200 px-3 py-2">2027年12月31日まで</td></tr>
-                <tr><td className="border border-slate-200 px-3 py-2">8.4</td><td className="border border-slate-200 px-3 py-2">2026年12月31日まで</td><td className="border border-slate-200 px-3 py-2">2028年12月31日まで</td></tr>
+                <tr><td className="border border-slate-200 px-3 py-2">8.4</td><td className="border border-slate-200 px-3 py-2">終了（2026年12月31日）</td><td className="border border-slate-200 px-3 py-2">2028年12月31日まで</td></tr>
                 <tr><td className="border border-slate-200 px-3 py-2">8.5</td><td className="border border-slate-200 px-3 py-2">2027年12月31日まで</td><td className="border border-slate-200 px-3 py-2">2029年12月31日まで</td></tr>
                 <tr><td className="border border-slate-200 px-3 py-2">8.6（2026年11月19日公開）</td><td className="border border-slate-200 px-3 py-2">2028年12月31日まで</td><td className="border border-slate-200 px-3 py-2">2030年12月31日まで</td></tr>
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-slate-500 mt-2 mb-4">出典：PHP公式「Supported Versions」（2026年12月31日確認）。</p>
+          <p className="text-xs text-slate-500 mt-2 mb-4">出典：PHP公式「Supported Versions」（2027年1月1日確認）。</p>
           <p className="text-slate-600 leading-relaxed mb-4">
             ブラウザで動くJavaScriptは、利用者のブラウザの版によって使える機能が変わります。サーバーで動かす場合は、Node.jsのサポート期限を確認します。
           </p>

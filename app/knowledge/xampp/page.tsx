@@ -49,7 +49,7 @@ const faqs = [
   },
   {
     q: "XAMPPのPHPはどの版を選べばよいですか？",
-    a: "2026年12月28日時点では8.2・8.3・8.4・8.5・8.6の5系統が配布されています。PHP 8.2は2026年12月31日でセキュリティサポートが終了するため、新しく始める場合は、使うフレームワークが対応している範囲で、サポート期間の長い系統を選ぶのが目安です。",
+    a: "2026年12月28日時点では8.2・8.3・8.4・8.5・8.6の5系統が配布されています。PHP 8.2は2026年12月31日でセキュリティサポートが終了したため、新しく始める場合は、使うフレームワークが対応している範囲で、サポート期間の長い系統を選ぶのが目安です。",
   },
   {
     q: "Appleシリコン（M1以降）のMacで使えますか？",
@@ -82,7 +82,7 @@ export default function XamppPage() {
 
       <article className="max-w-4xl mx-auto px-4 py-10">
         <h1 className="text-2xl md:text-3xl font-bold text-slate-800 mb-4">XAMPPとは？同梱ソフトの版とサポート期限、本番で使えない理由を公式情報で解説</h1>
-        <p className="text-slate-500 text-sm mb-6">最終更新: 2026年12月28日 | 公式情報の確認日: 2026年12月28日</p>
+        <p className="text-slate-500 text-sm mb-6">最終更新: 2027年1月1日 | 公式情報の確認日: 2026年12月28日（PHPのサポート状況は2027年1月1日）</p>
 
         <section className="max-w-3xl mx-auto px-4 pt-2 pb-4">
           <div className="bg-petrol-soft border-l-4 border-petrol-deep rounded-r-xl p-6">
@@ -93,7 +93,7 @@ export default function XamppPage() {
             <ul className="text-sm leading-7 text-slate-700 space-y-1.5">
               <li>・公式FAQは「本番利用ではなく開発環境専用」と説明しています。初期状態ではデータベースの管理者にパスワードがありません</li>
               <li>・当サイトが同梱物のサポート期限を照合したところ、Apache・MariaDB・phpMyAdminはサポート中でした。一方、OpenSSL 3.6は2026年11月1日に、Windows版のTomcat 8.5は2024年3月31日にサポートが終了していました</li>
-              <li>・PHP 8.2系のXAMPPは、PHP本体のセキュリティサポートが2026年12月31日に終了します</li>
+              <li>・PHP 8.2系のXAMPPは、PHP本体のセキュリティサポートが2026年12月31日に終了しました</li>
             </ul>
           </div>
         </section>
@@ -192,9 +192,9 @@ export default function XamppPage() {
               <tbody>
                 <tr><td className="border border-slate-200 px-3 py-2">Apache</td><td className="border border-slate-200 px-3 py-2">2.4.72</td><td className="border border-slate-200 px-3 py-2">2.4系の最新版（2026年12月9日公開）</td><td className="border border-slate-200 px-3 py-2">2.4系は継続中（期限の公表なし）</td><td className="border border-slate-200 px-3 py-2 text-right">－</td></tr>
                 <tr><td className="border border-slate-200 px-3 py-2">MariaDB</td><td className="border border-slate-200 px-3 py-2">10.11.20</td><td className="border border-slate-200 px-3 py-2">長期サポート版（LTS）</td><td className="border border-slate-200 px-3 py-2">2028年2月16日</td><td className="border border-slate-200 px-3 py-2 text-right">415日</td></tr>
-                <tr className="bg-petrol-soft font-medium"><td className="border border-slate-200 px-3 py-2">PHP 8.2系</td><td className="border border-slate-200 px-3 py-2">8.2.37</td><td className="border border-slate-200 px-3 py-2">セキュリティ修正のみ</td><td className="border border-slate-200 px-3 py-2">2026年12月31日</td><td className="border border-slate-200 px-3 py-2 text-right">3日</td></tr>
+                <tr className="bg-petrol-soft font-medium"><td className="border border-slate-200 px-3 py-2">PHP 8.2系</td><td className="border border-slate-200 px-3 py-2">8.2.37</td><td className="border border-slate-200 px-3 py-2">サポート終了（2026年12月31日）</td><td className="border border-slate-200 px-3 py-2">2026年12月31日</td><td className="border border-slate-200 px-3 py-2 text-right">3日</td></tr>
                 <tr><td className="border border-slate-200 px-3 py-2">PHP 8.3系</td><td className="border border-slate-200 px-3 py-2">8.3.38</td><td className="border border-slate-200 px-3 py-2">セキュリティ修正のみ</td><td className="border border-slate-200 px-3 py-2">2027年12月31日</td><td className="border border-slate-200 px-3 py-2 text-right">368日</td></tr>
-                <tr><td className="border border-slate-200 px-3 py-2">PHP 8.4系</td><td className="border border-slate-200 px-3 py-2">8.4.29</td><td className="border border-slate-200 px-3 py-2">通常のサポート中（2026年12月31日まで）</td><td className="border border-slate-200 px-3 py-2">2028年12月31日</td><td className="border border-slate-200 px-3 py-2 text-right">734日</td></tr>
+                <tr><td className="border border-slate-200 px-3 py-2">PHP 8.4系</td><td className="border border-slate-200 px-3 py-2">8.4.29</td><td className="border border-slate-200 px-3 py-2">セキュリティ修正のみ（2027年1月1日から）</td><td className="border border-slate-200 px-3 py-2">2028年12月31日</td><td className="border border-slate-200 px-3 py-2 text-right">734日</td></tr>
                 <tr><td className="border border-slate-200 px-3 py-2">PHP 8.5系</td><td className="border border-slate-200 px-3 py-2">8.5.14</td><td className="border border-slate-200 px-3 py-2">通常のサポート中（2027年12月31日まで）</td><td className="border border-slate-200 px-3 py-2">2029年12月31日</td><td className="border border-slate-200 px-3 py-2 text-right">1,099日</td></tr>
                 <tr><td className="border border-slate-200 px-3 py-2">PHP 8.6系</td><td className="border border-slate-200 px-3 py-2">8.6.1</td><td className="border border-slate-200 px-3 py-2">通常のサポート中（2028年12月31日まで）</td><td className="border border-slate-200 px-3 py-2">2030年12月31日</td><td className="border border-slate-200 px-3 py-2 text-right">1,464日</td></tr>
                 <tr><td className="border border-slate-200 px-3 py-2">phpMyAdmin</td><td className="border border-slate-200 px-3 py-2">5.2.3</td><td className="border border-slate-200 px-3 py-2">公式の現行版（2025年10月8日公開）</td><td className="border border-slate-200 px-3 py-2">期限の公表なし</td><td className="border border-slate-200 px-3 py-2 text-right">－</td></tr>
