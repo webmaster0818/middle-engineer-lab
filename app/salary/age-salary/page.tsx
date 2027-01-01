@@ -5,9 +5,9 @@ import Breadcrumb from "@/components/Breadcrumb";
 import ArticleJsonLd from "@/components/ArticleJsonLd";
 import DataNote from "@/components/DataNote";
 
-const PAGE_TITLE = "年代別エンジニア年収・転職難易度 早見表【30代・40代・50代】2026年";
+const PAGE_TITLE = "ITエンジニアの年代別年収 早見表｜20代は推定363万〜485万円・30代〜50代の転職難易度【2026年】";
 const PAGE_DESC =
-  "ITエンジニアの年代別の平均年収（公表値）と、転職難易度・狙える年収レンジ・年代ごとの進め方を1つの早見表で比較します。30代・40代・50代のミドルエンジニアが、自分の年齢で何を強みに転職すべきかが分かります。";
+  "ITエンジニアの年代別の平均年収（公表値）と、転職難易度・狙える年収レンジ・年代ごとの進め方を1つの早見表で比較します。20代の推定年収（令和7年賃金構造基本統計調査）も掲載しています。30代・40代・50代のミドルエンジニアが、自分の年齢で何を強みに転職すべきかが分かります。";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/salary/age-salary/" },
@@ -54,12 +54,22 @@ export default function AgeSalaryPage() {
       <Breadcrumb items={[{ name: "ホーム", href: "/" }, { name: "年収データ", href: "/salary/company-ranking/" }, { name: "年代別年収・難易度" }]} />
 
       <article className="max-w-4xl mx-auto px-4 py-10">
-        <h1 className="text-2xl md:text-3xl font-bold text-slate-800 mb-4">年代別 エンジニア年収・転職難易度 早見表【30代・40代・50代】</h1>
+        <h1 className="text-2xl md:text-3xl font-bold text-slate-800 mb-4">年代別 ITエンジニア年収・転職難易度 早見表【20代・30代・40代・50代】</h1>
         <p className="text-slate-600 leading-relaxed mb-4">
           ITエンジニアの<strong>年代別の平均年収（公表値）</strong>と、<strong>転職難易度・狙える年収レンジ・年代ごとの進め方</strong>を1つの早見表にまとめました。「自分の年齢で、何を強みにどのレンジを狙えるか」を、ミドル（30代・40代・50代）の視点で整理しています。
         </p>
+        <div className="bg-petrol-soft border-l-4 border-petrol-deep rounded-r-xl p-5 mb-6">
+          <h2 className="text-lg font-bold text-slate-900 mb-2">20代のITエンジニアの年収は推定363.0万〜484.7万円です</h2>
+          <ul className="text-sm leading-7 text-slate-700 space-y-1">
+            <li>・<strong>20〜24歳：推定363.0万円</strong>（月のきまって支給する現金給与額27.26万円×12＋年間賞与35.88万円）</li>
+            <li>・<strong>25〜29歳：推定484.7万円</strong>（同33.21万円×12＋年間賞与86.19万円）</li>
+            <li>・20代をまとめると、労働者数で重みをつけた平均は<strong>約440万円</strong>です（当サイト計算）。20代はソフトウェア作成者全体（約81.8万人）の約36％を占めます。</li>
+            <li>・20代前半から後半にかけて約122万円上がり、特に賞与が約2.4倍に増えます。30〜34歳は推定559.5万円です。</li>
+          </ul>
+          <p className="text-xs text-slate-500 mt-2">出典：厚生労働省「令和7年賃金構造基本統計調査」職種（小分類）第5表「ソフトウェア作成者」男女計・企業規模計（10人以上）・一般労働者（<a href="https://www.e-stat.go.jp/stat-search/files?stat_infid=000040421120" target="_blank" rel="noopener noreferrer" className="underline">e-Stat</a>・2026年3月24日公開・2027年1月1日確認）。推定年収は当サイトの計算で、残業代を含む平均値です。20代全般の年収は<Link href="/knowledge/average-income-25/" className="text-petrol underline">25歳の平均年収</Link>でも解説しています。</p>
+        </div>
         <DataNote surveyedAt="2026年12月" sources={["レバテック公表 年代別平均年収", "厚生労働省 job tag", "doda 平均年収ランキング（2024年9月〜2025年8月）"]} />
-        <p className="text-slate-500 text-sm mb-8">最終更新: 2026年12月16日｜平均年収は公表値の参考レンジです。同年代でも企業・職種・スキルでレンジは大きく変わります。</p>
+        <p className="text-slate-500 text-sm mb-8">最終更新: 2027年1月1日｜平均年収は公表値の参考レンジです。同年代でも企業・職種・スキルでレンジは大きく変わります。</p>
 
         <section className="mb-12">
           <h2 className="text-xl font-bold text-slate-800 mb-4">年代別 年収・転職難易度 比較表</h2>
