@@ -112,12 +112,13 @@ export default function SakuraInternetCompanyPage() {
 
       <article className="max-w-4xl mx-auto px-4 py-10">
         <h1 className="text-2xl md:text-3xl font-bold text-slate-800 mb-4">さくらインターネットのエンジニア年収と転職ガイド【2026年12月】</h1>
-        <p className="text-slate-500 text-sm mb-4">最終更新: 2026年12月 | データセンター・クラウドを自社運営するインフラ企業のエンジニア採用</p>
+        <p className="text-slate-500 text-sm mb-4">最終更新: 2027年1月 | データセンター・クラウドを自社運営するインフラ企業のエンジニア採用</p>
 
         {/* 直答box (P0/company年収) */}
         <div className="bg-petrol-soft border-l-4 border-petrol-deep rounded-r-xl p-6 mb-6">
           <h2 className="text-lg font-bold text-slate-900 mb-2">【直答】さくらインターネットの年収は？</h2>
           <p className="text-sm leading-7 text-slate-700 mb-3"><strong>エンジニアの募集年収は580万〜1,600万円です（公式採用ページのエンジニア系48件・2026年12月16日に当サイト集計）。全社員の平均年収は741万円です（2026年3月期 有価証券報告書・平均年齢40.3歳）。</strong></p>
+          <p className="text-sm leading-7 text-slate-700 mb-3">同年代のエンジニアの公的統計と比べると、平均年齢40.3歳に近い40〜44歳の「ソフトウェア作成者」の推定年収は686.3万円で、さくらインターネットの全社員平均741万円はこれより約55万円高い水準です（当サイト計算）。会社の値は職種を問わない全社員平均、統計は企業規模10人以上の一般労働者の平均で、集計の範囲が異なる目安の比較です（出典：厚生労働省「令和7年賃金構造基本統計調査」職種別第5表・<a href="https://www.e-stat.go.jp/stat-search/files?stat_infid=000040421120" target="_blank" rel="noopener noreferrer" className="underline">e-Stat</a>・2027年1月1日確認。推定年収＝きまって支給する現金給与額×12＋年間賞与。<Link href="/salary/age-salary/" className="underline">年代別の早見表</Link>）。</p>
           <ul className="text-sm leading-7 text-slate-700 space-y-1.5"><li>・エンジニア系の募集48件のうち、年収の下限が700万円以上の求人は40件、上限が1,600万円の求人は28件です（<a href="#job-salary" className="text-petrol underline">職種別の表</a>）。</li><li>・平均年間給与 741万円です（2026年3月期 有価証券報告書）。技術職に限らない全社員平均です。</li><li>・推移は2024年3月期614万円→2025年3月期700万円→2026年3月期741万円と2年で120万円超上昇しています（各期 有価証券報告書）。</li><li>・平均年間給与の対前事業年度増減率は+5.8%、平均勤続年数は7.04年です。従業員は1年で117名増え、有価証券報告書では増加の理由を「エンジニア、営業・マーケティング人材の採用を強化したこと」と説明しています。</li><li>・同じインフラ系のIIJ（インターネットイニシアティブ）の全社員平均は747万円（2026年3月期）で、さくらインターネットとほぼ同水準です。</li><li>・専門性の高いインフラ・SREポジションでは全社平均と異なる水準が提示される場合があり、実額は個別求人・面談で確認が必要です。</li></ul>
         </div>
 

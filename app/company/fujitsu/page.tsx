@@ -124,19 +124,19 @@ export default function FujitsuCompanyPage() {
 
       <article className="max-w-4xl mx-auto px-4 py-10">
         <h1 className="text-2xl md:text-3xl font-bold text-slate-800 mb-4">富士通のエンジニア年収と転職ガイド【2026年12月】</h1>
-        <p className="text-slate-500 text-sm mb-2">最終更新: 2026年12月 | DX推進と最先端コンピューティングの総合ITベンダー</p>
+        <p className="text-slate-500 text-sm mb-2">最終更新: 2027年1月 | DX推進と最先端コンピューティングの総合ITベンダー</p>
 
         {/* 直答box (P0/company年収) */}
         <div className="bg-petrol-soft border-l-4 border-petrol-deep rounded-r-xl p-6 mb-6">
           <h2 className="text-lg font-bold text-slate-900 mb-2">【直答】富士通の年収は？</h2>
           <p className="text-sm leading-7 text-slate-700 mb-3"><strong>富士通株式会社の平均年収は1,012万円です（2026年3月期 有価証券報告書・全社員平均、平均年齢42.7歳）。</strong></p>
-          <ul className="text-sm leading-7 text-slate-700 space-y-1.5"><li>・平均年収 1,012万円です（2026年3月期 有価証券報告書）。前期の929万円から80万円超増え、全社員平均で1,000万円台に到達しました。エンジニア職個別の年収レンジを示すものではありません。</li><li>・有価証券報告書の原数値は平均年間給与10,122,665円・平均年齢42.7歳・平均勤続年数17.6年・従業員数32,224人で、平均年間給与は前事業年度比9.0%の増加です（2026年3月31日現在・提出会社）。</li><li>・子会社の<strong>富士通Japan株式会社の平均年収は公表されていません</strong>（<a href="#fujitsu-japan" className="underline">詳しくはこちら</a>）。</li><li>・ジョブ型人材マネジメントを採用しており、職務・等級により金額に幅があります。</li><li>・エンジニア職の実際の提示額は求人票（ジョブディスクリプション）・オファーで確認が必要です。</li></ul>
+          <ul className="text-sm leading-7 text-slate-700 space-y-1.5"><li>・平均年収 1,012万円です（2026年3月期 有価証券報告書）。前期の929万円から80万円超増え、全社員平均で1,000万円台に到達しました。エンジニア職個別の年収レンジを示すものではありません。</li><li>・有価証券報告書の原数値は平均年間給与10,122,665円・平均年齢42.7歳・平均勤続年数17.6年・従業員数32,224人で、平均年間給与は前事業年度比9.0%の増加です（2026年3月31日現在・提出会社）。</li><li>・<strong>同年代のエンジニアの公的統計との比較（当サイト計算）</strong>：平均年齢42.7歳に近い40〜44歳の「ソフトウェア作成者」の推定年収は686.3万円で、富士通の全社員平均はこれより約326万円（約1.5倍）高い水準です。同年代の「システムコンサルタント・設計者」は1,189.0万円です。富士通の値は職種を問わない全社員平均、統計は企業規模10人以上の一般労働者の平均で、集計の範囲が異なる目安の比較です（出典：厚生労働省「令和7年賃金構造基本統計調査」職種別第5表・<a href="https://www.e-stat.go.jp/stat-search/files?stat_infid=000040421120" target="_blank" rel="noopener noreferrer" className="underline">e-Stat</a>。推定年収＝きまって支給する現金給与額×12＋年間賞与。<Link href="/salary/age-salary/" className="underline">年代別の早見表</Link>）。</li><li>・子会社の<strong>富士通Japan株式会社の平均年収は公表されていません</strong>（<a href="#fujitsu-japan" className="underline">詳しくはこちら</a>）。</li><li>・ジョブ型人材マネジメントを採用しており、職務・等級により金額に幅があります。</li><li>・エンジニア職の実際の提示額は求人票（ジョブディスクリプション）・オファーで確認が必要です。</li></ul>
         </div>
 
         <p className="text-slate-600 text-sm leading-relaxed mb-4">
           富士通は、DXブランド「Fujitsu Uvance」を軸にSIからの事業変革を進める総合ITベンダーです。ジョブ型人材マネジメントによる通年採用が特徴です。本記事では、有価証券報告書の平均年収、公式採用ページの選考フロー・募集要項の条件を、出典を明記して整理します。
         </p>
-        <DataNote surveyedAt="2026年12月16日（募集要項）／2026年8月（その他）" sources={["富士通株式会社 有価証券報告書（2026年3月期）", "富士通 キャリア採用情報／ジョブ型採用方針プレスリリース（公式）", "厚生労働省 job tag", "経済産業省 IT人材需給調査（2019年公表）"]} />
+        <DataNote surveyedAt="2026年12月16日（募集要項）／2027年1月1日（賃金構造基本統計調査）／2026年8月（その他）" sources={["富士通株式会社 有価証券報告書（2026年3月期）", "厚生労働省 令和7年賃金構造基本統計調査 職種別第5表", "富士通 キャリア採用情報／ジョブ型採用方針プレスリリース（公式）", "厚生労働省 job tag", "経済産業省 IT人材需給調査（2019年公表）"]} />
 
         <nav className="bg-slate-50 border border-slate-200 rounded-lg p-5 mb-10">
           <p className="font-bold text-slate-700 text-sm mb-3">目次</p>
