@@ -30,7 +30,7 @@ const toc = [
 const comparison = [
   { item: "運営会社", a: "レバテック株式会社（レバレジーズグループ）", b: "株式会社Branding Engineer（TWOSTONE&Sons傘下／最新法人名は要確認）" },
   { item: "サービス種別", a: "フリーランス（業務委託）案件の紹介・エンド直請けに強い最大手級", b: "フリーランス案件＋正社員並みの保障が特徴" },
-  { item: "案件数", a: "掲載案件数110,000件以上（2026年3月時点・公式）", b: "常時1万件以上（非公開約80%・二次）" },
+  { item: "案件数", a: "掲載案件数110,000件以上（2026年3月時点・公式）", b: "公開案件25,000件以上（2026年3月時点・全国エリア）、非公開は全体の80％（公式・2027年1月2日確認）" },
   { item: "年収・単価", a: "平均年収840万円（公式・2026年1〜8月の実績）、平均単価68万円・中央値65万円・最高145万円（二次・時点に留意）", b: "案件単価は案件により幅。保障で安定を重視する設計" },
   { item: "マージン", a: "非公表（業界相場10〜15%は推定で確認不可）", b: "約20%という媒体指摘あり（高めとされる）。実質10〜15%との媒体指摘も併記" },
   { item: "報酬保障", a: "なし（案件単位の業務委託）", b: "案件が途切れた際に報酬の60%を保障（審査・適用条件あり）" },
@@ -150,7 +150,7 @@ export default function LevtechFreelanceVsMidworksPage() {
         <section id="kuw1" className="mb-12 scroll-mt-20">
           <h2 className="text-xl font-bold text-slate-800 mb-4">項目別比較④：案件量・働き方</h2>
           <p className="text-slate-600 leading-relaxed mb-4">レバテックフリーランスは掲載案件数110,000件以上（2026年3月時点・公式）と案件量が豊富で、エンド直請けに強い最大手級です。選択肢の多さと高単価の両立がしやすく、週5常駐でしっかり稼ぎたい層に向きます。</p>
-          <p className="text-slate-600 leading-relaxed mb-4">Midworksも常時1万件以上（非公開約80%・二次）を扱い、案件量は最大手級です。働き方としては「保障付きで安定的に稼ぐ」設計が中心で、安定志向のミドル層に適しています。なお週2〜3日の副業・少日数案件を主軸にしたい場合は、両社よりITプロパートナーズの方が選択肢が多い傾向があります。詳しくは<Link href="/compare/itpro-vs-levtech-freelance/" className="text-petrol hover:underline">ITプロパートナーズ vs レバテックフリーランス</Link>をご覧ください。</p>
+          <p className="text-slate-600 leading-relaxed mb-4">Midworksも公開案件25,000件以上（2026年3月時点・公式。非公開は全体の80％）を扱い、案件量は最大手級です。働き方としては「保障付きで安定的に稼ぐ」設計が中心で、安定志向のミドル層に適しています。なお週2〜3日の副業・少日数案件を主軸にしたい場合は、両社よりITプロパートナーズの方が選択肢が多い傾向があります。詳しくは<Link href="/compare/itpro-vs-levtech-freelance/" className="text-petrol hover:underline">ITプロパートナーズ vs レバテックフリーランス</Link>をご覧ください。</p>
         </section>
 
         <section id="yabai" className="mb-12 scroll-mt-20">

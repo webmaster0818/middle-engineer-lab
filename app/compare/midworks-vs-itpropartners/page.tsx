@@ -29,7 +29,7 @@ const toc = [
 const comparison = [
   { item: "運営会社", mid: "株式会社Branding Engineer（TWOSTONE&Sons傘下に統合・最新法人名は要確認）", itp: "株式会社Hajimari" },
   { item: "サービス種別", mid: "フリーランス案件紹介＋正社員並み保障", itp: "フリーランス・副業案件紹介（週2-3日／リモートに強い）" },
-  { item: "案件数", mid: "常時1万件以上（非公開約80%）", itp: "約10,000件（二次情報・時点要確認）" },
+  { item: "案件数", mid: "公開案件25,000件以上（2026年3月時点・全国エリア）、非公開は全体の80％（公式・2027年1月2日確認）", itp: "約10,000件（二次情報・時点要確認）" },
   { item: "少日数案件", mid: "週5常駐前提の案件が中心", itp: "週2〜3日など少日数案件が全体の3〜4割" },
   { item: "契約形態・単価", mid: "保障の対価としてマージン約20%（媒体指摘・公式公表値ではない＝確認不可）", itp: "エンド直（直請け）が約9割で単価が高めになりやすい傾向" },
   { item: "特徴的な仕組み", mid: "報酬保障（案件途切れ時に報酬の60%を保障・適用条件あり）・正社員並みの福利厚生", itp: "週2-3日・リモート案件・スタートアップ案件（副業/独立準備に適した構成）" },
@@ -233,7 +233,7 @@ export default function MidworksVsItproPartnersPage() {
             <div className="border border-slate-200 rounded-lg p-5">
               <h3 className="font-bold text-slate-800 mb-3">Midworksが強い領域</h3>
               <div className="flex flex-wrap gap-2">
-                {["常時1万件以上", "非公開約80%", "週5常駐フルコミット", "報酬保障", "正社員並み福利厚生", "首都圏＋リモート"].map((tag, i) => (
+                {["公開案件25,000件以上", "非公開80％", "週5常駐フルコミット", "報酬保障", "正社員並み福利厚生", "首都圏＋リモート"].map((tag, i) => (
                   <span key={i} className="inline-block px-3 py-1 rounded-full text-xs font-medium bg-petrol-soft text-petrol-deep">{tag}</span>
                 ))}
               </div>
